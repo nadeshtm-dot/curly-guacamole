@@ -1,38 +1,44 @@
 {
- "updated": "2026-11-28T07:21:52.313Z",
+ "updated": "2026-11-28T16:45:30.992Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Preliminary tests show no lead in water bodies near Iowa detonation, EPA says",
-     "brief": "Three days after volatile materials were detonated at an Iowa ammunition plant, a first set of preliminary tests from around the site show no elevated lead levels in public water supplies, the Environmental…",
-     "link": "https://www.cnn.com/2026/11/28/us/test-results-lead-iowa-detonation-hnk",
-     "published": "2026-11-28T07:20:52.523Z"
+     "title": "Afghanistan school blast kills 10 students, injures more than 110",
+     "brief": "At least 10 people have been killed and more than 110 injured after an explosion near a school in Afghanistan’s northeastern Kunar province, a Taliban spokesman says.",
+     "link": "https://www.cnn.com/2026/11/28/asia/afghan-school-explosion-intl",
+     "published": "2026-11-28T16:44:31.210Z"
     },
     {
-     "title": "Costa Rica bars UN special rapporteur on Palestinian territories from entering country over ‘links to terrorist acts’",
-     "brief": "Costa Rica has denied entry to a United Nations special rapporteur focused on the human rights of Palestinians, citing national security concerns after she was subject to an “international alert over links to…",
-     "link": "https://www.cnn.com/2026/11/27/americas/costa-rica-francesca-albanese-un-palestinians-intl-latam",
-     "published": "2026-11-27T12:00:00.000Z"
+     "title": "USC marching band benched for UCLA game after vandalism prank",
+     "brief": "The University of Southern California ’s marching band will not take the field during Saturday’s rivalry game against the University of California, Los Angeles, after several band members were among a group accused…",
+     "link": "https://www.cnn.com/2026/11/28/sport/usc-marching-band-vandalism-ucla",
+     "published": "2026-11-28T16:43:31.200Z"
     },
     {
-     "title": "Federal regulators shut $6 billion Indiana lender in biggest bank failure in over two years",
-     "brief": "Federal regulators shut down Indiana-based United Fidelity on Friday night, marking the biggest US bank failure since April 2024.",
-     "link": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic",
-     "published": "2026-11-27T12:00:00.000Z"
+     "title": "Argentina loses bid to halt UK-backed oil exploration near contested Falkland Islands",
+     "brief": "Argentina’s request to temporarily block UK-authorized oil drilling off the coast of the Falkland Islands – a British overseas territory in the south Atlantic - was rejected by an international court Saturday in a…",
+     "link": "https://www.cnn.com/2026/11/28/americas/argentina-falklands-uk-oil-drilling-rejected-intl",
+     "published": "2026-11-28T16:42:31.217Z"
     },
     {
-     "title": "OpenAI countersues Apple in ongoing trade secrets fight",
-     "brief": "OpenAI countersued Apple on Friday, accusing it of “unlawful, tortious, and unfair business practices.” It’s the latest move in an ongoing fight over trade secrets related to the two companies’ competing efforts to…",
-     "link": "https://www.cnn.com/2026/11/27/tech/openai-apple-countersuit",
-     "published": "2026-11-27T12:00:00.000Z"
+     "title": "MSF ‘outraged’ as two workers killed in Israeli strike on Gaza",
+     "brief": "Two Médecins Sans Frontières (MSF) workers were killed on Friday in an Israeli strike on a Gaza clinic, the organization said Saturday, sparking outrage amid an escalating Israeli campaign targeting Hamas in the…",
+     "link": "https://www.cnn.com/2026/11/28/middleeast/msf-gaza-israel-deaths-intl",
+     "published": "2026-11-28T16:41:31.204Z"
     },
     {
-     "title": "WWE star Bronson Reed dies at 38 due to ‘medical complications’",
-     "brief": "Bronson Reed, World Wrestling Entertainment (WWE) star, has died at 38, the company announced on Friday.",
-     "link": "https://www.cnn.com/2026/11/27/sport/bronson-reed-wwe-dies",
+     "title": "What voters who backed Democrats want from the next Congress, according to the data",
+     "brief": "The scale of Democrats’ midterm victory will give them a historically wide margin in the next Congress.",
+     "link": "https://www.cnn.com/2026/11/28/politics/democratic-voters-congress-cnn-polls-midterms",
+     "published": "2026-11-28T16:38:31.220Z"
+    },
+    {
+     "title": "They came to New York City to perform in the parade. Mother Nature gave them new marching orders instead",
+     "brief": "They had rehearsed music, memorized formations and traveled hundreds of miles away from home over the holiday to perform at Macy’s Thanksgiving Day Parade in New York City.",
+     "link": "https://www.cnn.com/2026/11/27/us/macys-thanksgiving-parade-marching-bands",
      "published": "2026-11-27T12:00:00.000Z"
     },
     {
@@ -42,15 +48,9 @@
      "published": "2026-11-27T12:00:00.000Z"
     },
     {
-     "title": "They came to New York City to perform in the parade. Mother Nature gave them new marching orders instead",
-     "brief": "They had rehearsed music, memorized formations and traveled hundreds of miles away from home over the holiday to perform at Macy’s Thanksgiving Day Parade in New York City.",
-     "link": "https://www.cnn.com/2026/11/27/us/macys-thanksgiving-parade-marching-bands",
-     "published": "2026-11-27T12:00:00.000Z"
-    },
-    {
-     "title": "What we know about the Princess of Wales’ new documentary",
-     "brief": "Catherine, Princess of Wales will give an unusually personal and moving insight into life since her cancer diagnosis in a new documentary which follows her healing journey.",
-     "link": "https://www.cnn.com/2026/11/27/uk/kate-princess-of-wales-heal-cancer-documentary-gbr-intl",
+     "title": "What’s behind Trump’s post about Iraq?",
+     "brief": "US President Donald Trump on Friday backed Iraq’s efforts to assert control over its oil resources and arms, a move that cements Washington’s alignment with Baghdad as it juggles a showdown with the Kurdish region…",
+     "link": "https://www.cnn.com/2026/11/27/middleeast/iraq-kurdish-trump-al-zaidi-intl",
      "published": "2026-11-27T12:00:00.000Z"
     }
    ]
@@ -60,52 +60,52 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "Use AI to fight AI-generated misinformation, says Fahmi",
+     "title": "Tennis-Rybakina turns focus to Roland Garros after landmark season",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaUlCcFh5VzdUUHY1cTNwS1BzbXpiYVo4ZURLVTZrWUJDZkpkNzBDNDlObGxPSkhuWlN4MmJsUkZOcDhjVVo5RXBYUzE1OVV6ZFBYdTlTeUtJM0c1Z3d0b0l2ZFZkM0NHOVFzMS1mSFdielpBcTBCV211Skk3ekstb0pZakpZMUxPcHhFNHBrc1FZQjV4WkI3RGk3VmVRVmlRUnJsSHRLVQ?oc=5",
-     "published": "2026-11-28T07:08:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUHdZQ25CYnNGUDQyeXBnWjV6cDZuMlY4cEpZa3l3RW9IZ1ZSTzVMdVF6eS1mMFBxVkhjOGJDQ3NXMjNpVE5nQW1LRGtTcGI0V3B5NHJ1bnZ5QnVHQVdIeW8yZzdEX3ZIeGZZNWlPYVFxcEMwN1RfZXhTckVaWFVxV3NtVDlGTUZZdm82ZHBJZEk4MDFLRmVlb0dUYjBiWUdsY0hKM1h1MGlpaE1GV3F6XzFRZWR5cVFu?oc=5",
+     "published": "2026-11-28T15:16:00.000Z"
     },
     {
-     "title": "Wild boar injures four people in attack at Japanese massage parlour",
+     "title": "Cycling: Motorcycling-Valencia sprint delayed after Marquez's bike catches fire",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV2JwRHRtRFpiYnRPM29WZ2pWOGJ5RUx1UHh3OTM2Znh0ZVJIVTY5S0JHZFhwLTlCaE9wVjNvQTI1alBjU2dTaThaY0pud0N6ckVRczJWUzR0SkVZaXFfYzB1QXhFYjZSVFAxZGNLMzJrN2lWSEw1YnRPOGhhQlhZcmM3S1VUTlczVkROcWJXczRJYzIyRWhYWm8zWnpGZWRIa1BQbFpyb1VsaUc0ajlGSkgxckR4OTBpMDhUUng0OWkxRkcxRWp1dDh3?oc=5",
-     "published": "2026-11-28T06:18:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR01scUdRM3FtQjNkeWdVaHd0bXhhbV9VaU40RDJkdWhqUGZkRC1ReldoU2NRSFFGdTkyd1UzRGtnNEdDWmpWZGl0TVRfM1RTTmZ4WUMtRnJ1alVWUzNtajhmMkU2bUR0NWhNWUREbHlKRDNqRndzR1JvRWlCbERVVnYySmxQbFdEbnc3eEJGS0RHLTZ4YVp3dWpPVktldG9HUHF3TE1fc3FMVkNCckl6WmtKOVBoWUZlZEg4T09raGdTZw?oc=5",
+     "published": "2026-11-28T14:30:00.000Z"
     },
     {
-     "title": "Seoul monitoring signs of possible Kim Jong-un visit to China",
+     "title": "'Successful raid' - Indian police rescue dozens of Indonesians and Malaysians from cyber fraud racket",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObUhoeXBvODFJc0JYbG16dWRxRGcxWWkybGZmMWtPc3lEVExwbG11VFJHLVZiMTVJbW1NUHhHZ0IxT2d6MUZpeXFjSEdoWmRMMzI1bEhkUUN0b014VjZoT1Q5eG9vM3FUYnNBRXd6a3BxWFZQcFRWRUtQMzg4NzAyUjh5THZDaTlPN1h2YVM0MnA1MF9HWGZUMEFaNXg5VXRxekJaMGg0eWxIVzNhSENXUlBuSWF5V1dsNE0yRGM2Q3pGQQ?oc=5",
-     "published": "2026-11-28T04:36:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOd3BUdDNGNUVpZVBzS0xuZXZvU3lXYTlsNXZRYk9MTzVRMldiZFFZYi1IRS1CODRpYVZvWFFHZHNjZWtTQkhJbnFMZ0paTjJ6RWYtYVZYS1pETzNsU1JOeFhJQjNINU1DUlpzWXNmRXFVWGF4UFNoTVhEZUVPOVRHZW9lTTBLdm5YaVNGQVAxdE1xaHVpNVhCU2hzQVFLYlVhU1VROVJoMmdjU0p2VG9qNlVhUWFRRzlIbnRjYXJOcHFhYUd5b2RoM1lKRjJyenRJZHBvWUlCQlF1ck13QlpwXzRwQlBhTDlrQ3A1RXRnaG1sXzlmOVU0OWRHNXY?oc=5",
+     "published": "2026-11-28T14:13:00.000Z"
     },
     {
-     "title": "Football: Soccer-Columbus knock out Messi's Inter Miami with stoppage-time winner",
+     "title": "Black Friday online shopping rises to $13.1 billion in the US, Adobe Analytics data shows",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ1laZWlWc3VxR0ROVDJTUEpWTEsxRTZuQ1NQRjVvT1ZUV3dlWUcwZDRtTFJzV3FjczcwN3hvVkJURTdNWmJVdlBzMjZWSnM4enNtUjVIQnZUZnl5X3VJbDNRM3REUE52UVpTRGNuMDY1cVZkTlFyQ29vdXBRVlRrRlVIN3lyTHVzWEduZ3VKQkJNalk5akNWVEdWN1RLdXN2VlBKVV9SazFvTVZGbFJIVng3SEM3TjFXNFFXcXVIOVNqZmxu?oc=5",
-     "published": "2026-11-28T03:49:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWm53bVZlMEtXVExrWjVWRGtxXzItZGZHMXRuYTJTRHpWMWZoUll6dHZmV3k4OWpsOVZiRkM2QWFEWk9OWlVGdlNvczcxR1d2MDFnYWVoX3k1WXhfZDVrLTBzUlNVNWMtVDhFbEtkLVpnWExrNDBUdlgwX05RdWpVUUR3UTF1MFBFdWtBSnNMYl95RnpiRHdTNlNrOTdrMnJfdmNUOEl0VkEtRDZLcTlDMnRQUXZ2VVlzaG5YR0dLQXlDc0FGbEU1R0pKLS1Wbm1y?oc=5",
+     "published": "2026-11-28T14:08:00.000Z"
     },
     {
-     "title": "Cricket-India 59 for three in reply to New Zealand's 356 at tea in second test",
+     "title": "Thailand to issue ban on exports of chemicals used in Myanmar rare earth mining on Monday",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUDlUSWQwQUg3UXVRTDFyaldGOXFoR1VpNlg2c3hFeDRUcUkzVTZxMWJNZkJUcjhwVGlyaUxOdEZmSThVRmlONzl3Q0lIOWVSb0hacTFNeG9GeHRzT0ZEaW1BdVBDRmJoMV9ORzBfY3lwaVo2ekFQQ3ViQVlzYms3MV95TUtHTE9EYnBJSzM3SWwxejkxME52OXdXUU1XUjFNeF81MmRnVm9pYWpXdnRaZ182cXRaYkZTSVhkTk1ud1k4OEgyQng5MU82N0U?oc=5",
-     "published": "2026-11-28T03:18:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSUdPVHN2cGFNOFdGSlZfV2FsMVUxY2p0MlM5WG15S0pucFhKZGVrWHRaazFKVlFySC1ZQUw0OTVPcXV5S05kbHFLOXppLXhVaWZxMHp6WlFxQmdDZXBPN3hVLUN4QUk5bmpodjlkRmVORHlPNnZNMGo2MjM3SmJ1U19FTmlmNldqT3p6UlYxUWRBWkhrOS0zS2hNNXhUVDNfU1hwNnFRVkFwTGd1UTI5c0ZmbWpkazZrUW5FdURFMnRPZjI3ZkpWRk54YlU0Rk5BbG92ckZiQnJOMlUtX0Z0LXRweHRpM3M?oc=5",
+     "published": "2026-11-28T13:40:00.000Z"
     },
     {
-     "title": "CIA was hacked, but what did the attackers actually get?",
+     "title": "Hockey: Kookaburras soar again in Ipoh",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRWJEdzNjTVpDWkRCNkxESlRRZFNLVFEwTUYxVWV5TlMwbHRmUHBkQzhMY0hDRHpFMDFiVlF4eXF2MzdfeHU4aUVsNGV6VF9waVpRcm5hWnc4ZzB5QlZfZE9VRDIyeEYwSURPRzRydHpldVVhV3RkTlFDRHNTNmpGZ054NkR3aTFiVWtIVXZVMzEwLXN1SE9qVlg1RjRaU05CYU9XNk4yaDM0OWM?oc=5",
-     "published": "2026-11-28T03:00:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTjNXbmpUalFUSlFIYThkblNRd1MyZWY1X2tpUkFGOVlEUXFOcG81OUpkbFZmdkpxZ0hiUkpiYW5EOWs4MTZRRWhYbHkxeFp1ZDl0WExYQ25RcWtRbE9CMFQwWTlCWnNPUno3dkdRRkdld09kRnhsNTdqdEZURWY0cXY1bkMydHVJ?oc=5",
+     "published": "2026-11-28T13:37:00.000Z"
     },
     {
-     "title": "Cricket-O'Rourke returns to New Zealand squad for test tour of Australia",
+     "title": "Cricket-Bangladesh's Mushfiqur to retire from tests in 2027",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQmw1akJjaF9JMko2RUFFamVhdjZ2aEppNzI0TElrUWk4RTFJMTVfRkx2X091cFg2T2VBU0FPOWFOc3Y1T1VVSGJSbVdqaTlERmlQd0NyQU1mYkxITnNOX1JLYVpyVGNRWXJ1QWN6SWpuUlJMWlJOYzE5UnRWLVBicjlMVEVYWUp3eW13clpORURjM1RUZkdTNF9idVUtQmhYTC1hdHNPYll6OHlCVkszRm5HRnZEMkx2N0FPYXNKdTZ2bi1s?oc=5",
-     "published": "2026-11-28T02:58:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYmZod2N4T09DckZFUm5HclUtNGtXZzNONGN6SFdsQ3k4cUNDeFVVWm5KOHRrMU1zaFZoMFp5TldZZmtlMzdKb3M5d1k2SktsZEt5TjFkOUVsMkRiN1M0ekVSUXFJeG1vQVdVV1htOG9FNGFIWDI3QWJpRVh3Z3pRWWxicFh4RXIyOVZMT3gxWDUxZVJRZDEzZV9jWHpHSmtfVElyMW4zSGd6cVVtcVJZTGtwcw?oc=5",
+     "published": "2026-11-28T13:30:00.000Z"
     },
     {
-     "title": "Sarawak polls: GPS uncontested in about 30 seats, says Abang Jo",
+     "title": "Student-led protest against government turns violent in Albania",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdVdPTFBORW9aU05VTU5nMnk5bTR0MmlKUUstLXpUMndnZ3ZMUF9HcjJCTjFmN0VDd3RpY2RvVFNYNE04RDQzdUR4dDVsS3lqU1hOZTdub0xvNllqNUFaSDI4a01nMEluTEpUVUxKUW05bjdlUXZjTmhSRU9EUWhrUkNRaExNdTduaHRURjg5T2RZanVqQ0tmVFNuQVNFMTZHamRKY05lcS1tN2dKRUtORA?oc=5",
-     "published": "2026-11-28T02:46:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNGpQOElPUENDVENXamt0elpxUmhzODBuODdwTlhZbmtJSFVkUVQ2R014d1NJanV0d0tGT2VWUTBnaVl6WHFocTJtdFEzd0JJSmE1Vjdoak1HcUhvdUdqbkVuTFVhLTJ4OHpSc3Rsc0ZuSmpfQ1VxN051U0FUM0hYb0RuWkxjdE9rYWg2c0NLdkhsblFTbFk5bQ?oc=5",
+     "published": "2026-11-28T13:22:00.000Z"
     }
    ]
   }
