@@ -1,57 +1,51 @@
 {
- "updated": "2026-11-29T03:36:44.706Z",
+ "updated": "2026-11-29T13:08:56.205Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles",
-     "brief": "Residents across the Los Angeles area were rattled by a preliminary magnitude 5.0 earthquake Saturday morning that precipitated dozens of aftershocks, causing strong shaking in homes and leaving people running out of…",
-     "link": "https://www.cnn.com/2026/11/28/us/earthquake-california",
-     "published": "2026-11-28T12:00:00.000Z"
+     "title": "US money has disrupted European soccer. But will the investment party last or fizzle out?",
+     "brief": "Few markets have attracted more attention than English soccer in recent years, with US investors the most enthusiastic suitors in a scene that has also played out to varying degrees across Europe.",
+     "link": "https://www.cnn.com/2026/11/29/sport/american-investment-european-soccer-premier-league",
+     "published": "2026-11-29T13:06:56.443Z"
     },
     {
-     "title": "Running out of options, Israel’s Netanyahu offers power sharing deal to main rival Eisenkot",
-     "brief": "Running out of options to hold on to power, Israeli Prime Minister Benjamin Netanyahu on Saturday offered a power-sharing deal to rival Gadi Eisenkot, claiming he would let him serve first in a rotating premiership.",
+     "title": "Will AI kill the stop-motion star? This director says it’s up to you",
+     "brief": "Ask an AI chatbot what the Oscar frontrunner is for best animated feature and the answer is “Wildwood.” That’s a bit ironic, since the film is defiantly anti-AI, using 233 puppets with 142,030 interchangeable facial…",
+     "link": "https://www.cnn.com/2026/11/29/business/wildwood-stop-motion-animation-movies-ai-hollywood",
+     "published": "2026-11-29T13:05:56.435Z"
+    },
+    {
+     "title": "Somali American Uber driver attacked near Minneapolis has died",
+     "brief": "A Somali American Uber driver who authorities say was attacked by a passenger in a Minneapolis suburb earlier this month has died, the Council on American-Islamic Relations announced in a news release.",
+     "link": "https://www.cnn.com/2026/11/29/us/somali-american-uber-driver-minneapolis-dead-hnk",
+     "published": "2026-11-29T13:04:56.439Z"
+    },
+    {
+     "title": "Mike Love, Beach Boys’ co-founder and singer, dies at 85",
+     "brief": "Mike Love, a founding member of the Beach Boys who co-wrote and sang lead on such classics as “Surfin’ USA” and “California Girls,” and was the group’s longtime frontman on stage, has died.",
+     "link": "https://www.cnn.com/2026/11/29/entertainment/mike-love-beach-boys-dies-hnk",
+     "published": "2026-11-29T13:03:56.432Z"
+    },
+    {
+     "title": "How North Korea built the world’s best army of hackers",
+     "brief": "It’s one of the poorest and most secretive countries on Earth, where most people have no access to the outside world.",
+     "link": "https://www.cnn.com/2026/11/29/asia/north-korea-hacking-capabilities-intl-hnk-dst",
+     "published": "2026-11-29T13:01:56.423Z"
+    },
+    {
+     "title": "Israel’s Netanyahu and rival Eisenkot hold talks to try and break election deadlock",
+     "brief": "Israel’s caretaker Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot held talks Sunday to try to break the deadlock created by last month’s election.",
      "link": "https://www.cnn.com/2026/11/28/world/israel-netanyahu-power-sharing-intl",
      "published": "2026-11-28T12:00:00.000Z"
     },
     {
-     "title": "Preliminary tests show no lead in water bodies near Iowa detonation, EPA says",
-     "brief": "Three days after volatile materials were detonated at an Iowa ammunition plant, a first set of preliminary tests from around the site show no elevated lead levels in public water supplies, the Environmental…",
-     "link": "https://www.cnn.com/2026/11/28/us/test-results-lead-iowa-detonation-hnk",
+     "title": "Auburn beats No. 6 Alabama and potentially knocks the Crimson Tide out of the CFP",
+     "brief": "Already out of the Southeastern Conference championship game, No.",
+     "link": "https://www.cnn.com/2026/11/28/sport/auburn-alabama-iron-bowl-2026",
      "published": "2026-11-28T12:00:00.000Z"
-    },
-    {
-     "title": "Trump highlights flooding to make case for golf course renovation",
-     "brief": "The powerful storm that swept through Washington, DC, this week flooded many of the usually vulnerable sites in the area that are near the Potomac River and other waterways.",
-     "link": "https://www.cnn.com/2026/11/28/politics/trump-golf-course-storm-flooding",
-     "published": "2026-11-28T12:00:00.000Z"
-    },
-    {
-     "title": "MSF ‘outraged’ as two workers killed in Israeli strike on Gaza",
-     "brief": "Two Médecins Sans Frontières (MSF) workers were killed on Friday in an Israeli strike on a Gaza clinic, the organization said Saturday, sparking outrage amid an escalating Israeli campaign targeting Hamas in the…",
-     "link": "https://www.cnn.com/2026/11/28/middleeast/msf-gaza-israel-deaths-intl",
-     "published": "2026-11-28T12:00:00.000Z"
-    },
-    {
-     "title": "Lakers star Luka Dončić shoved by fan, security intervenes following wristband toss",
-     "brief": "Luka Dončić of the Los Angeles Lakers was shoved by a fan after throwing his wristband toward the seats as he left the court following a loss to the San Antonio Spurs .",
-     "link": "https://www.cnn.com/2026/11/28/sport/lakers-doncic-shoved-by-fan",
-     "published": "2026-11-28T12:00:00.000Z"
-    },
-    {
-     "title": "Federal regulators shut $6 billion Indiana lender in biggest bank failure in over two years",
-     "brief": "Federal regulators shut down Indiana-based United Fidelity on Friday night, marking the biggest US bank failure since April 2024.",
-     "link": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic",
-     "published": "2026-11-27T12:00:00.000Z"
-    },
-    {
-     "title": "They came to New York City to perform in the parade. Mother Nature gave them new marching orders instead",
-     "brief": "They had rehearsed music, memorized formations and traveled hundreds of miles away from home over the holiday to perform at Macy’s Thanksgiving Day Parade in New York City.",
-     "link": "https://www.cnn.com/2026/11/27/us/macys-thanksgiving-parade-marching-bands",
-     "published": "2026-11-27T12:00:00.000Z"
     }
    ]
   },
@@ -60,58 +54,58 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "Vaccinate for the prevention of Penile Cancer",
+     "title": "Cricket-England clinch T20 series win in Australia despite Marsh century",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT0pWdzdJaGNUM3F1X3lkcnRSMi10MHEyVjJLVGhMbXV3UEV6NDhTb2tkcWVOb0JMT2lORkRUOFNCQ2doYUxNdUZfR0ZqZk82TDA2WXZmZ2gxczhJTXlOdnhvRVJfbWFzU1lBd1Y2SkJiUEhnbEliLVRuMkZqVlNfSE96SlFjeUw5V3REaFlpdTB6U2ZQbHFTQk9zRDNOQVZWSVZNWkNKVkFmN2Z4UXJsR3RWNEl6NE1XZ1ZyQUotVF93MWtneHc?oc=5",
-     "published": "2026-11-29T03:06:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVXpQM3FzcVFhRENULWxOZG1vRnU5RFpxOXZITzZUMFNtcm1UbTBvbFJ1Q2ZvMy0zSVFxVWF1UWYwM3g2OGcwTFNRTlRhQTNySmFXNnctbHhLWUpjUHh1cmVsek5BYUQxMEo0M2JzS1FGWUpZdnV4cmJ0UWIzdmdIWlBWWllneFhPMkgzSWlRR0xFa1FEUEN0R1dtcWtQYk1nbFpXVVBjTXBLTzVfZHBSdjhvNUs4VEpkTkx3azhZR29UUQ?oc=5",
+     "published": "2026-11-29T12:52:00.000Z"
     },
     {
-     "title": "Mobile users receive emergency alerts as nationwide MySiren test begins",
+     "title": "Philippines' VP Duterte to testify in her impeachment trial, lawyer says",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSl9WOERFWXdWUW56WlN5T05jMXFJeHVjUHBzRUdwY0xiR09vNzJmT3ZFaTlXMmNSWDlkZUV1R1JGb3VlUXZZbkZaOHBoQmRSaElSVFQydW1lNzRxUWxoR1NIekpFbnh5TmlvTTV6RnFwbU1EekdkdnAyakJCdUdZWWkxSXdQMWVLeFdtSmNfcThKYUN2WnVYLS1Nd2Y2S0EzUlJaSy1ya21oLVZQRjcydEh0ZHJqeUtVWUVMVVln?oc=5",
-     "published": "2026-11-29T02:52:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOUV3SlNpaHhQZHJIQnJIajFBVDdGdml4cUx6SkVFVFdoTnppeEtrNXBSUEN4S3NzUUs3OHM3YUc4NHlVMG03eENwekt1cHVmUHhkVlBWYVZzcmlRZEZjTmRaaGVuSlRieXg0S3BjUGhEcEVFcEFWRjJpaEtOWU15VDFKZ0d3cm1wQlhMWS1vUjZYZm4ydm93cVZmc2VrYzkzSG10bVA2ZW5XekpoNkRFY3VIUDYwZGw3aE9lV3MyWQ?oc=5",
+     "published": "2026-11-29T12:05:00.000Z"
     },
     {
-     "title": "Top Entertainment stories of the week",
+     "title": "Swiss voters likely to accept looser rules on arms exports",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQQ1Awb2hfUFlFclNySXBrSHBwb2trbHpHWkt6ZmczUEEzWU1ZWS1RZHd1aGE1UGFQVFpFaEhGdGpRUHJGWHZjZnA0Z0NJZHJxZXpuYVpUNkZZQUhHOWo3TDBiQUg4a2kzN2otc0JnN2xpNzR2YW1VZXBjU09pSkdCZXdLLWJlVV9tZ0RQa2tvenM0VThiRmNDQnAzWkNJMGx0V0NFNmpXbGNmUFNCMUMteXlqaVgweVNKcV9jcFNNVW43YWVsLTJSTUxQMUdjd29ucTY3eEtyOHdRMVFBTTRGOFNHTlRoSGFqWGVCSDNLeTFTYmNkcGJxc3lXSjdPUEhKeEtiX0VUUzdVOXhPbTRUb2o2RjM3T25PWndCcG82MG9hc0RuTWsyQmNrOVdXZV9WenJlUkVsaw?oc=5",
-     "published": "2026-11-29T02:10:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdjBNMlNKclJZX2M2d0VCZTdWckRuZE5tejJjaC1WZFZTOWs4VFI2b0lBOWkzc2NDb0hRMUxBVzdrTjhHOXBYaW9EdF9lVUs3MG12dUlBWmFZTFRPLUdYbHVSLV9xVi1ZeTcwQTlNZThfOW15cDVZMnVSVHRoLXA3QnNHYlczWXY0c0hjVVhHcUd0V1NXd3pkZmdwNnBxcVUyeWVyOGlmbk1tYzg?oc=5",
+     "published": "2026-11-29T11:58:00.000Z"
     },
     {
-     "title": "This kidney disease is inherited",
+     "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNDBmUnB1WkcwSkRoNTc0ZzZ4V1RqWS1oNjl3bGF1Qmc0WTlFbXVyNFVrMXpqZEJfWXJJQ3pBZHZQQnlMYldVZWZ5Nm1YcHpxcVJVMkVwbjhaM05sUngzN2pwZnluTTRUT3Z5QXI3bFdrb0pEMkRDWk1ZQWkxV2owWE1BV0ZlcHpmQUduOVlvemg?oc=5",
-     "published": "2026-11-29T02:00:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTUU4STVfb2hJUHlVdEhtTG5MQnpHcjgzVVBjczVyUllKdk1PTWpMYm1qbXZSbDBzSjNDcnEwaWt4dWtaU3FvdTkxRFJqOXY1LWtBbGhIVzBQRGZvb0ZPc2xoeWtENm5lS2NOdkhKaF92VlF6RUZzQmlmQzR0MjF4dXBSY1RaMWdPOWwwQXFtZkp5ZnpCS1ZNY01mSUxDd28?oc=5",
+     "published": "2026-11-29T11:08:58.000Z"
     },
     {
-     "title": "Vote of no confidence unlikely for Perlis MB",
+     "title": "Football: Soccer-Bayern's Laimer to have surgery after ankle injury",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPREtSdlBnRjBsUWc2ODl2TnJwU29QSHZZdGN4cG85NTRjdF9tTnEtR3VZUW14SHBzTkluMjRNS2p1RkMwTFJ0V2VmLUI2RmEwZTJtd3RiNmhvZ2l3SFlOVVBzSG5FY1ZoR3dYNkFCSU8yZDVNUHN5em4yS1VOOEhoNUxqcUJ2UmpmSG93TV9iRGNVNmVHTFZ6U2d3?oc=5",
-     "published": "2026-11-29T01:45:19.000Z"
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd0dnOVZJcnVudlNzU2l2QjVaR2Z6WFRXbnZ1S2t0ZDZRZkMtNTAyQmxwT3BNMnNWcUM4c0pmenlaTmFxZkI1MUk2TGlZZ1VHcnRHRmY2TkIwYTRfREp5X09jaVVkZUpXXy0tdGRIbnkwZkhZY2xWS2Z4YlJzRjNTYTR5MXlTb3JIRWJyeVJ5cENaQTExSEF4MVV3RlBXLWJGZ0RxRHAxU3hOMXBIWUV6cmVn?oc=5",
+     "published": "2026-11-29T10:53:00.000Z"
     },
     {
-     "title": "Iran used Starlink in attacks on US forces, Washington Post reports",
+     "title": "Death toll from Pakistan building collapse rises to 15",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcHljdVAyRU05RGQ4elRRQ25xNm8xOUMzM3dQa05kOW1Bb0FwMTFXdUE0b3BBNUgyNkhkQ09xU3F1X2hnTnpjeU9yU0RxZm4zTjZiMDFxZDZjbGFpRnNmbFNkU3VfRHNpbzYwaGFFWUhzaGhXbWNDQS1PX0M5WlpyT085Y1VpTUlXcmVFeUl1ZWxnYXVUVzBGTVZYeDVEaEZmLUlMaDZ5bmFrT2hIbzRmSnlLc240Zw?oc=5",
-     "published": "2026-11-29T00:56:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeDNEbW1vOVhfMEpDbGpHTElhZGlJT1htU2RDNlQtWmczeDEzdmNYSGVWV3RPMnRCRnZvRFJQRUNTSlhla2Z6NTNXRi0wekcyNEYzMlV6eDhOMDl2V1BWY29GdC1WZ3h5QW9QbmJVU2RUVlBwX1ZvNy1FelQ5ZTVRamtRX0hveG1kb25ydXhSYmg2UWY4bE1PMG9FNy1KcmxyWUJiNG01TlJvUE13TnA2TjRITzRKNmNC?oc=5",
+     "published": "2026-11-29T08:46:00.000Z"
     },
     {
-     "title": "Unlocking talent through activities",
+     "title": "Cycling: Motorcycling-Alex Marquez hospitalised with bronchospasm, out of Valencia GP",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcC0zdGF4eDJLbjdYWHFBMVNyaXJwSFloVWFhUmI0R0IwaDJ6OHU4eHQ0Y0xMejE3UjF0RUxxTk5nVDhjMEctUGE1MDlGSVFET3h3bnJpMVRxaE1jZDB6M3hmVE1yOG9aVWpLSXFZSVRKTlRsVnJVZ0VWQzBhcllsTy1FUHExLWN6QkF1OHRyb1MzZw?oc=5",
-     "published": "2026-11-29T00:25:58.000Z"
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV1V4aTlTRF9KQ3RtcVdmbkI1RXQ2YlY4dDBEWUk1M091SjBwdXNQUFdoaFFHWF9XVjlBRVBKc25vNkhReDBTYzVhV3VjQUdXemp5cE1vd0txUGpLYmNqc2ZyMXJwT3YxV2hfd3dfZ0FHUFJDd3p4R0pSS19pb3pWUmYtX29tUW5HR2Z4aTVyLU5RWWk2bU13blVVOXJKLXBMd3FXcjAzMnpzNTgyQnA2d3dQX0tqQldkeW5YYlRjOGZWQzdaN1E?oc=5",
+     "published": "2026-11-29T08:44:00.000Z"
     },
     {
-     "title": "Highways get 690 solar streetlights",
+     "title": "Thunderstorm, heavy rain warning for eight states, KL, Putrajaya till 6pm",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUVQ1VGJhSTlIMHNFd01qQzlCV2gxWTQyS1pjSzNjVUdXckRlMkhTZWpHS2V5T0NXMDdpUWVrbEtTYjg0QzVJYnhzMnN1ZW1tUnF0Nkl1eXNtRGI1bTlDbWJ0RHFneXlsdHJOUjJPMWNYUUpxdkx4N0pmcFk5V2hwUGR2Qldjc3ZoQnAxTGhB?oc=5",
-     "published": "2026-11-29T00:20:25.000Z"
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWlNaU3lDYks3WXJXVS1JZkpVWTFTOGc3bk9ET0g1R21Bc3FXTWZxRmxZS0lNX09tLVRwSHN4SEcyNjVFQWJiLVhKSDlleVdpQkFhclBIUmNJVHVKakluaEhLeDN3WV95bzA4WjVXbWNjdUE1dno0VjctakE4SkVBbk1EVUhMakJabWZ0d0xfM01wTEtwNENhVmVqQUxMQnpGTTJMWmJqVktkazJfOENNeXRLZV9TQVFiWkprRw?oc=5",
+     "published": "2026-11-29T08:31:00.000Z"
     }
    ]
   }
  },
  "log": [
-  "CNN: 8 items from https://lite.cnn.com/",
+  "CNN: 7 items from https://lite.cnn.com/",
   "The Star: https://www.thestar.com.my/rss/News/Nation -> 404",
   "The Star: https://www.thestar.com.my/rss/News -> 404",
   "The Star: 8 items from https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en"
