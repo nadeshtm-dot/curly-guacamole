@@ -1,57 +1,51 @@
 {
- "updated": "2026-11-30T03:16:04.769Z",
+ "updated": "2026-11-30T15:07:16.438Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Kim Jong Un to visit China at invitation of Xi Jinping, state media says",
-     "brief": "North Korean leader Kim Jong Un will make a state visit to China at the invitation of Chinese leader Xi Jinping, Chinese state media confirmed Monday.",
-     "link": "https://www.cnn.com/2026/11/29/asia/xi-jinping-invites-north-koreas-kim-jong-un-to-visit-intl-hnk",
-     "published": "2026-11-29T12:00:00.000Z"
+     "title": "Nicolas Sarkozy given 5-year sentence after conviction for criminal conspiracy upheld by Paris court",
+     "brief": "Former French President Nicolas Sarkozy was handed a five-year prison term on Monday after a Paris appeals court upheld his conviction for criminal conspiracy in a scheme to finance his 2007 campaign with Libyan funds.",
+     "link": "https://www.cnn.com/2026/11/30/europe/nicolas-sarkozy-french-president-appeal-conviction-intl",
+     "published": "2026-11-30T15:07:16.719Z"
     },
     {
-     "title": "Los Angeles under rare, life-threatening flood threat this week",
-     "brief": "Los Angeles is under a serious threat of dangerous flooding rain this week as a powerful storm moves over Southern California from Tuesday through Wednesday.",
-     "link": "https://www.cnn.com/2026/11/29/weather/flooding-storm-southern-california-climate",
-     "published": "2026-11-29T12:00:00.000Z"
+     "title": "Spain’s election delivers another blow to Europe’s shrinking left. Who’s still standing?",
+     "brief": "Spain’s election results have delivered another blow to Europe’s embattled left, with a likely right-wing coalition replacing the Socialist-led government and reducing the already small group of left-wing leaders…",
+     "link": "https://www.cnn.com/2026/11/30/europe/spain-right-wing-vox-peoples-party-europe-intl",
+     "published": "2026-11-30T15:06:16.800Z"
     },
     {
-     "title": "Conservatives win Spain’s election but need far right to govern, ending 8 years of PM Sánchez",
-     "brief": "A far-right party is set to join Spain’s government for the first time since the end of dictator Francisco Franco ’s rule more than 50 years ago, after the conservative People’s Party (PP) and their populist allies…",
-     "link": "https://www.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl",
-     "published": "2026-11-29T12:00:00.000Z"
+     "title": "Philippines former leader Duterte goes on trial at ICC for crimes against humanity",
+     "brief": "Former Philippine President Rodrigo Duterte has pleaded not guilty at the International Criminal Court to charges of crimes against humanity for overseeing a brutal “drugs war” that prosecutors say killed thousands…",
+     "link": "https://www.cnn.com/2026/11/30/asia/philippines-duterte-icc-intl-hnk",
+     "published": "2026-11-30T15:05:16.809Z"
     },
     {
-     "title": "Thanksgiving travelers head home by air and road on one of the year’s busiest travel days",
-     "brief": "Millions of Americans are heading home by plane and car Sunday after the Thanksgiving holiday, one of the busiest days of the year at US airports.",
-     "link": "https://www.cnn.com/2026/11/29/us/holiday-travel",
-     "published": "2026-11-29T12:00:00.000Z"
+     "title": "6.8-magnitude earthquake strikes southern Mexico",
+     "brief": "A 6.8-magnitude earthquake shook southern Mexico on Monday morning, according to the National Seismological Service.",
+     "link": "https://www.cnn.com/2026/11/30/americas/mexico-earthquake-chiapas-intl",
+     "published": "2026-11-30T15:04:16.793Z"
     },
     {
-     "title": "As many as 38,000 children taken from Ukraine to Russia during war, report finds",
-     "brief": "As many as 38,601 children were taken from Ukraine to Russia and occupied Crimea following Russia’s invasion in 2022, according to a new report.",
-     "link": "https://www.cnn.com/2026/11/29/politics/ukrainian-children-taken-russia-war",
-     "published": "2026-11-29T12:00:00.000Z"
+     "title": "Netanyahu tried to sell an Iran attack as early as this week to rival Eisenkot, sources say",
+     "brief": "Israeli Prime Minister Benjamin Netanyahu sought backing for an attack on Iran as early as this week from his rival, Gadi Eisenkot, who has been tasked with forming Israel’s next government, according to two sources.",
+     "link": "https://www.cnn.com/2026/11/30/middleeast/netanyahu-eisenkot-backing-iran-attack-intl",
+     "published": "2026-11-30T15:02:16.787Z"
     },
     {
-     "title": "Incoming House intel chair says investigation into Nvidia scandal should focus on Alice Huang",
-     "brief": "The incoming chairman of the House Intelligence Committee said Sunday that the investigation into how advanced Nvidia chips reached China should focus less on the company’s CEO Jensen Huang, and more on Alice Huang,…",
-     "link": "https://www.cnn.com/2026/11/29/politics/nvidia-scandal-house-investigation-alice-huang",
-     "published": "2026-11-29T12:00:00.000Z"
+     "title": "Tinsel, trees and a hologram: Melania Trump unveils White House holiday decor",
+     "brief": "Trees, stars, berries and tinsel galore — the White House halls are officially decked.",
+     "link": "https://www.cnn.com/2026/11/30/politics/melania-trump-white-house-holiday-decor",
+     "published": "2026-11-30T15:01:16.833Z"
     },
     {
-     "title": "Black Friday spending climbs nearly 6% with a focus on tech products",
-     "brief": "Consumers purchased more on Black Friday this year despite inflationary pressures, with US retail spending up nearly 6% year-over-year, according to a Mastercard SpendingPulse analysis.",
-     "link": "https://www.cnn.com/2026/11/29/business/black-friday-shopping-increase",
-     "published": "2026-11-29T12:00:00.000Z"
-    },
-    {
-     "title": "Over 100 aftershocks felt after 5.0 earthquake strikes off the coast near Los Angeles",
-     "brief": "Over 100 aftershocks have rippled throughout the Los Angeles area since residents were jolted by a magnitude 5.0 earthquake Saturday morning that caused homes to shake and left people running from beach town shops,…",
-     "link": "https://www.cnn.com/2026/11/28/us/earthquake-california",
-     "published": "2026-11-28T12:00:00.000Z"
+     "title": "Strong 7.4-magnitude earthquake near Alaska prompts brief tsunami warning",
+     "brief": "A powerful 7.4-magnitude earthquake struck near Alaska’s remote Aleutian Islands on Sunday night, according to the US Geological Survey, triggering a tsunami warning for parts of the island chain that was lifted in…",
+     "link": "https://www.cnn.com/2026/11/30/us/alaska-earthquake-california-aftershocks-cnn-hnk",
+     "published": "2026-11-30T15:00:16.781Z"
     }
    ]
   },
@@ -60,58 +54,58 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "Latest",
+     "title": "Strong quake hits southern Mexico, no immediate reports of damage",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONkF6M1hhQTh6MkRxOHpqOUh6cHl4VFNkREwzV2QtZV9CWHBWSk1WQWZSNTAtVVBYTE81bEVJLVo2LXh4MFhNeENYTF96RFFqN3k1c1F4R0p1d01YdXp2YW5vZHRublpDU24wOWdHS2lValJwOVBEMFFDeUtuVUFsYlVMQjdUQzZRZXBLZ2FSMVBjY2pTNm9VZllSRDBJN3ZY?oc=5",
-     "published": "2026-11-30T02:49:50.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUl92Zmd3c0N4RmFMSG1Zb2hXMl9lTTBaUERhbUNFb1ZXSGpFcEtFODYzSnl3TVUyOWN4OFhqUWRQTklBOEZ5LUZxSFJ1a05PanQ3T2pLTTVxNDViTy1xTTFJMV81VTRxZ01zazNGOEs1em05YnNfcmpIRlZvam9ZLUFQVDJHUmJCUUVrU0JqVlBpTFo4TFllZEdmSi04OUxYTmhBTFVkVEU3N3lzR0JkRGY0TQ?oc=5",
+     "published": "2026-11-30T14:31:00.000Z"
     },
     {
-     "title": "QuickCheck: Is it safe to drive through flood water as long as it's below your exhaust?",
+     "title": "For Egyptian taxi driver, road tragedy was a chilling reminder of dangers",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMFJuRnVOT3A0T2dWZVRlbjRzY2ZoLXhWX0dpbEhndW5yaGs0NHdQdkxiYmZMVUUzZDltSTJmSGdBLTRTQWhHNVhxUGNVcDI0VHl4VnNxdFFtRHBxTnpXcmNjOUNENnhYQmF6LXc1bk04NGo5dHhBUllDcmVSQ0FhQ3BrM21KNU1rS0Q2aHRjRlZKRnQyYVZxYVkxNXdsZDI3VnZkVkNGOG1JRnFzZURlc1RHNmhMY05rSzcxa3JWbXk3LW8yb0llbmpwdTIzOVF5d19SVlRPVGZSUQ?oc=5",
-     "published": "2026-11-30T02:25:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEJILS05eDRRNExkYnFRMDd1aWp3ZEhyYWtlVW92NU01T1FqdWhXT25ubjN0NmNCTE96Q1lodlFRbkU3TktUbjdiVy1mbW5aMF9MSkVvNFg5eFdqclRoLW5nNXB3eVJuX1p4NERBZ1JFbFAxVHdzZFJRdzFWaFBhaWhuTVhVS21UdnVDTE94TVpsWDAzTHV1b0JjTDhPMEpsdUtHNWpyUUJNNTQ0YlhVSHZPbWk2VVBmWkhIa193?oc=5",
+     "published": "2026-11-30T14:30:00.000Z"
     },
     {
-     "title": "Football: Soccer-Hearts fan arrested over alleged racist gesture towards Celtic winger Yang",
+     "title": "Man stabbed and killed while asleep, say Ipoh cops",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLUtILWpOV25MTU9hT2U4T1RyYkhqc3dyQ2NEZXhwdnJjSnRBZU4yWkVfam9mY0lvT2g5NmJaMDNLeHE5TVNhcWI3aHdod2xHYzRrYWN0VmJ3dmRtV3pqRHNLV3o5QjYySVdSMlJUWHY2emUwUlpxaDJFVmtNUk9sTE5EVjM3YzExclV6TE5NeTZKQ2VzUGJDZ3NvaV9nZFcwWU9xMDZYakYwMURwVmk3ZkI2TE96UEEtT3dtdk9JTXV6NHFFZVN3S0IzZWNudkU?oc=5",
-     "published": "2026-11-30T02:21:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVm9lc2hmS1YzS2J3elBrdDI3TGd5WDZLU3VqSlEyZmVwZjFVX3AzUTIyellpdFFEUXNNcUpYaGpoaEVrUVZmZnNjcFR2QUV5SFNWVEEta3MtNTEtTUpBZmc4RHY4MmloYmpLMEN2VFZra1J0MXRBRXREUW5Wc0t1aHVJdURETDRFSWRjMW5mOWhmd1NkWHgxYVZTVUdYWFNW?oc=5",
+     "published": "2026-11-30T14:29:00.000Z"
     },
     {
-     "title": "Do my lungs need supplements?",
+     "title": "Nvidia to deploy tracking tech, appoint security executives to tighten chip oversight",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTFowYUFQNnJfdllWYWIyU1g4NGFVdkxBelFTbHEtZ1Z1NEt3SjRRRWpxc2ZBcHBNMl9HN0lUdENNa1lJWjd4X3lwdF9aRWM1LXVuZ1BtdnVCZ254MFA3N2lqX1pyU3NtLVR2LW1vRTRFNUZEblM2NlgzX2dlTGhnR2FIQkREanFueGtsTUJ6LUZzc3Z0dllUODctR0RIeUE?oc=5",
-     "published": "2026-11-30T02:00:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbWVIdWR5SGxnZ2VWWnFLUVpITk84a2l5d1p0amp0aGRaSkd5d1FNelIweldiaUJqTmRicUx0aklYZ0ZkelA2TEVIbmhUTzhmcmFVRW9OZ0hQVG5oQVpXT1NmXzZQcW1ydy01cEh3LWh4R3ZCcTRPZHE2YXk2WmxTREVMcnQ4QlJPTGZJbXFsaFdRc0VCU0tnT2RsV1FBMXdFWk5tUWZOOXBGdzQ?oc=5",
+     "published": "2026-11-30T14:22:00.000Z"
     },
     {
-     "title": "Cricket-Ravindra ton pushes New Zealand to 367-run lead in second test v India",
+     "title": "Myanmar and Thailand to step up joint monitoring of polluted border rivers",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdDgwbUh4dWhFX24yOHBJNmFHcGxpT2pncHlWUDVlSV9RYnJKR1p0SkEza0FERm4tRy1lU1ZnMmN0Rk1vOEMxSFpGdHJQcnpCcTNHWlRBXzJ2U1gwUHdGOFFjbHNnMmJreDFocXN2ZGZRT20tME9QYlFtMlE4YzAxcFBYOXdpSXhxR2FGYmN2LWFuZm5tcmhjNXN1Vm9Lckl4dU5PeFJud1lVNHowZWs4ai1qWFI4WGRyVVhXcWpRcWMwOTlFSTFwb2h3?oc=5",
-     "published": "2026-11-30T00:24:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS2I0dzl0RHZNUGdFQS1wLXVnV3RMRUlQbnpRaTBkbnpZbjVKbXVLQ2NZcExsOTMtdHFBR3dPeXVJbmotQ1pyV085Q2hiWmlVQzlGZG5ncHY1T3NaSzY2UExRZ1FKMi1FVDA0VVlIUnJ5UEcybk5IdGVrZDlZd3Z5emRMLU8zekJpei1fZU9EaUU1d1NKZE1hNjRzVjBaQVBNcjJndVRfTUZ4M2FQV20xalpKU2J5MXRmN1p4UjAxSmFXMkh4SXdoYVczY1M0TllZTTR3?oc=5",
+     "published": "2026-11-30T14:01:00.000Z"
     },
     {
-     "title": "Squash: Beyond the court",
+     "title": "UN warns of 'mass confiscation' of displaced Ukrainians' homes",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zX01MOHRsaGgzY2pWd3F0X3pTNlQ1OTBsRU1aY0Z4Vm5QYmt0NTBua2dsMXRraFB5V3FTdkVvVTlHMEpsOVdlVnNuR3F6aGtYTlZ1M3NGNk9xODRTUElmVlV5VEg3VElSMTVxZ3R6LXBMSFZ1UWc?oc=5",
-     "published": "2026-11-29T23:32:06.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYTJQNUZEd0ZTendfTVAzQ1ZGN1Y3cFZHMlAwa1NJcTBMSTJ0MDIyXzlDb1hoRU1PTXdqek5EN3IxU3dWaTBoUHpoeTN4ZDRRZnpiemlHOUNjcnN4TS1wSHQyelNOdzBUdFNVZDlqNEhnOUp2bVFRTUdXQ1hpb2k4T3dQLXJzbkxCSUp3cDdEZHYxRnF6SE14N0U0Y2tqdVY3NmwwcjZpSUpoM3AzcGJfeEs2RzZ1U3dN?oc=5",
+     "published": "2026-11-30T13:31:00.000Z"
     },
     {
-     "title": "From buddies to squash rivals, Joachim has last laugh",
+     "title": "Increase in Johor dengue cases worrying, says Ling",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd3JQcG9Kczl1em9fYmFEVzlla240X0kya1FHT0Rjc3lqalJtMjdwTzlGSTdQNXY0WVduQ2diVHhYOEc3aXhKY1BxV3lEWlh1cnk5Ylg1a3g5cEZnSFhpenV3YmZwVDdaR0d1bkZTOGo1cVh6SkdRM19TWm8tb3h5NjNZdVhxX0I2Q0U4eGNEZHFseV81T1BNS0d3U0o2SExIdXptSjFR?oc=5",
-     "published": "2026-11-29T23:32:06.000Z"
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLWZ4SGhFWkZ1OHBVUWdUQjlXSk1LbGpEekdheXI4aWVpU1pwRzI0MU5UWDZZU3YzNHFSUnZ6TXRBX3pDZnZjT2xMMTQ1R0UxMk9uYTFKRklxLXlaYVBqeURpd2tuR3lSV3RNME1vUTU3NUJqVkljMU13QU5TV2licW9pOENnbHgyN2FNWGJNNmJ5UGx0TWZkYmd2NHRYV1dK?oc=5",
+     "published": "2026-11-30T13:04:00.000Z"
     },
     {
-     "title": "Badminton: Apart, now on top",
+     "title": "IOI Properties prices S$200mil medium-term notes at 3.88%",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBST0RpdlhsbUszSmpBYmU2WnVySDlleFVRaXN3TERQYVgzcDBVbDNKa3IybzZlTF96OWtCbzQyYkc0LUtMaU5tQzQtU19oaTctcEc4ZXJUVWlHZUFNZzl6eUYwZENLOWQxcTQ3dTY0VUNqbWo1WVd5c1NB?oc=5",
-     "published": "2026-11-29T23:24:06.000Z"
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV3d5X3Nwck9OaWoxSFFSWG95TU9wQTVkakNKbWZIMHVEd19lVS1JWUtRbThzbTdfaFFDN0ZISTNfdjlUSF9TQWlPS3c1RDJHTGdBQmJ4R185Qk1VV1pmUEd0SHBrdTdnR2pFYmk3UXl5c05yQ1Z0aVJ2U0h4cTB0b1pCQ18wX1h4VkhpQ2FHWTdqSkstSGVScGMtQXhnZmtMeEphZTcwQmU5QWl4UVhlQVFSSlVMQQ?oc=5",
+     "published": "2026-11-30T12:51:00.000Z"
     }
    ]
   }
  },
  "log": [
-  "CNN: 8 items from https://lite.cnn.com/",
+  "CNN: 7 items from https://lite.cnn.com/",
   "The Star: https://www.thestar.com.my/rss/News/Nation -> 404",
   "The Star: https://www.thestar.com.my/rss/News -> 404",
   "The Star: 8 items from https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en"
