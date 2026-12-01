@@ -1,51 +1,51 @@
 {
- "updated": "2026-11-30T15:07:16.438Z",
+ "updated": "2026-12-01T06:37:42.485Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Nicolas Sarkozy given 5-year sentence after conviction for criminal conspiracy upheld by Paris court",
-     "brief": "Former French President Nicolas Sarkozy was handed a five-year prison term on Monday after a Paris appeals court upheld his conviction for criminal conspiracy in a scheme to finance his 2007 campaign with Libyan funds.",
-     "link": "https://www.cnn.com/2026/11/30/europe/nicolas-sarkozy-french-president-appeal-conviction-intl",
-     "published": "2026-11-30T15:07:16.719Z"
+     "title": "25-year-old dies after collapsing during Philadelphia Marathon, the second such death this month",
+     "brief": "A 25-year-old runner died of complications from a rare, but serious muscle condition, two days after collapsing during the Philadelphia Marathon last week, his family announced.",
+     "link": "https://www.cnn.com/2026/12/01/us/rhabdomyolysis-anthony-ellis-marathon-death-hnk",
+     "published": "2026-12-01T06:37:42.592Z"
     },
     {
-     "title": "Spain’s election delivers another blow to Europe’s shrinking left. Who’s still standing?",
-     "brief": "Spain’s election results have delivered another blow to Europe’s embattled left, with a likely right-wing coalition replacing the Socialist-led government and reducing the already small group of left-wing leaders…",
-     "link": "https://www.cnn.com/2026/11/30/europe/spain-right-wing-vox-peoples-party-europe-intl",
-     "published": "2026-11-30T15:06:16.800Z"
+     "title": "Anthropic’s AI finds theoretical ways to attack data-protecting encryption",
+     "brief": "Anthropic announced Monday that it had achieved a mathematical breakthrough with potentially important implications for the future of cybersecurity – but experts say that future is still a way’s off.",
+     "link": "https://www.cnn.com/2026/11/30/tech/anthropic-ai-internet-cybersecurity",
+     "published": "2026-11-30T12:00:00.000Z"
     },
     {
-     "title": "Philippines former leader Duterte goes on trial at ICC for crimes against humanity",
-     "brief": "Former Philippine President Rodrigo Duterte has pleaded not guilty at the International Criminal Court to charges of crimes against humanity for overseeing a brutal “drugs war” that prosecutors say killed thousands…",
-     "link": "https://www.cnn.com/2026/11/30/asia/philippines-duterte-icc-intl-hnk",
-     "published": "2026-11-30T15:05:16.809Z"
+     "title": "Super Bowl champion and Baltimore Ravens great Haloti Ngata dead at 42",
+     "brief": "Baltimore Ravens great Haloti Ngata has died at 42, the Oregon Ducks announced on social media.",
+     "link": "https://www.cnn.com/2026/11/30/sport/ravens-great-haloti-ngata-obit",
+     "published": "2026-11-30T12:00:00.000Z"
     },
     {
-     "title": "6.8-magnitude earthquake strikes southern Mexico",
-     "brief": "A 6.8-magnitude earthquake shook southern Mexico on Monday morning, according to the National Seismological Service.",
-     "link": "https://www.cnn.com/2026/11/30/americas/mexico-earthquake-chiapas-intl",
-     "published": "2026-11-30T15:04:16.793Z"
+     "title": "Cause of FAA systems failure that grounded flights nationwide identified, contractor says",
+     "brief": "The Federal Aviation Administration’s main telecommunications contractor says it now knows what caused the widespread failure of the agency’s systems on November 13, leading to the FAA’s hours-long grounding of all…",
+     "link": "https://www.cnn.com/2026/11/30/us/cause-faa-systems-failure",
+     "published": "2026-11-30T12:00:00.000Z"
     },
     {
-     "title": "Netanyahu tried to sell an Iran attack as early as this week to rival Eisenkot, sources say",
-     "brief": "Israeli Prime Minister Benjamin Netanyahu sought backing for an attack on Iran as early as this week from his rival, Gadi Eisenkot, who has been tasked with forming Israel’s next government, according to two sources.",
-     "link": "https://www.cnn.com/2026/11/30/middleeast/netanyahu-eisenkot-backing-iran-attack-intl",
-     "published": "2026-11-30T15:02:16.787Z"
+     "title": "Judge pauses firing squad execution for Fort Hood shooter Nidal Hasan",
+     "brief": "A federal judge on Monday paused the execution of Fort Hood shooter Nidal Hasan , three days before he was scheduled to face a military firing squad.",
+     "link": "https://www.cnn.com/2026/11/30/us/nidal-hasan-court-execution",
+     "published": "2026-11-30T12:00:00.000Z"
     },
     {
-     "title": "Tinsel, trees and a hologram: Melania Trump unveils White House holiday decor",
-     "brief": "Trees, stars, berries and tinsel galore — the White House halls are officially decked.",
-     "link": "https://www.cnn.com/2026/11/30/politics/melania-trump-white-house-holiday-decor",
-     "published": "2026-11-30T15:01:16.833Z"
+     "title": "Top Democrat angrily claims Republican excluded key committee from Jensen Huang testimony",
+     "brief": "The top Democrat on the House Intelligence Committee angrily warned Monday that excluding the panel from an interview with Nvidia’s Jensen Huang “may delay getting to the truth” about “critical national security issues.”",
+     "link": "https://www.cnn.com/2026/11/30/politics/jensen-huang-nvidia-congress",
+     "published": "2026-11-30T12:00:00.000Z"
     },
     {
-     "title": "Strong 7.4-magnitude earthquake near Alaska prompts brief tsunami warning",
-     "brief": "A powerful 7.4-magnitude earthquake struck near Alaska’s remote Aleutian Islands on Sunday night, according to the US Geological Survey, triggering a tsunami warning for parts of the island chain that was lifted in…",
-     "link": "https://www.cnn.com/2026/11/30/us/alaska-earthquake-california-aftershocks-cnn-hnk",
-     "published": "2026-11-30T15:00:16.781Z"
+     "title": "Unusually strong storm supercharged by El Niño threatens to flood Southern California",
+     "brief": "The city of Los Angeles has declared a local emergency and evacuation orders have been issued for parts of Los Angeles County as an unusually strong El Niño-fed storm targets Southern California with…",
+     "link": "https://www.cnn.com/2026/11/29/weather/flooding-storm-southern-california-climate",
+     "published": "2026-11-29T12:00:00.000Z"
     }
    ]
   },
@@ -54,52 +54,52 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "Strong quake hits southern Mexico, no immediate reports of damage",
+     "title": "China launches Lijian-1 rocket carrying satellite group",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUl92Zmd3c0N4RmFMSG1Zb2hXMl9lTTBaUERhbUNFb1ZXSGpFcEtFODYzSnl3TVUyOWN4OFhqUWRQTklBOEZ5LUZxSFJ1a05PanQ3T2pLTTVxNDViTy1xTTFJMV81VTRxZ01zazNGOEs1em05YnNfcmpIRlZvam9ZLUFQVDJHUmJCUUVrU0JqVlBpTFo4TFllZEdmSi04OUxYTmhBTFVkVEU3N3lzR0JkRGY0TQ?oc=5",
-     "published": "2026-11-30T14:31:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa0MyNG04OC12bUVrRE1HeGluZ09MMVM1dW1hY3lzRnNQOWl5Y0R2dnVvd3BaSzE0XzVMeFYxQm9jR3lXeEQ0T2t2QVRaY0dILWlRVjFpeHZrTVNySzNoYm5LZDc1Sk9CTmtZZkRaMWV1Mlc0cnNOdE9PUkE5czk2Tk1kaGFHOUdUNHBncG1vZmRGZlVvams3bzU2eVlrYmwzd0JWQmsxSElFNHJiTG9MZm51QVM4QmU3aVE?oc=5",
+     "published": "2026-12-01T05:45:00.000Z"
     },
     {
-     "title": "For Egyptian taxi driver, road tragedy was a chilling reminder of dangers",
+     "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEJILS05eDRRNExkYnFRMDd1aWp3ZEhyYWtlVW92NU01T1FqdWhXT25ubjN0NmNCTE96Q1lodlFRbkU3TktUbjdiVy1mbW5aMF9MSkVvNFg5eFdqclRoLW5nNXB3eVJuX1p4NERBZ1JFbFAxVHdzZFJRdzFWaFBhaWhuTVhVS21UdnVDTE94TVpsWDAzTHV1b0JjTDhPMEpsdUtHNWpyUUJNNTQ0YlhVSHZPbWk2VVBmWkhIa193?oc=5",
-     "published": "2026-11-30T14:30:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41bXhMa1pNOWJNc3hWUUl4LVpSbVFyM1U3bk04d2FYS3NzV1NRNlFmLWR2Q1RoZkIyeWU5WkhJRGJZb3ZIRjc5QTNHa19vbFlFUDc2cDdYcGVqME5mQld0Y1Y0U0N4d2M3bFFmTGpmMnVMNEw2NmFKZkVxN2RKOTg?oc=5",
+     "published": "2026-12-01T05:36:57.000Z"
     },
     {
-     "title": "Man stabbed and killed while asleep, say Ipoh cops",
+     "title": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVm9lc2hmS1YzS2J3elBrdDI3TGd5WDZLU3VqSlEyZmVwZjFVX3AzUTIyellpdFFEUXNNcUpYaGpoaEVrUVZmZnNjcFR2QUV5SFNWVEEta3MtNTEtTUpBZmc4RHY4MmloYmpLMEN2VFZra1J0MXRBRXREUW5Wc0t1aHVJdURETDRFSWRjMW5mOWhmd1NkWHgxYVZTVUdYWFNW?oc=5",
-     "published": "2026-11-30T14:29:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV19vTWh0UzdfWEphOXFnU2hlM19wc3QtRGVrZi1GZU1FYmpPVllJU0lOd2Y1NkZ5MlRPUW1qTmR0cXY4NFVyMnMzMVZHcG1hcEpRbmxjclp1bi1RVTNVQy1GN2FFSGZ2TFRfVzZXczdvU2RaWHB6WWFNT05MX05uelQyaUhEWldoaXQ2dXY1X1ZIY1NLNjNFazk0ckdldlc1emZWQl9PS0xNZjhLV0N2NWdoQVU0cGFVTWFWUWVnaGM3ZjRtcnR5ZGxUVWFsc0k?oc=5",
+     "published": "2026-12-01T05:36:00.000Z"
     },
     {
-     "title": "Nvidia to deploy tracking tech, appoint security executives to tighten chip oversight",
+     "title": "Eonmetall to be delisted from Bursa Malaysia on Dec 4",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbWVIdWR5SGxnZ2VWWnFLUVpITk84a2l5d1p0amp0aGRaSkd5d1FNelIweldiaUJqTmRicUx0aklYZ0ZkelA2TEVIbmhUTzhmcmFVRW9OZ0hQVG5oQVpXT1NmXzZQcW1ydy01cEh3LWh4R3ZCcTRPZHE2YXk2WmxTREVMcnQ4QlJPTGZJbXFsaFdRc0VCU0tnT2RsV1FBMXdFWk5tUWZOOXBGdzQ?oc=5",
-     "published": "2026-11-30T14:22:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV0Nsd3VUNlZaeWpnM1RfX2lHVVM5bFNYYk5yclFWWV9DUmZhRWJ5NE02RmFVSzFjYmo3UGdobVhFbDNMTU5kRTJGYmtpTy1pVGo1OTdSdnpPUnBzN0tMV3YyNWZ6bS0zSWlNSGFEUVprbVlTaDl5ZmwybWpUQUdIOUhYd1pXQ1dHU0pHYlVGT1R4TzNHaEpmTFp0M1MwbmVTcEVaUUNaaTdWdWhIRTRYMzk3UEo?oc=5",
+     "published": "2026-12-01T05:29:00.000Z"
     },
     {
-     "title": "Myanmar and Thailand to step up joint monitoring of polluted border rivers",
+     "title": "Healthcare gets more expensive",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS2I0dzl0RHZNUGdFQS1wLXVnV3RMRUlQbnpRaTBkbnpZbjVKbXVLQ2NZcExsOTMtdHFBR3dPeXVJbmotQ1pyV085Q2hiWmlVQzlGZG5ncHY1T3NaSzY2UExRZ1FKMi1FVDA0VVlIUnJ5UEcybk5IdGVrZDlZd3Z5emRMLU8zekJpei1fZU9EaUU1d1NKZE1hNjRzVjBaQVBNcjJndVRfTUZ4M2FQV20xalpKU2J5MXRmN1p4UjAxSmFXMkh4SXdoYVczY1M0TllZTTR3?oc=5",
-     "published": "2026-11-30T14:01:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcThyWXkyMXZuOGZUZGVmQnZ2SGhYMlhuSjJuQ2hxZlkxLTZRZUoxSkx3clh3R3lKLWZuMkliY3Y5NGxXWUpSM0dpckJqajM0bkNrOVhqb09RSC1acWlSMFNRQlJfbEwwTUVMVWg2WHBnREpQTENJR2w5UFJxaktkUDl0OTdSU2hkd0xrQTBSTHBUYzIzc2c?oc=5",
+     "published": "2026-12-01T04:11:00.000Z"
     },
     {
-     "title": "UN warns of 'mass confiscation' of displaced Ukrainians' homes",
+     "title": "Candace Cameron Bure says she still gets ‘Full House’ residual checks",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYTJQNUZEd0ZTendfTVAzQ1ZGN1Y3cFZHMlAwa1NJcTBMSTJ0MDIyXzlDb1hoRU1PTXdqek5EN3IxU3dWaTBoUHpoeTN4ZDRRZnpiemlHOUNjcnN4TS1wSHQyelNOdzBUdFNVZDlqNEhnOUp2bVFRTUdXQ1hpb2k4T3dQLXJzbkxCSUp3cDdEZHYxRnF6SE14N0U0Y2tqdVY3NmwwcjZpSUpoM3AzcGJfeEs2RzZ1U3dN?oc=5",
-     "published": "2026-11-30T13:31:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSmpaZzdjd3M3ejduQk1EcjI1SExMNkZHSm5JRmlBLXREeUhsbEtlV2xMc1NXODdVeGxjaXRuOEc4N3hPY0ZPbUtFbkk2bVRNVDNOYnJyZGE5MlE5eFVtZHB2Zmo0OG5XeGxGUjYycDRrOXdSLXNOZEZ5UnVhSzAwZXRYanF6Ml9fYkQtZlBiX0JTQTBhYlNMU2JnWjk4MFZBNUJXMFVnNHVuY2pqVE15RnpocHJKbGlwUVh0M0tad0xOY2kxZ0ctZA?oc=5",
+     "published": "2026-12-01T04:05:00.000Z"
     },
     {
-     "title": "Increase in Johor dengue cases worrying, says Ling",
+     "title": "Pahang Sultan calls for urgent clean-up of Sungai Belat",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLWZ4SGhFWkZ1OHBVUWdUQjlXSk1LbGpEekdheXI4aWVpU1pwRzI0MU5UWDZZU3YzNHFSUnZ6TXRBX3pDZnZjT2xMMTQ1R0UxMk9uYTFKRklxLXlaYVBqeURpd2tuR3lSV3RNME1vUTU3NUJqVkljMU13QU5TV2licW9pOENnbHgyN2FNWGJNNmJ5UGx0TWZkYmd2NHRYV1dK?oc=5",
-     "published": "2026-11-30T13:04:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbTUwU2VzSkI5cTgzdGd0bGZETkpIeTBvSXhyZGE0ZlgteGxvUVhCS3k4NjlsbWF6SVBSQ0dSeFU4eEk1M19kVVY1WjItVGR2R0RZUVR4dkZucVNGQWFWblFENzdqTVkxazVGMFdPZHhVT1EyaFlnc3k3cXVMQ1RRdFNsSlF0Sk1kVElyN3hCSm1LaHU2VGt6b1dUVHloZnZRTUxZVFZUTlQ?oc=5",
+     "published": "2026-12-01T03:50:00.000Z"
     },
     {
-     "title": "IOI Properties prices S$200mil medium-term notes at 3.88%",
+     "title": "Football: Soccer-Ronaldo's son takes another step toward playing with his father at Al Nassr",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV3d5X3Nwck9OaWoxSFFSWG95TU9wQTVkakNKbWZIMHVEd19lVS1JWUtRbThzbTdfaFFDN0ZISTNfdjlUSF9TQWlPS3c1RDJHTGdBQmJ4R185Qk1VV1pmUEd0SHBrdTdnR2pFYmk3UXl5c05yQ1Z0aVJ2U0h4cTB0b1pCQ18wX1h4VkhpQ2FHWTdqSkstSGVScGMtQXhnZmtMeEphZTcwQmU5QWl4UVhlQVFSSlVMQQ?oc=5",
-     "published": "2026-11-30T12:51:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY0h6MV9qOXRaNWpxTWhMbzdFTnF5N0FwQjFnWmQwZVp1VWVWSkxTSjZLRWtnUWE2S1JORHdGanZ5b3ptTW1ka3FYTUtTTTY3RUdjUnV5T1FtY0hEODBlbzdibjRLNnNteWZkR3liQ2NUWldldDB2Z1JrdU5ReU0xUmFZd3dEeF9IWWY5ZkZKeWNXOEZRSzUtVnJ1SlBlVWloVzBnZ1c3RXVHcU5qLVF1MV9SZWN6NV83ZUJtaVpMSjV1bnlFSWdQNFo2bmNPQlI4a2dv?oc=5",
+     "published": "2026-12-01T03:41:00.000Z"
     }
    ]
   }
