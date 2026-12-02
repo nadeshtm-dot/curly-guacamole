@@ -1,51 +1,57 @@
 {
- "updated": "2026-12-01T06:37:42.485Z",
+ "updated": "2026-12-02T04:13:33.709Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "25-year-old dies after collapsing during Philadelphia Marathon, the second such death this month",
-     "brief": "A 25-year-old runner died of complications from a rare, but serious muscle condition, two days after collapsing during the Philadelphia Marathon last week, his family announced.",
-     "link": "https://www.cnn.com/2026/12/01/us/rhabdomyolysis-anthony-ellis-marathon-death-hnk",
-     "published": "2026-12-01T06:37:42.592Z"
+     "title": "MLB owners to lock out players when collective bargaining agreement expires tonight. Here’s what to know",
+     "brief": "The moment everyone knew was coming is finally here: Major League Baseball’s owners have locked out the players, beginning a work stoppage that threatens the start of the 2027 season.",
+     "link": "https://www.cnn.com/2026/12/01/sport/mlb-lockout-explainer",
+     "published": "2026-12-01T12:00:00.000Z"
     },
     {
-     "title": "Anthropic’s AI finds theoretical ways to attack data-protecting encryption",
-     "brief": "Anthropic announced Monday that it had achieved a mathematical breakthrough with potentially important implications for the future of cybersecurity – but experts say that future is still a way’s off.",
-     "link": "https://www.cnn.com/2026/11/30/tech/anthropic-ai-internet-cybersecurity",
-     "published": "2026-11-30T12:00:00.000Z"
+     "title": "‘Willful blindness’: Lawmakers slam Jensen Huang for unsatisfying answers on Nvidia scandal, chip smuggling",
+     "brief": "Lawmakers of both parties emerged from a marathon meeting with Nvidia CEO Jensen Huang Tuesday night deeply unsatisfied by his more than 11-hour testimony, with several raising concerns about national security risks…",
+     "link": "https://www.cnn.com/2026/12/01/politics/jensen-huang-testimony-capitol-hill-nvidia",
+     "published": "2026-12-01T12:00:00.000Z"
     },
     {
-     "title": "Super Bowl champion and Baltimore Ravens great Haloti Ngata dead at 42",
-     "brief": "Baltimore Ravens great Haloti Ngata has died at 42, the Oregon Ducks announced on social media.",
-     "link": "https://www.cnn.com/2026/11/30/sport/ravens-great-haloti-ngata-obit",
-     "published": "2026-11-30T12:00:00.000Z"
+     "title": "Judge orders Kalshi to temporarily block users in New York under 21 from betting on sports events",
+     "brief": "A state judge on Tuesday blocked Kalshi from allowing anyone in New York under the age of 21 from betting on sports on its prediction market platform until the case is decided next year.",
+     "link": "https://www.cnn.com/2026/12/01/politics/kalshi-ordered-temporarily-block-new-york-users-under-21",
+     "published": "2026-12-01T12:00:00.000Z"
     },
     {
-     "title": "Cause of FAA systems failure that grounded flights nationwide identified, contractor says",
-     "brief": "The Federal Aviation Administration’s main telecommunications contractor says it now knows what caused the widespread failure of the agency’s systems on November 13, leading to the FAA’s hours-long grounding of all…",
-     "link": "https://www.cnn.com/2026/11/30/us/cause-faa-systems-failure",
-     "published": "2026-11-30T12:00:00.000Z"
+     "title": "White House official says Lutnick will reschedule congressional testimony after GOP chairman blasts him for withdrawing",
+     "brief": "Commerce Secretary Howard Lutnick will agree to appear before the Senate Banking Committee in a rescheduled hearing over Nvidia and export controls, a White House official insisted late Tuesday, after the GOP…",
+     "link": "https://www.cnn.com/2026/12/01/politics/howard-lutnick-congressional-testimony",
+     "published": "2026-12-01T12:00:00.000Z"
     },
     {
-     "title": "Judge pauses firing squad execution for Fort Hood shooter Nidal Hasan",
-     "brief": "A federal judge on Monday paused the execution of Fort Hood shooter Nidal Hasan , three days before he was scheduled to face a military firing squad.",
-     "link": "https://www.cnn.com/2026/11/30/us/nidal-hasan-court-execution",
-     "published": "2026-11-30T12:00:00.000Z"
+     "title": "Weeks after ghosting Trump, North Korea’s Kim gets the red carpet treatment in China. Here’s why that matters",
+     "brief": "North Korean leader Kim Jong Un is in Beijing for his first state visit to China, weeks after he snubbed US President Donald Trump’s overtures to resume face-to-face talks.",
+     "link": "https://www.cnn.com/2026/12/01/asia/china-north-korea-kim-xi-visit-intl-hnk",
+     "published": "2026-12-01T12:00:00.000Z"
     },
     {
-     "title": "Top Democrat angrily claims Republican excluded key committee from Jensen Huang testimony",
-     "brief": "The top Democrat on the House Intelligence Committee angrily warned Monday that excluding the panel from an interview with Nvidia’s Jensen Huang “may delay getting to the truth” about “critical national security issues.”",
-     "link": "https://www.cnn.com/2026/11/30/politics/jensen-huang-nvidia-congress",
-     "published": "2026-11-30T12:00:00.000Z"
+     "title": "Exclusive: Trump administration rushed ICE training and stifled dissent, former acting agency leader tells CNN",
+     "brief": "The former acting director of Immigration and Customs Enforcement said the Trump administration has put unprecedented pressure on the agency, throttling internal dissent and changing tactics and training standards in…",
+     "link": "https://www.cnn.com/2026/12/01/politics/caleb-vitello-ice-training-trump",
+     "published": "2026-12-01T12:00:00.000Z"
     },
     {
-     "title": "Unusually strong storm supercharged by El Niño threatens to flood Southern California",
-     "brief": "The city of Los Angeles has declared a local emergency and evacuation orders have been issued for parts of Los Angeles County as an unusually strong El Niño-fed storm targets Southern California with…",
-     "link": "https://www.cnn.com/2026/11/29/weather/flooding-storm-southern-california-climate",
-     "published": "2026-11-29T12:00:00.000Z"
+     "title": "Warren Buffett was the anti-Jensen Huang",
+     "brief": "“Lose money for the firm, and I will be understanding; lose a shred of reputation for the firm, and I will be ruthless.”",
+     "link": "https://www.cnn.com/2026/12/01/business/warren-buffett-was-the-anti-jensen-huang",
+     "published": "2026-12-01T12:00:00.000Z"
+    },
+    {
+     "title": "John Wayne’s name to be stripped from LA area airport over actor’s controversial comments",
+     "brief": "Officials in Orange County, California, voted Tuesday to rename John Wayne Airport after renewed scrutiny over the film legend’s derogatory comments about Black, Native American and gay people.",
+     "link": "https://www.cnn.com/2026/12/01/us/john-waynes-airport-name",
+     "published": "2026-12-01T12:00:00.000Z"
     }
    ]
   },
@@ -54,58 +60,58 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "China launches Lijian-1 rocket carrying satellite group",
+     "title": "South Korea to introduce public AI service on December 15, minister says",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa0MyNG04OC12bUVrRE1HeGluZ09MMVM1dW1hY3lzRnNQOWl5Y0R2dnVvd3BaSzE0XzVMeFYxQm9jR3lXeEQ0T2t2QVRaY0dILWlRVjFpeHZrTVNySzNoYm5LZDc1Sk9CTmtZZkRaMWV1Mlc0cnNOdE9PUkE5czk2Tk1kaGFHOUdUNHBncG1vZmRGZlVvams3bzU2eVlrYmwzd0JWQmsxSElFNHJiTG9MZm51QVM4QmU3aVE?oc=5",
-     "published": "2026-12-01T05:45:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRk03aVFSX2dYbEFTLUhONlZTUlhMbjZKbndBcjFiTXBlQmNiUlRud3l5Q2xPeTJSYnBSVzE3cWF3QTVVcXFZZUEzZGMtbU5hNnlDV1pMbVJkNE45Y3dHcE1mLXdfMDZud3lUT203RXVXT3NnbDJZWGRwcVFhSVN5d3Y0UzUzODVSdUxZem0ydU1QbEliR01QNnhRMlZJdFZyV2h3ZTRqbE0tOUY2T0Ytbi05QTRralBNQ29aOUN1aTN6eFk?oc=5",
+     "published": "2026-12-02T03:23:00.000Z"
     },
     {
-     "title": "Latest",
+     "title": "Australian economy grows 0.3% in Q3, misses forecasts",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41bXhMa1pNOWJNc3hWUUl4LVpSbVFyM1U3bk04d2FYS3NzV1NRNlFmLWR2Q1RoZkIyeWU5WkhJRGJZb3ZIRjc5QTNHa19vbFlFUDc2cDdYcGVqME5mQld0Y1Y0U0N4d2M3bFFmTGpmMnVMNEw2NmFKZkVxN2RKOTg?oc=5",
-     "published": "2026-12-01T05:36:57.000Z"
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeXBaNnZ4OW5pWlZlMFNzSW9lbENNQWg4NUtMaklIWXRCUXNpdGhENTBjMGhiWDNJbnp2YTlScEJxRDYxRkFDV0lRb25NUnlrRlJlT002clpOUHJxcXdLa1dTdml0bUxtaHRnRkVxc0w1X2haWm5HZGM4RjBsNjhYVjZIdVJaS1JxTEJLMTZsbkpCcW5SaTJ2MTB0TTUxS1p4d3FCY2c4d1FNejMtLWdzZw?oc=5",
+     "published": "2026-12-02T03:18:00.000Z"
     },
     {
-     "title": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports",
+     "title": "UK summons China envoy for 'unacceptable' arms incident",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV19vTWh0UzdfWEphOXFnU2hlM19wc3QtRGVrZi1GZU1FYmpPVllJU0lOd2Y1NkZ5MlRPUW1qTmR0cXY4NFVyMnMzMVZHcG1hcEpRbmxjclp1bi1RVTNVQy1GN2FFSGZ2TFRfVzZXczdvU2RaWHB6WWFNT05MX05uelQyaUhEWldoaXQ2dXY1X1ZIY1NLNjNFazk0ckdldlc1emZWQl9PS0xNZjhLV0N2NWdoQVU0cGFVTWFWUWVnaGM3ZjRtcnR5ZGxUVWFsc0k?oc=5",
-     "published": "2026-12-01T05:36:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVnY5QVhZOWQ5N19VNUU4OWx5V1pQb1Z1NUstQWRQUjdiZ1E5MHZHV28xTjZlTm1DbnlHamJLRV9LTktfMy1rN3Q1TmI0T09HMFlySWI0SjBvUWN0MzdTbGliaU5DYzlZQ2l3Y0FpRUhDUHBkMlNSQTAtVWVDWTBZRVJYM0tZX1FpRlFoRzZldXh0cVZ0SnRKemV4STREOG9JOFktUC1EZTRJQ3l5VjhJdi1pV0gtTE1hZ1Y1T0lkZw?oc=5",
+     "published": "2026-12-02T02:58:00.000Z"
     },
     {
-     "title": "Eonmetall to be delisted from Bursa Malaysia on Dec 4",
+     "title": "Thai court upholds acquittal of ex-PM Thaksin in royal insult case",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV0Nsd3VUNlZaeWpnM1RfX2lHVVM5bFNYYk5yclFWWV9DUmZhRWJ5NE02RmFVSzFjYmo3UGdobVhFbDNMTU5kRTJGYmtpTy1pVGo1OTdSdnpPUnBzN0tMV3YyNWZ6bS0zSWlNSGFEUVprbVlTaDl5ZmwybWpUQUdIOUhYd1pXQ1dHU0pHYlVGT1R4TzNHaEpmTFp0M1MwbmVTcEVaUUNaaTdWdWhIRTRYMzk3UEo?oc=5",
-     "published": "2026-12-01T05:29:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeVRKb2VBbm9kcHYtMjhsS0JwOXJkSGNQSllXbXNtYU9ranRTMEhKZGtyNkpKWm9aZWN5bkRheVZXcDMxOXdwRnZBT19kX3o3MktZTFNXSXR3aDBENjNiVF9wTTU0aUh0TUV4SnZFNno5NERvSHRGLU9mdjAyZzNndG5BVnJYQ1Q2SlJlczF0LVM3U1d1czJ4Z2MzM0JJY0NPVFI3Y1JsaTVkcGVPYzlyeEtYbzMtQQ?oc=5",
+     "published": "2026-12-02T02:40:00.000Z"
     },
     {
-     "title": "Healthcare gets more expensive",
+     "title": "Sarawak polls: Cops approve 169 permits for ceramah, campaigning",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcThyWXkyMXZuOGZUZGVmQnZ2SGhYMlhuSjJuQ2hxZlkxLTZRZUoxSkx3clh3R3lKLWZuMkliY3Y5NGxXWUpSM0dpckJqajM0bkNrOVhqb09RSC1acWlSMFNRQlJfbEwwTUVMVWg2WHBnREpQTENJR2w5UFJxaktkUDl0OTdSU2hkd0xrQTBSTHBUYzIzc2c?oc=5",
-     "published": "2026-12-01T04:11:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZklCdjhrbklRdDhiUXVZNDdVcGlCR3hNNW9qMS1IYXdWY2IzTVd6VERCM0w0TmVhVGNIRlpQMGpUZ0kxTlZ3cHBBSHpMYkVKRjRYZWFMeWZpRnRmUnpPc0paektNcURtVXVyT2VtQWtyOGVvUWpMTm9ROG5EY3BiVVVsdlFINFBhUDhYWjU3dURMWlhMcUFtOW9uVFp4SHd3VEtqWG4wMVdpa09GazdkSkt3?oc=5",
+     "published": "2026-12-02T02:22:00.000Z"
     },
     {
-     "title": "Candace Cameron Bure says she still gets ‘Full House’ residual checks",
+     "title": "4.6 million traffic summonses remain unpaid, says Home Minister",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSmpaZzdjd3M3ejduQk1EcjI1SExMNkZHSm5JRmlBLXREeUhsbEtlV2xMc1NXODdVeGxjaXRuOEc4N3hPY0ZPbUtFbkk2bVRNVDNOYnJyZGE5MlE5eFVtZHB2Zmo0OG5XeGxGUjYycDRrOXdSLXNOZEZ5UnVhSzAwZXRYanF6Ml9fYkQtZlBiX0JTQTBhYlNMU2JnWjk4MFZBNUJXMFVnNHVuY2pqVE15RnpocHJKbGlwUVh0M0tad0xOY2kxZ0ctZA?oc=5",
-     "published": "2026-12-01T04:05:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSllfd0k1OHZVQjBEa3VLU2pkWW56QlAzRjZTTURRWWNQZ2xSZmc2NE9NUENDYm5BUjNHVUZqSmZMZF9vN2V5cUZCbExrRzl6dUJyQktpSnl4blZnWFA1Vlp0anJhTTdfTzFRWWJWdm1jcHE3a3AyUWMzLVdPcDduS1BwSmdLUzJtbWxmU05acnF2TGJmLUNDRk1PQjI0VzlIUldMQU81NktWOFpVMDFEaQ?oc=5",
+     "published": "2026-12-02T02:15:00.000Z"
     },
     {
-     "title": "Pahang Sultan calls for urgent clean-up of Sungai Belat",
+     "title": "Datasonic to acquire factory for RM50mil",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbTUwU2VzSkI5cTgzdGd0bGZETkpIeTBvSXhyZGE0ZlgteGxvUVhCS3k4NjlsbWF6SVBSQ0dSeFU4eEk1M19kVVY1WjItVGR2R0RZUVR4dkZucVNGQWFWblFENzdqTVkxazVGMFdPZHhVT1EyaFlnc3k3cXVMQ1RRdFNsSlF0Sk1kVElyN3hCSm1LaHU2VGt6b1dUVHloZnZRTUxZVFZUTlQ?oc=5",
-     "published": "2026-12-01T03:50:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSHRxWllXRmc4YkFNejREeGVUMWRsY1pJRnZVdEUyaEdvT191RUdMaE9odlZkTWNJVVphdHZXbDRkQkpRbExybkVORWUtTURET0RXQ21ycEhxRXNabFZRS2dqRVdvUnhIeElucXNwV3BSQWdzTEZ4aHd6WllscVlNZjJUTi1EZHRFRUZWQ1ZSTFg4c2pXbmFDV3N4RFp5M1Q1R1lF?oc=5",
+     "published": "2026-12-02T02:05:32.000Z"
     },
     {
-     "title": "Football: Soccer-Ronaldo's son takes another step toward playing with his father at Al Nassr",
+     "title": "MTT Shipping orders four more vessels",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY0h6MV9qOXRaNWpxTWhMbzdFTnF5N0FwQjFnWmQwZVp1VWVWSkxTSjZLRWtnUWE2S1JORHdGanZ5b3ptTW1ka3FYTUtTTTY3RUdjUnV5T1FtY0hEODBlbzdibjRLNnNteWZkR3liQ2NUWldldDB2Z1JrdU5ReU0xUmFZd3dEeF9IWWY5ZkZKeWNXOEZRSzUtVnJ1SlBlVWloVzBnZ1c3RXVHcU5qLVF1MV9SZWN6NV83ZUJtaVpMSjV1bnlFSWdQNFo2bmNPQlI4a2dv?oc=5",
-     "published": "2026-12-01T03:41:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTXhKVW10TlpNaDU1WjRYR1JoU3RraFlDSzMzSFR6cnAtekwxQXpISnViV25qNWNrVWlISms1LXFPRi1Xc0hfNmNReEpLY2tVbXpvdGVuVlI0Y1VjM2hTYUNzVVBTdXd3ODRGQmR1SEx4RHNxZmFPaXJpb3dvMENTZGI4T1g2RF9uaEJlSUluVFM1SGlfVmRQa1BkVHkyM3M?oc=5",
+     "published": "2026-12-02T01:53:02.000Z"
     }
    ]
   }
  },
  "log": [
-  "CNN: 7 items from https://lite.cnn.com/",
+  "CNN: 8 items from https://lite.cnn.com/",
   "The Star: https://www.thestar.com.my/rss/News/Nation -> 404",
   "The Star: https://www.thestar.com.my/rss/News -> 404",
   "The Star: 8 items from https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en"
