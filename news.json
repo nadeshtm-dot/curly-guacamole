@@ -1,56 +1,56 @@
 {
- "updated": "2026-12-02T04:13:33.709Z",
+ "updated": "2026-12-03T04:46:49.854Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "MLB owners to lock out players when collective bargaining agreement expires tonight. Here’s what to know",
-     "brief": "The moment everyone knew was coming is finally here: Major League Baseball’s owners have locked out the players, beginning a work stoppage that threatens the start of the 2027 season.",
-     "link": "https://www.cnn.com/2026/12/01/sport/mlb-lockout-explainer",
+     "title": "Trump administration unveils plan to overhaul school meals, first proposed US definition of ultraprocessed foods",
+     "brief": "The Trump administration released a long-anticipated proposed federal definition of ultraprocessed foods on Wednesday, but it is not likely to have an immediate effect on the foods that Americans eat.",
+     "link": "https://www.cnn.com/2026/12/02/health/school-meals-ultraprocessed-foods-wellness",
+     "published": "2026-12-02T12:00:00.000Z"
+    },
+    {
+     "title": "Nobel Peace Prize chair ousted in shock move just days before awarding ceremony",
+     "brief": "The leader of the Nobel Peace Prize committee will not serve a new term on the award body, Norway’s ruling Labour Party said on Wednesday without giving a reason, in a sign of unusual turmoil around the prestigious…",
+     "link": "https://www.cnn.com/2026/12/02/europe/nobel-prize-leader-ousted-trump-intl-hnk",
+     "published": "2026-12-02T12:00:00.000Z"
+    },
+    {
+     "title": "Lawmakers say top Nvidia lawyer contradicted CEO Jensen Huang in candid testimony on Capitol Hill",
+     "brief": "The Republican lawmakers who questioned Nvidia General Counsel Tim Teter behind closed doors Wednesday said he was forthright in his answers — in stark contrast to the testimony from Nvidia CEO Jensen Huang, who…",
+     "link": "https://www.cnn.com/2026/12/02/politics/nvidia-tim-teter-testimony-congress",
+     "published": "2026-12-02T12:00:00.000Z"
+    },
+    {
+     "title": "Rubio warns of ‘unimaginable’ dangers of Ukraine war spreading",
+     "brief": "US Secretary of State Marco Rubio on Wednesday warned that the threat of the conflict in Ukraine spreading to other countries poses “unimaginable” dangers, as he stressed the importance of ending the war.",
+     "link": "https://www.cnn.com/2026/12/02/europe/rubio-dangers-ukraine-war-spreading-intl",
+     "published": "2026-12-02T12:00:00.000Z"
+    },
+    {
+     "title": "As officials investigate fires at two Texas mosques, some blame anti-Muslim hate",
+     "brief": "Two fires at separate Texas mosques early Tuesday have prompted a national civil rights group to condemn anti-Muslim hate and offer a reward for information about what happened.",
+     "link": "https://www.cnn.com/2026/12/02/us/texas-mosques-fire",
+     "published": "2026-12-02T12:00:00.000Z"
+    },
+    {
+     "title": "House Republicans close in on stock trading ban that would include the White House",
+     "brief": "Key House Republicans are driving toward a deal to ban stock trading by lawmakers, the president and the judicial branch, a major step on an issue that has divided lawmakers in both parties for years.",
+     "link": "https://www.cnn.com/2026/12/02/politics/house-republicans-stock-trading-ban",
+     "published": "2026-12-02T12:00:00.000Z"
+    },
+    {
+     "title": "Fort Hood shooter Nidal Hasan’s execution will proceed on Saturday, Army says, after government wins appeal",
+     "brief": "The execution of Fort Hood shooter Nidal Hasan will proceed on Saturday, the Army said Wednesday, after appellate judges ruled it could move forward and agreed with the US government’s request to lift a court-ordered…",
+     "link": "https://www.cnn.com/2026/12/01/us/fort-hood-nidal-hasan-execution-stay",
      "published": "2026-12-01T12:00:00.000Z"
     },
     {
-     "title": "‘Willful blindness’: Lawmakers slam Jensen Huang for unsatisfying answers on Nvidia scandal, chip smuggling",
-     "brief": "Lawmakers of both parties emerged from a marathon meeting with Nvidia CEO Jensen Huang Tuesday night deeply unsatisfied by his more than 11-hour testimony, with several raising concerns about national security risks…",
-     "link": "https://www.cnn.com/2026/12/01/politics/jensen-huang-testimony-capitol-hill-nvidia",
-     "published": "2026-12-01T12:00:00.000Z"
-    },
-    {
-     "title": "Judge orders Kalshi to temporarily block users in New York under 21 from betting on sports events",
-     "brief": "A state judge on Tuesday blocked Kalshi from allowing anyone in New York under the age of 21 from betting on sports on its prediction market platform until the case is decided next year.",
-     "link": "https://www.cnn.com/2026/12/01/politics/kalshi-ordered-temporarily-block-new-york-users-under-21",
-     "published": "2026-12-01T12:00:00.000Z"
-    },
-    {
-     "title": "White House official says Lutnick will reschedule congressional testimony after GOP chairman blasts him for withdrawing",
-     "brief": "Commerce Secretary Howard Lutnick will agree to appear before the Senate Banking Committee in a rescheduled hearing over Nvidia and export controls, a White House official insisted late Tuesday, after the GOP…",
+     "title": "Lutnick reschedules Senate testimony after GOP blowback – and it appears the hearing will be public",
+     "brief": "Commerce Secretary Howard Lutnick has agreed once again to appear before the Senate Banking Committee over Nvidia and export controls, backing down in the face of GOP criticism over his withdrawal from an earlier…",
      "link": "https://www.cnn.com/2026/12/01/politics/howard-lutnick-congressional-testimony",
-     "published": "2026-12-01T12:00:00.000Z"
-    },
-    {
-     "title": "Weeks after ghosting Trump, North Korea’s Kim gets the red carpet treatment in China. Here’s why that matters",
-     "brief": "North Korean leader Kim Jong Un is in Beijing for his first state visit to China, weeks after he snubbed US President Donald Trump’s overtures to resume face-to-face talks.",
-     "link": "https://www.cnn.com/2026/12/01/asia/china-north-korea-kim-xi-visit-intl-hnk",
-     "published": "2026-12-01T12:00:00.000Z"
-    },
-    {
-     "title": "Exclusive: Trump administration rushed ICE training and stifled dissent, former acting agency leader tells CNN",
-     "brief": "The former acting director of Immigration and Customs Enforcement said the Trump administration has put unprecedented pressure on the agency, throttling internal dissent and changing tactics and training standards in…",
-     "link": "https://www.cnn.com/2026/12/01/politics/caleb-vitello-ice-training-trump",
-     "published": "2026-12-01T12:00:00.000Z"
-    },
-    {
-     "title": "Warren Buffett was the anti-Jensen Huang",
-     "brief": "“Lose money for the firm, and I will be understanding; lose a shred of reputation for the firm, and I will be ruthless.”",
-     "link": "https://www.cnn.com/2026/12/01/business/warren-buffett-was-the-anti-jensen-huang",
-     "published": "2026-12-01T12:00:00.000Z"
-    },
-    {
-     "title": "John Wayne’s name to be stripped from LA area airport over actor’s controversial comments",
-     "brief": "Officials in Orange County, California, voted Tuesday to rename John Wayne Airport after renewed scrutiny over the film legend’s derogatory comments about Black, Native American and gay people.",
-     "link": "https://www.cnn.com/2026/12/01/us/john-waynes-airport-name",
      "published": "2026-12-01T12:00:00.000Z"
     }
    ]
@@ -60,52 +60,52 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "South Korea to introduce public AI service on December 15, minister says",
+     "title": "Bangladesh ex-PM Hasina defers planned return to the country, local media says",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRk03aVFSX2dYbEFTLUhONlZTUlhMbjZKbndBcjFiTXBlQmNiUlRud3l5Q2xPeTJSYnBSVzE3cWF3QTVVcXFZZUEzZGMtbU5hNnlDV1pMbVJkNE45Y3dHcE1mLXdfMDZud3lUT203RXVXT3NnbDJZWGRwcVFhSVN5d3Y0UzUzODVSdUxZem0ydU1QbEliR01QNnhRMlZJdFZyV2h3ZTRqbE0tOUY2T0Ytbi05QTRralBNQ29aOUN1aTN6eFk?oc=5",
-     "published": "2026-12-02T03:23:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMHhndjlXX0NmWUxfdTQ5dEpUTFd0RWNUUmtMbklzNXRsSURUdVBrU25tQWdmdVJkaVlVR0EyUDdwQjl6dmFJWmhubmFKcnk4M1Eyc2RZUkR6Y21XZHBWQ3RxNVYyN1VWVExoTnBQb28wVU1YLUVsZmxyTjR4TmRPQzdWOXJyNkdNSHVlNHd6YnZkNzV2QjNQUVRoOE80TXdhTGpFVHRpSUlFX1ZYQ3FaT0hwVDBlTHhfemtJRVRvalA4U1pS?oc=5",
+     "published": "2026-12-03T03:48:00.000Z"
     },
     {
-     "title": "Australian economy grows 0.3% in Q3, misses forecasts",
+     "title": "Over 300,000 PWD to benefit from RM1.5bil aid allocation, says Anwar",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeXBaNnZ4OW5pWlZlMFNzSW9lbENNQWg4NUtMaklIWXRCUXNpdGhENTBjMGhiWDNJbnp2YTlScEJxRDYxRkFDV0lRb25NUnlrRlJlT002clpOUHJxcXdLa1dTdml0bUxtaHRnRkVxc0w1X2haWm5HZGM4RjBsNjhYVjZIdVJaS1JxTEJLMTZsbkpCcW5SaTJ2MTB0TTUxS1p4d3FCY2c4d1FNejMtLWdzZw?oc=5",
-     "published": "2026-12-02T03:18:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObjVaMjFCY1Z0N2R0V2NLX3FSbG9WOWU2V1JDZ2U1TnoxTVdiWEFPTXVOS2pwTGl2RXNXSC1OWi1PNXFjM2hjR3hTMTA2bjdSMmoyd1h4ZGtOeVlmS2tSZlhKR3hyT1FyMnBDdkxNOVpDMllNSzFRUzdNc2V1MkhLT2ROU21uUVBSM3Y0SnVHZ0JNSnUtZGlIOUJnR2ljZGZOOXQ3YXdNVDRZNXdGaEN5YkNPVmxjUQ?oc=5",
+     "published": "2026-12-03T03:32:00.000Z"
     },
     {
-     "title": "UK summons China envoy for 'unacceptable' arms incident",
+     "title": "DayOne cuts ties with MegaSpeed after US chip curbs, Bloomberg News reports",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVnY5QVhZOWQ5N19VNUU4OWx5V1pQb1Z1NUstQWRQUjdiZ1E5MHZHV28xTjZlTm1DbnlHamJLRV9LTktfMy1rN3Q1TmI0T09HMFlySWI0SjBvUWN0MzdTbGliaU5DYzlZQ2l3Y0FpRUhDUHBkMlNSQTAtVWVDWTBZRVJYM0tZX1FpRlFoRzZldXh0cVZ0SnRKemV4STREOG9JOFktUC1EZTRJQ3l5VjhJdi1pV0gtTE1hZ1Y1T0lkZw?oc=5",
-     "published": "2026-12-02T02:58:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZDZsTGdxSmRlTEY5VmxjeTdRaXRKaU1ncko0ZFByOTBjY1hSbG5BUGN4YnU1a1FHaVFRNUNwRHFpbTNtaDlYUWFBNGF1N05qV2pnQ2QxSjFuTDhGRndpWnBCTVVCYVNtc2JpdUVJSEFRdlNsbUNia0doZkgxYU5ZbnI5b0tGZDZyVHQzZnB6bTNYb29ZcVh2YnRzdWVmSkVYMk85Vk1zNnBXM1ZpbWlZcnA4bF95VUtmcGxRZ21jUm9fWEFWRDhIaklCR3JBeDBj?oc=5",
+     "published": "2026-12-03T03:26:00.000Z"
     },
     {
-     "title": "Thai court upholds acquittal of ex-PM Thaksin in royal insult case",
+     "title": "SPM resits necessary owing to extent of leaks, says Saifuddin",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeVRKb2VBbm9kcHYtMjhsS0JwOXJkSGNQSllXbXNtYU9ranRTMEhKZGtyNkpKWm9aZWN5bkRheVZXcDMxOXdwRnZBT19kX3o3MktZTFNXSXR3aDBENjNiVF9wTTU0aUh0TUV4SnZFNno5NERvSHRGLU9mdjAyZzNndG5BVnJYQ1Q2SlJlczF0LVM3U1d1czJ4Z2MzM0JJY0NPVFI3Y1JsaTVkcGVPYzlyeEtYbzMtQQ?oc=5",
-     "published": "2026-12-02T02:40:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcjR6LXNJa0pfWlZzWGt1Y2VXSHJCMkcwcHF6b0VjTmwzTWdXSW5rMGxlMXE5UGFidkpOWnRlMWotSUpJN2lfdWlxeWFmdkpORlhOYi15ay11R1k3ekYtUDI5THlvc05Ma0VuZGY2UEJUMS1kMV92SklwNm9COVZnWFNLWnJKWDJqa2lfTTNOZDl2N3dQVDZVYjBIZktRTXFINmwtUTdfRVJnT2ZBcUpr?oc=5",
+     "published": "2026-12-03T02:57:00.000Z"
     },
     {
-     "title": "Sarawak polls: Cops approve 169 permits for ceramah, campaigning",
+     "title": "Floods: Shah Alam council to refund compounds paid in affected areas",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZklCdjhrbklRdDhiUXVZNDdVcGlCR3hNNW9qMS1IYXdWY2IzTVd6VERCM0w0TmVhVGNIRlpQMGpUZ0kxTlZ3cHBBSHpMYkVKRjRYZWFMeWZpRnRmUnpPc0paektNcURtVXVyT2VtQWtyOGVvUWpMTm9ROG5EY3BiVVVsdlFINFBhUDhYWjU3dURMWlhMcUFtOW9uVFp4SHd3VEtqWG4wMVdpa09GazdkSkt3?oc=5",
-     "published": "2026-12-02T02:22:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWMtYTdIaDU0QVV0YkV4b0xSektFN2tOTGVZTTZmbl85LS1EZ3JROXF1WXhlc1JaT2NZLUdWOEFGZTNmaE5CUTVMZ3VtQlRHWFJQNEJxeGNMN2N5QVJad3d2RzZXSkdSLUJ1NUNFLWFJeG5GVGxDbG5kT1hYSUNhNmtrdFYyZm9xUlcxZlYtdFc3QmZneG5OcnBlaHNrMHIwRGJLVVZQY0tBRXNQZnpycUJCaFQxanJMb3hic1hxZw?oc=5",
+     "published": "2026-12-03T02:43:00.000Z"
     },
     {
-     "title": "4.6 million traffic summonses remain unpaid, says Home Minister",
+     "title": "Travellers can clear Singapore, Malaysia immigration at Woodlands North before taking RTS Link to JB",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSllfd0k1OHZVQjBEa3VLU2pkWW56QlAzRjZTTURRWWNQZ2xSZmc2NE9NUENDYm5BUjNHVUZqSmZMZF9vN2V5cUZCbExrRzl6dUJyQktpSnl4blZnWFA1Vlp0anJhTTdfTzFRWWJWdm1jcHE3a3AyUWMzLVdPcDduS1BwSmdLUzJtbWxmU05acnF2TGJmLUNDRk1PQjI0VzlIUldMQU81NktWOFpVMDFEaQ?oc=5",
-     "published": "2026-12-02T02:15:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdzlBRl8xUmVmYmxzVndMZW1DOGRiMUFFNkhBcTIzMmhYcTM4X3dOcEdGcVkzSi1QcHVMQkRQRUQzSi0yejI5NGJCU04yS1l6VC1ESTlDYkRtV2I5RUtWYzZaeVVRNmt2VHViWlNRUHF0a19YMHRjbWhZcFNEdVBlQmlLZ1hsY3ljR2FNOGtwVXQxSzBRakxIamdvRGVYY0dIQ1Y1eWlwV3lhTTVPcnNZa0d3M0RSR21zR2pEbHY4TjlIcVNENmJJRkNJVVNGUUtzYThtYVVVZ3JPS010MmpPUTBnVmNpcDhFTmd5Mmp0YlhEMlR1?oc=5",
+     "published": "2026-12-03T02:29:00.000Z"
     },
     {
-     "title": "Datasonic to acquire factory for RM50mil",
+     "title": "Viral CCTV footage, said to show leaked SPM papers being photographed, sparks concern",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSHRxWllXRmc4YkFNejREeGVUMWRsY1pJRnZVdEUyaEdvT191RUdMaE9odlZkTWNJVVphdHZXbDRkQkpRbExybkVORWUtTURET0RXQ21ycEhxRXNabFZRS2dqRVdvUnhIeElucXNwV3BSQWdzTEZ4aHd6WllscVlNZjJUTi1EZHRFRUZWQ1ZSTFg4c2pXbmFDV3N4RFp5M1Q1R1lF?oc=5",
-     "published": "2026-12-02T02:05:32.000Z"
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaTBRbVFLNXRRV1JRa2V5emdoSHlHcVl2SlNvcVNVaWNUT0ZCVmVNNFRxSzhtbTU4UG1CeV9lTmpuTGhYYXJFZ2JQZ25jVks1TlByTnRiN2ltVC12dWMzckx4RF9fQlNBNTVEN0lzcFZFaER2MXVUcndzT254b1NlVU8tdUxGSXE4ZU5nRkFsV1phaUpHTmNSVWZGMm1XMFZIeW52NEd3UzRsWEJKTG1WSGNaS0dTQnlGQjl1SHJUNDhXc0FiS2FfUE9mMzZNdw?oc=5",
+     "published": "2026-12-03T02:26:00.000Z"
     },
     {
-     "title": "MTT Shipping orders four more vessels",
+     "title": "When the heart suddenly stops",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTXhKVW10TlpNaDU1WjRYR1JoU3RraFlDSzMzSFR6cnAtekwxQXpISnViV25qNWNrVWlISms1LXFPRi1Xc0hfNmNReEpLY2tVbXpvdGVuVlI0Y1VjM2hTYUNzVVBTdXd3ODRGQmR1SEx4RHNxZmFPaXJpb3dvMENTZGI4T1g2RF9uaEJlSUluVFM1SGlfVmRQa1BkVHkyM3M?oc=5",
-     "published": "2026-12-02T01:53:02.000Z"
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSndaaFhvUm1kMUpOYktkU0tWSTByZTZhMFpxWElEbXRoZkV5WVE1U1AtZ1VVa3drdl9LdHFsX2FqaW45S05UZkxxWkxzcUIzZUZCMXViLTI5QXdGWVE5MG84eXlvOUxlMVIyTWJheGFlMU42RGJQNlJtcXFKc2hRd2VMZFhyS2w0RV94Rw?oc=5",
+     "published": "2026-12-03T02:00:00.000Z"
     }
    ]
   }
