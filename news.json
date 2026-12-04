@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-04T05:49:24.308Z",
+ "updated": "2026-12-04T14:37:12.136Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "DoorDash says customer data exposed in AI-assisted breach",
-     "brief": "DoorDash revealed Thursday apparent hackers recently used “AI tools” to access customer data, including home addresses and contact details, of its users across the US, Canada, Australia and New Zealand.",
-     "link": "https://www.cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk",
-     "published": "2026-12-04T05:49:24.485Z"
+     "title": "Anti-government protesters gather across Lebanon in ‘day of rage’ called by Hezbollah",
+     "brief": "Protesters gathered outside mosques across Lebanon on Friday after Hezbollah called for nationwide sit-ins against a cabinet decision to tackle its weapons transfers, intensifying the confrontation between the…",
+     "link": "https://www.cnn.com/2026/12/04/middleeast/anti-government-protesters-lebanon-intl",
+     "published": "2026-12-04T14:37:12.357Z"
     },
     {
-     "title": "Huang came to quell a scandal. He sent it into the stratosphere",
+     "title": "Five killed in incident at secretive Russian nuclear research facility, authorities say",
+     "brief": "Five people have been killed after a fire broke out at a key Russian nuclear research facility, local officials reported Friday.",
+     "link": "https://www.cnn.com/2026/12/04/europe/fatalities-research-institute-russian-nuclear-center-intl",
+     "published": "2026-12-04T14:36:12.414Z"
+    },
+    {
+     "title": "Amanda Seyfried opened up about THAT dinner scene in ‘You Can See Everything’",
+     "brief": "The second act of “ You Can See Everything ,” Nathan Fielder and Lance Oppenheim’s meta-documentary about Theranos founder Elizabeth Holmes , can feel discombobulating for audiences.",
+     "link": "https://www.cnn.com/2026/12/04/entertainment/amanda-seyfried-you-can-see-everything-holmes",
+     "published": "2026-12-04T14:35:12.412Z"
+    },
+    {
+     "title": "‘New avenues for corruption’: Democrats want answers from Trump on Venezuelan oil ‘gift’",
+     "brief": "Six Democratic Senators plan to send a letter to top Trump administration officials Friday, asking for details about the extraordinary arrangement that led two tankers to deposit 1 million barrels of Venezuelan oil…",
+     "link": "https://www.cnn.com/2026/12/04/business/venezuelan-oil-trump-investigation",
+     "published": "2026-12-04T14:34:12.393Z"
+    },
+    {
+     "title": "The US unexpectedly lost 6,000 jobs in November, raising fresh questions about the labor market",
+     "brief": "The labor market may be on shakier ground than previously thought: The US economy unexpectedly shed jobs for the second time in five months, losing 6,000 jobs in November, according to data released Friday by the…",
+     "link": "https://www.cnn.com/2026/12/04/economy/us-jobs-report-november",
+     "published": "2026-12-04T14:33:12.407Z"
+    },
+    {
+     "title": "Melania Trump goes it alone on Russia and Ukraine talks, without her husband’s envoys",
+     "brief": "A New York real estate investor and President Donald Trump’s son-in-law have been the face of his unsuccessful efforts to end Russia’s war against Ukraine.",
+     "link": "https://www.cnn.com/2026/12/04/politics/melania-trump-russia-ukraine-ceasefire",
+     "published": "2026-12-04T14:32:12.405Z"
+    },
+    {
+     "title": "Jensen Huang’s surreal testimony just made things worse for the White House",
      "brief": "“There’s going to be more to come,” said South Carolina Sen.",
      "link": "https://www.cnn.com/2026/12/04/politics/huang-testimony-congress-next",
-     "published": "2026-12-04T05:47:24.515Z"
+     "published": "2026-12-04T14:31:12.388Z"
     },
     {
-     "title": "How young love, money and greed led to an influencer’s murder",
-     "brief": "In densely packed Hong Kong, where eye-watering real-estate prices thwart countless home-ownership dreams, nothing says trust more than putting a property in someone else’s name.",
-     "link": "https://www.cnn.com/2026/12/03/china/hong-kong-crime-abby-choi-murder-trial-intl-hnk",
-     "published": "2026-12-03T12:00:00.000Z"
-    },
-    {
-     "title": "Jared Kushner sues Simon & Schuster and journalist over book alleging foreign bribery",
-     "brief": "Jared Kushner sued investigative journalist Matthew Cole and publisher Simon & Schuster for defamation Thursday over a book alleging that President Donald Trump’s son-in-law engaged in a secret foreign bribery scheme.",
-     "link": "https://www.cnn.com/2026/12/03/media/jared-kushner-simon-and-schuster-matthew-cole-lawsuit",
-     "published": "2026-12-03T12:00:00.000Z"
-    },
-    {
-     "title": "Exclusive: Huang held a high-level security clearance between 2019 and earlier this year, sources say",
-     "brief": "Jensen Huang was granted a highly restricted security clearance by the Department of Energy in 2019, giving him access to the nation’s nuclear secrets, and maintained a top-level clearance as recently as March of…",
-     "link": "https://www.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019",
-     "published": "2026-12-03T12:00:00.000Z"
-    },
-    {
-     "title": "Famed NFL announcer team Troy Aikman and Joe Buck to break up after Super Bowl LXI, agent says",
-     "brief": "Any hopes of Troy Aikman and ESPN agreeing to an extension appear to be nonexistent.",
-     "link": "https://www.cnn.com/2026/12/03/sport/aikman-buck-break-up-nfl-super-bowl",
-     "published": "2026-12-03T12:00:00.000Z"
-    },
-    {
-     "title": "Democrats just secured 260 House seats. Here’s what that historic majority means",
-     "brief": "At long last, we know how big Democrats’ House majority will be.",
-     "link": "https://www.cnn.com/2026/12/03/politics/democrats-history-house-2026-election",
-     "published": "2026-12-03T12:00:00.000Z"
-    },
-    {
-     "title": "2 Texas mosques set on fire. Civil rights leaders blame anti-Muslim hate",
-     "brief": "Two Texas mosques were set on fire early Tuesday, prompting a federal investigation and a national civil rights group to condemn anti-Muslim hate and offer a reward for information about what happened.",
-     "link": "https://www.cnn.com/2026/12/02/us/texas-mosques-fire",
-     "published": "2026-12-02T12:00:00.000Z"
+     "title": "The smallest school in major college football is on the verge of the biggest season in its history",
+     "brief": "For most of his adult life, Melton lived his life as just an ordinary Joe – or John, as it were – raising two kids with his wife Teresa and working hard.",
+     "link": "https://www.cnn.com/2026/12/04/sport/wake-forest-acc-championship",
+     "published": "2026-12-04T14:30:12.410Z"
     }
    ]
   },
@@ -60,52 +60,52 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "At least 15 dead in India's Odisha from suspected fake liquor",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX3NHRFdrN0dndDhtLTJFYU8zeERGa2NrSUlMTklBdWhIbVVJeERRUGRFdWc4c1hBLWJfaTNtZEI4MFNHTjZuckVtaVdlTFFPUEd6Umo2dWpqTi1FX0VaeE5IamVmakhPZE8xQnBHTGNUc1NodmRYSS1sSl9VZXdxRTNINURlbnFJMDhWUk9rSXRrLWxFQ0hjX3UyekZLZjB1MW0xODJaMl9DWmFnTGhCWU9B?oc=5",
-     "published": "2026-12-04T05:00:00.000Z"
-    },
-    {
-     "title": "Six years after the Covid-19 pandemic",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRXBDYjZnVy13V2paMmNud3pUVDY4aDFXMXgzd29lUFptS0M4dWx0Z3RIdGllV200SmpUSmpJaEIzU3U5dnI1V1k2X1BjYnoydWJuWGplLWpqekpaRWpENDZ2SWRuOEJfWUxSQXRUY1VfbnJ4TFY3SDhKa1FUcElodWxaSFpicGhkUlFzeU1NSWUzckJKUmdfZzY4UVBCR0k2SEQtbFVNRFJ1R1VNWHd1cQ?oc=5",
-     "published": "2026-12-04T02:00:00.000Z"
-    },
-    {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbUFLWXRTZUdROFB0ckhwbTJ4M1FRa0t1bmVUbzlWcy16bEhmQnJhcksycXc1RHV2VTl1dE5DRDZJQnZPX1Nxb21EXzBDbm9UNGRiMTBxYnA5OElmMkxfallwSEFzVlNLX29QQnFQMTN4YjFIV0F0RVRoMUF5dGV4OEpqLTRySXhEeGEweW1leGp4NllIZ0xJOXRUVXNrUQ?oc=5",
-     "published": "2026-12-04T01:54:38.000Z"
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY3poNU11OTZDUzZVejU3dF9YWkxzbTQ0cVlnTkszYmpHRWl1czFQcHUyTkhHUzQ4bHV6SzJJdmdrQUNiM3BlQTZOemdKcGdQNHJGQm42WklNbVBJU3dYOVh4UUotcUpoU0VnbmJfNWNlZnJRTWlKMTYtWEdDQ1R1RGV3TWJOcjlYUHNlX2E5ZjdiWVdFTUE?oc=5",
+     "published": "2026-12-04T14:20:36.000Z"
     },
     {
-     "title": "NATGATE-HA (0270HA), NATGATE-HA: PW NATIONGATE HOLDINGS BERHAD (KIBB) - Market Watch",
+     "title": "Floods: Number of evacuees drops in Selangor, Perak, no changes in Melaka",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56TWJPWnpsNHUyZVYyQ19URnE0ZzJ4S09aNWlaYzA5N1VGSDB1RFJXU01hR3hWaEl4UE1KRFJqV2g4enl2dFR6X1hvYXlieWdveUdmLWpGRndkd3l3OXJxWXpnRGpKQXpHbDZUZFpuYjJ5dEpuamYxN1R5bnFFX3c?oc=5",
-     "published": "2026-12-04T01:53:26.000Z"
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUGtMUmtWUnBMaDBUOVJZQzdvX0RyeDNrMXlUSV9QLTNSNi1MT1FSdndlMmlrOXVkaXZoT1dzRm9VMlJfbFlOSnFGS0lJck5jWEZTRF83ZHF5ZUV2Y0xVYkE2Q01WWEJhMUxpcG40aVI0WTRZLW1yTko5YkFhZkU1VkxPcU56U1lia252d2szR2V2c3FJQjlITUpxb1BKRnFldmdoU09yTVZfcmtCS2Y0R2xTRzdyOTRwMm42dA?oc=5",
+     "published": "2026-12-04T12:31:00.000Z"
     },
     {
-     "title": "Sydney swelters as Australia's first major bushfire-season heatwave takes hold",
+     "title": "Woman’s leap into Melaka River to save dog wins netizens’ admiration",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaWY4RTBXRDFGS1FaRjRZcEhrSy0wRVR3dm14WDF1WV8zck1FZnVOUTJweGZGNjh6OXNqdkc5S0hiRENjWC1GeEdDX1B4Q3BtRDl2OUJJQUVUUkU5Zm5ibTlrYy0ybGR3aHF2Mm4yOUZMMGlROGc5aDVFRFBIcm1tZl9vV3NEd0d1X05hUmx4ZWZGU3FBWGVLemI4aTNGNlN2eHNIZV9TWmJJUkl3SXVnNGtHNlB2dVdRRDVNT1hkU3JkdFF0eWozdw?oc=5",
-     "published": "2026-12-04T01:09:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNEZQT1dUZVlsVVE4Z0hvZjNvMjE4MEdpY1NlZ291M2pGTk1icjR4dnJwcE9Lc3BhaU94cmROc1Nrd1U2THY2bTN3bktyQVltQnR5a2o2VEhLYXc2U3d6QUhIb2daSUNIMzZoY2JOb3hOd3JBWFpXX3JUMHVrUlk1amZKX3dHNkxIZ0JQdndpZktuT1ZBSWtpUEhEcy13VFR2Tm51ZDM3TW1DQ0pHakM1R1hKOWNBdTA?oc=5",
+     "published": "2026-12-04T12:23:00.000Z"
     },
     {
-     "title": "DoorDash says AI-powered attack exposed user contact information",
+     "title": "Nepal landslide: PM orders death certs to be expedited",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOajEyOXZYLUxuUGVrX2ZMYV9ZMXZyTmxwbTJSSGVESG1xOWlRUDkwaURaNndvQ1I1X3lfblp5MFdpRFN0U1FpSld3VnZlc1pUQ0dxOEsxbmwtLU1FNk9reGNkaEd2cnB4WDkwQ3RYelBTbW8zNVlRWXA0NkU1YjMxdUdmTEhyN2N5ZVIxbGt4eUYyZkRhbTNpd0thUVdrWDgtX1l5TTgycUtwd3RzbUtkWER5enhqWURu?oc=5",
-     "published": "2026-12-04T00:55:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaDFVZ2VfRlU2QUJRMmoxN0E0LVRjOWR6R3JYbTZJWUxjUlVhYUZfX0MzZG10Zk9jZ3BVOFdydTRnUjFXM05rYmEyeFdMTkU4LTVRR0h3eGl6Qjd5WklFS3hub3duZ1hhcU0yd1Y4SS04alNlRHlzWUIzYnI2SHBLa0pBdjJ0VmFHVDZob0t6QXBiRU55Y3N1NkJXVjFXVFRzMTNfSk5B?oc=5",
+     "published": "2026-12-04T12:17:00.000Z"
     },
     {
-     "title": "Socmed algorithm laws mulled",
+     "title": "Cricket-Italy beat Nepal by seven wickets in maiden ODI",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOGltMTVrRWxYZl8wQVdIOHotQUJ5dVBNdXUtRXFyc3pvN0NhYnV2OU05OE84UFFSX1hGaTlKRXU4ZmdmWmp0V2RkZjJBMzA3QXd5ZEVLUFQ2S29WbXVVSDFjcUlkRlFVajZNb2hFS3JRR0tIV0Nxbl9YdWFtQWFSVkNQRmk?oc=5",
-     "published": "2026-12-04T00:09:56.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUXVpTXc3OTg1NGliRncxSnFTS2NRSHpqdmQ0U1F4N0hGZWlDUndiNzktRmVjLXVjMmZTT3pNdEJITG9FLTJLbVc2cjNzY3dacmVPMjdidlN2RnFnSC1ZeVVpU0lCX1Fjc21wVGtTMDdkVmhJWjlWV1BOM0VmWDdmMW1IOUIzU1I5X0UtdmJrZHNsMHFsTXRpT25kV1ktLUtzemUzUy1aN2hJMHc?oc=5",
+     "published": "2026-12-04T11:40:00.000Z"
     },
     {
-     "title": "AI startup Cognition valued at $78 billion in $3 billion funding round",
+     "title": "Romania says two ships carrying maize, sunflower oil collided off its coast",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM0k2QVhQTkpOVV9Sa3MwNTRucEszVmpVR0g0VzhwR0dZVXJ5SUNsUXM3Q3diSFZad2hHX2d0RWh6elNDWlN3YUN6Uk9veE5yWm1VLWQ5Tk14R1FxREVUdkZvemt4bDVKUDlsaUtCcEswbHFlRlNsWHg2eGlvbTQyVW9FbXlldVJqd2tIU3B5cXZiLXJhRVJPbnVHSkZmektBTVlVMTdvOVZ4R2N0Z1dDWVd5UzE1RmEyeVpGS2R3?oc=5",
-     "published": "2026-12-03T23:39:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYVZ0aVc2ZGYzZ0p3c0Rjc1FzVkV6XzIzOFNSc01VYmlOMEp2ZHZsVmo1cmJkRFAxYUNvR256dVRSSkd0ejltamRIektfeU9KUVVKdjZmeXdnel8xTFAzaDNkTjFUczNyQmRLT3g5S0JDOG1nUUFBU0VoWm5CSFZRMzlGY2ZEMGxrODZ3d25HcG9pVVQwM0NQNGhGeFNNX19BalplRGJTMVdDcENuRG8wRjNCSnhoWm9OLUQzYVYyYWY?oc=5",
+     "published": "2026-12-04T11:34:00.000Z"
+    },
+    {
+     "title": "Kedah Sultan's sister Tunku Bishara passes away at 83",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTmJ5YmJiRk1FYWNtdmtHbjdacE1yc0NyMmNUWk1lTlNScUpBNnlwU2I0QVQ4N1NQLThvR2hDOUxPeHFxeXUtUVV1NW4ybElvMWE1S3hLd1ZNdzhocE5jVEJIOThXdEtFNFJFeUxzQ2wzb3dCOWdaYWUwSnhJMTctZHBwWGhhUEYwOHl5UE5jM1pyWUVvRmhCaEMzZzVEc2VzeHZVU29yYlE?oc=5",
+     "published": "2026-12-04T11:12:00.000Z"
+    },
+    {
+     "title": "Man who attacked Kelantan MB remanded for four days",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLXh6dkNJNUtyc2phbkJYNUhYcmM2RVUwZ0xCT0NzZlR5VjNwYkl3eWhYSks3clh1YUJZdEFCYk9Nb2ZsbnRMX3NmSm1sa2NmODFJTFI4ZTEyZU9MQ3Jha29fSkRLcWhlazJvTUpHMHdyRExEck1YLVdnYURLMWFpdjBjeTEyRHRGS2I3MUhfWVF6OFBHZ0p0UzJYa3hsM1F6Mzg4?oc=5",
+     "published": "2026-12-04T10:45:00.000Z"
     }
    ]
   }
