@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-03T04:46:49.854Z",
+ "updated": "2026-12-04T05:49:24.308Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Trump administration unveils plan to overhaul school meals, first proposed US definition of ultraprocessed foods",
-     "brief": "The Trump administration released a long-anticipated proposed federal definition of ultraprocessed foods on Wednesday, but it is not likely to have an immediate effect on the foods that Americans eat.",
-     "link": "https://www.cnn.com/2026/12/02/health/school-meals-ultraprocessed-foods-wellness",
-     "published": "2026-12-02T12:00:00.000Z"
+     "title": "DoorDash says customer data exposed in AI-assisted breach",
+     "brief": "DoorDash revealed Thursday apparent hackers recently used “AI tools” to access customer data, including home addresses and contact details, of its users across the US, Canada, Australia and New Zealand.",
+     "link": "https://www.cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk",
+     "published": "2026-12-04T05:49:24.485Z"
     },
     {
-     "title": "Nobel Peace Prize chair ousted in shock move just days before awarding ceremony",
-     "brief": "The leader of the Nobel Peace Prize committee will not serve a new term on the award body, Norway’s ruling Labour Party said on Wednesday without giving a reason, in a sign of unusual turmoil around the prestigious…",
-     "link": "https://www.cnn.com/2026/12/02/europe/nobel-prize-leader-ousted-trump-intl-hnk",
-     "published": "2026-12-02T12:00:00.000Z"
+     "title": "Huang came to quell a scandal. He sent it into the stratosphere",
+     "brief": "“There’s going to be more to come,” said South Carolina Sen.",
+     "link": "https://www.cnn.com/2026/12/04/politics/huang-testimony-congress-next",
+     "published": "2026-12-04T05:47:24.515Z"
     },
     {
-     "title": "Lawmakers say top Nvidia lawyer contradicted CEO Jensen Huang in candid testimony on Capitol Hill",
-     "brief": "The Republican lawmakers who questioned Nvidia General Counsel Tim Teter behind closed doors Wednesday said he was forthright in his answers — in stark contrast to the testimony from Nvidia CEO Jensen Huang, who…",
-     "link": "https://www.cnn.com/2026/12/02/politics/nvidia-tim-teter-testimony-congress",
-     "published": "2026-12-02T12:00:00.000Z"
+     "title": "How young love, money and greed led to an influencer’s murder",
+     "brief": "In densely packed Hong Kong, where eye-watering real-estate prices thwart countless home-ownership dreams, nothing says trust more than putting a property in someone else’s name.",
+     "link": "https://www.cnn.com/2026/12/03/china/hong-kong-crime-abby-choi-murder-trial-intl-hnk",
+     "published": "2026-12-03T12:00:00.000Z"
     },
     {
-     "title": "Rubio warns of ‘unimaginable’ dangers of Ukraine war spreading",
-     "brief": "US Secretary of State Marco Rubio on Wednesday warned that the threat of the conflict in Ukraine spreading to other countries poses “unimaginable” dangers, as he stressed the importance of ending the war.",
-     "link": "https://www.cnn.com/2026/12/02/europe/rubio-dangers-ukraine-war-spreading-intl",
-     "published": "2026-12-02T12:00:00.000Z"
+     "title": "Jared Kushner sues Simon & Schuster and journalist over book alleging foreign bribery",
+     "brief": "Jared Kushner sued investigative journalist Matthew Cole and publisher Simon & Schuster for defamation Thursday over a book alleging that President Donald Trump’s son-in-law engaged in a secret foreign bribery scheme.",
+     "link": "https://www.cnn.com/2026/12/03/media/jared-kushner-simon-and-schuster-matthew-cole-lawsuit",
+     "published": "2026-12-03T12:00:00.000Z"
     },
     {
-     "title": "As officials investigate fires at two Texas mosques, some blame anti-Muslim hate",
-     "brief": "Two fires at separate Texas mosques early Tuesday have prompted a national civil rights group to condemn anti-Muslim hate and offer a reward for information about what happened.",
+     "title": "Exclusive: Huang held a high-level security clearance between 2019 and earlier this year, sources say",
+     "brief": "Jensen Huang was granted a highly restricted security clearance by the Department of Energy in 2019, giving him access to the nation’s nuclear secrets, and maintained a top-level clearance as recently as March of…",
+     "link": "https://www.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019",
+     "published": "2026-12-03T12:00:00.000Z"
+    },
+    {
+     "title": "Famed NFL announcer team Troy Aikman and Joe Buck to break up after Super Bowl LXI, agent says",
+     "brief": "Any hopes of Troy Aikman and ESPN agreeing to an extension appear to be nonexistent.",
+     "link": "https://www.cnn.com/2026/12/03/sport/aikman-buck-break-up-nfl-super-bowl",
+     "published": "2026-12-03T12:00:00.000Z"
+    },
+    {
+     "title": "Democrats just secured 260 House seats. Here’s what that historic majority means",
+     "brief": "At long last, we know how big Democrats’ House majority will be.",
+     "link": "https://www.cnn.com/2026/12/03/politics/democrats-history-house-2026-election",
+     "published": "2026-12-03T12:00:00.000Z"
+    },
+    {
+     "title": "2 Texas mosques set on fire. Civil rights leaders blame anti-Muslim hate",
+     "brief": "Two Texas mosques were set on fire early Tuesday, prompting a federal investigation and a national civil rights group to condemn anti-Muslim hate and offer a reward for information about what happened.",
      "link": "https://www.cnn.com/2026/12/02/us/texas-mosques-fire",
      "published": "2026-12-02T12:00:00.000Z"
-    },
-    {
-     "title": "House Republicans close in on stock trading ban that would include the White House",
-     "brief": "Key House Republicans are driving toward a deal to ban stock trading by lawmakers, the president and the judicial branch, a major step on an issue that has divided lawmakers in both parties for years.",
-     "link": "https://www.cnn.com/2026/12/02/politics/house-republicans-stock-trading-ban",
-     "published": "2026-12-02T12:00:00.000Z"
-    },
-    {
-     "title": "Fort Hood shooter Nidal Hasan’s execution will proceed on Saturday, Army says, after government wins appeal",
-     "brief": "The execution of Fort Hood shooter Nidal Hasan will proceed on Saturday, the Army said Wednesday, after appellate judges ruled it could move forward and agreed with the US government’s request to lift a court-ordered…",
-     "link": "https://www.cnn.com/2026/12/01/us/fort-hood-nidal-hasan-execution-stay",
-     "published": "2026-12-01T12:00:00.000Z"
-    },
-    {
-     "title": "Lutnick reschedules Senate testimony after GOP blowback – and it appears the hearing will be public",
-     "brief": "Commerce Secretary Howard Lutnick has agreed once again to appear before the Senate Banking Committee over Nvidia and export controls, backing down in the face of GOP criticism over his withdrawal from an earlier…",
-     "link": "https://www.cnn.com/2026/12/01/politics/howard-lutnick-congressional-testimony",
-     "published": "2026-12-01T12:00:00.000Z"
     }
    ]
   },
@@ -60,52 +60,52 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "Bangladesh ex-PM Hasina defers planned return to the country, local media says",
+     "title": "At least 15 dead in India's Odisha from suspected fake liquor",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMHhndjlXX0NmWUxfdTQ5dEpUTFd0RWNUUmtMbklzNXRsSURUdVBrU25tQWdmdVJkaVlVR0EyUDdwQjl6dmFJWmhubmFKcnk4M1Eyc2RZUkR6Y21XZHBWQ3RxNVYyN1VWVExoTnBQb28wVU1YLUVsZmxyTjR4TmRPQzdWOXJyNkdNSHVlNHd6YnZkNzV2QjNQUVRoOE80TXdhTGpFVHRpSUlFX1ZYQ3FaT0hwVDBlTHhfemtJRVRvalA4U1pS?oc=5",
-     "published": "2026-12-03T03:48:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX3NHRFdrN0dndDhtLTJFYU8zeERGa2NrSUlMTklBdWhIbVVJeERRUGRFdWc4c1hBLWJfaTNtZEI4MFNHTjZuckVtaVdlTFFPUEd6Umo2dWpqTi1FX0VaeE5IamVmakhPZE8xQnBHTGNUc1NodmRYSS1sSl9VZXdxRTNINURlbnFJMDhWUk9rSXRrLWxFQ0hjX3UyekZLZjB1MW0xODJaMl9DWmFnTGhCWU9B?oc=5",
+     "published": "2026-12-04T05:00:00.000Z"
     },
     {
-     "title": "Over 300,000 PWD to benefit from RM1.5bil aid allocation, says Anwar",
+     "title": "Six years after the Covid-19 pandemic",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObjVaMjFCY1Z0N2R0V2NLX3FSbG9WOWU2V1JDZ2U1TnoxTVdiWEFPTXVOS2pwTGl2RXNXSC1OWi1PNXFjM2hjR3hTMTA2bjdSMmoyd1h4ZGtOeVlmS2tSZlhKR3hyT1FyMnBDdkxNOVpDMllNSzFRUzdNc2V1MkhLT2ROU21uUVBSM3Y0SnVHZ0JNSnUtZGlIOUJnR2ljZGZOOXQ3YXdNVDRZNXdGaEN5YkNPVmxjUQ?oc=5",
-     "published": "2026-12-03T03:32:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRXBDYjZnVy13V2paMmNud3pUVDY4aDFXMXgzd29lUFptS0M4dWx0Z3RIdGllV200SmpUSmpJaEIzU3U5dnI1V1k2X1BjYnoydWJuWGplLWpqekpaRWpENDZ2SWRuOEJfWUxSQXRUY1VfbnJ4TFY3SDhKa1FUcElodWxaSFpicGhkUlFzeU1NSWUzckJKUmdfZzY4UVBCR0k2SEQtbFVNRFJ1R1VNWHd1cQ?oc=5",
+     "published": "2026-12-04T02:00:00.000Z"
     },
     {
-     "title": "DayOne cuts ties with MegaSpeed after US chip curbs, Bloomberg News reports",
+     "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZDZsTGdxSmRlTEY5VmxjeTdRaXRKaU1ncko0ZFByOTBjY1hSbG5BUGN4YnU1a1FHaVFRNUNwRHFpbTNtaDlYUWFBNGF1N05qV2pnQ2QxSjFuTDhGRndpWnBCTVVCYVNtc2JpdUVJSEFRdlNsbUNia0doZkgxYU5ZbnI5b0tGZDZyVHQzZnB6bTNYb29ZcVh2YnRzdWVmSkVYMk85Vk1zNnBXM1ZpbWlZcnA4bF95VUtmcGxRZ21jUm9fWEFWRDhIaklCR3JBeDBj?oc=5",
-     "published": "2026-12-03T03:26:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbUFLWXRTZUdROFB0ckhwbTJ4M1FRa0t1bmVUbzlWcy16bEhmQnJhcksycXc1RHV2VTl1dE5DRDZJQnZPX1Nxb21EXzBDbm9UNGRiMTBxYnA5OElmMkxfallwSEFzVlNLX29QQnFQMTN4YjFIV0F0RVRoMUF5dGV4OEpqLTRySXhEeGEweW1leGp4NllIZ0xJOXRUVXNrUQ?oc=5",
+     "published": "2026-12-04T01:54:38.000Z"
     },
     {
-     "title": "SPM resits necessary owing to extent of leaks, says Saifuddin",
+     "title": "NATGATE-HA (0270HA), NATGATE-HA: PW NATIONGATE HOLDINGS BERHAD (KIBB) - Market Watch",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcjR6LXNJa0pfWlZzWGt1Y2VXSHJCMkcwcHF6b0VjTmwzTWdXSW5rMGxlMXE5UGFidkpOWnRlMWotSUpJN2lfdWlxeWFmdkpORlhOYi15ay11R1k3ekYtUDI5THlvc05Ma0VuZGY2UEJUMS1kMV92SklwNm9COVZnWFNLWnJKWDJqa2lfTTNOZDl2N3dQVDZVYjBIZktRTXFINmwtUTdfRVJnT2ZBcUpr?oc=5",
-     "published": "2026-12-03T02:57:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56TWJPWnpsNHUyZVYyQ19URnE0ZzJ4S09aNWlaYzA5N1VGSDB1RFJXU01hR3hWaEl4UE1KRFJqV2g4enl2dFR6X1hvYXlieWdveUdmLWpGRndkd3l3OXJxWXpnRGpKQXpHbDZUZFpuYjJ5dEpuamYxN1R5bnFFX3c?oc=5",
+     "published": "2026-12-04T01:53:26.000Z"
     },
     {
-     "title": "Floods: Shah Alam council to refund compounds paid in affected areas",
+     "title": "Sydney swelters as Australia's first major bushfire-season heatwave takes hold",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWMtYTdIaDU0QVV0YkV4b0xSektFN2tOTGVZTTZmbl85LS1EZ3JROXF1WXhlc1JaT2NZLUdWOEFGZTNmaE5CUTVMZ3VtQlRHWFJQNEJxeGNMN2N5QVJad3d2RzZXSkdSLUJ1NUNFLWFJeG5GVGxDbG5kT1hYSUNhNmtrdFYyZm9xUlcxZlYtdFc3QmZneG5OcnBlaHNrMHIwRGJLVVZQY0tBRXNQZnpycUJCaFQxanJMb3hic1hxZw?oc=5",
-     "published": "2026-12-03T02:43:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaWY4RTBXRDFGS1FaRjRZcEhrSy0wRVR3dm14WDF1WV8zck1FZnVOUTJweGZGNjh6OXNqdkc5S0hiRENjWC1GeEdDX1B4Q3BtRDl2OUJJQUVUUkU5Zm5ibTlrYy0ybGR3aHF2Mm4yOUZMMGlROGc5aDVFRFBIcm1tZl9vV3NEd0d1X05hUmx4ZWZGU3FBWGVLemI4aTNGNlN2eHNIZV9TWmJJUkl3SXVnNGtHNlB2dVdRRDVNT1hkU3JkdFF0eWozdw?oc=5",
+     "published": "2026-12-04T01:09:00.000Z"
     },
     {
-     "title": "Travellers can clear Singapore, Malaysia immigration at Woodlands North before taking RTS Link to JB",
+     "title": "DoorDash says AI-powered attack exposed user contact information",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdzlBRl8xUmVmYmxzVndMZW1DOGRiMUFFNkhBcTIzMmhYcTM4X3dOcEdGcVkzSi1QcHVMQkRQRUQzSi0yejI5NGJCU04yS1l6VC1ESTlDYkRtV2I5RUtWYzZaeVVRNmt2VHViWlNRUHF0a19YMHRjbWhZcFNEdVBlQmlLZ1hsY3ljR2FNOGtwVXQxSzBRakxIamdvRGVYY0dIQ1Y1eWlwV3lhTTVPcnNZa0d3M0RSR21zR2pEbHY4TjlIcVNENmJJRkNJVVNGUUtzYThtYVVVZ3JPS010MmpPUTBnVmNpcDhFTmd5Mmp0YlhEMlR1?oc=5",
-     "published": "2026-12-03T02:29:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOajEyOXZYLUxuUGVrX2ZMYV9ZMXZyTmxwbTJSSGVESG1xOWlRUDkwaURaNndvQ1I1X3lfblp5MFdpRFN0U1FpSld3VnZlc1pUQ0dxOEsxbmwtLU1FNk9reGNkaEd2cnB4WDkwQ3RYelBTbW8zNVlRWXA0NkU1YjMxdUdmTEhyN2N5ZVIxbGt4eUYyZkRhbTNpd0thUVdrWDgtX1l5TTgycUtwd3RzbUtkWER5enhqWURu?oc=5",
+     "published": "2026-12-04T00:55:00.000Z"
     },
     {
-     "title": "Viral CCTV footage, said to show leaked SPM papers being photographed, sparks concern",
+     "title": "Socmed algorithm laws mulled",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaTBRbVFLNXRRV1JRa2V5emdoSHlHcVl2SlNvcVNVaWNUT0ZCVmVNNFRxSzhtbTU4UG1CeV9lTmpuTGhYYXJFZ2JQZ25jVks1TlByTnRiN2ltVC12dWMzckx4RF9fQlNBNTVEN0lzcFZFaER2MXVUcndzT254b1NlVU8tdUxGSXE4ZU5nRkFsV1phaUpHTmNSVWZGMm1XMFZIeW52NEd3UzRsWEJKTG1WSGNaS0dTQnlGQjl1SHJUNDhXc0FiS2FfUE9mMzZNdw?oc=5",
-     "published": "2026-12-03T02:26:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOGltMTVrRWxYZl8wQVdIOHotQUJ5dVBNdXUtRXFyc3pvN0NhYnV2OU05OE84UFFSX1hGaTlKRXU4ZmdmWmp0V2RkZjJBMzA3QXd5ZEVLUFQ2S29WbXVVSDFjcUlkRlFVajZNb2hFS3JRR0tIV0Nxbl9YdWFtQWFSVkNQRmk?oc=5",
+     "published": "2026-12-04T00:09:56.000Z"
     },
     {
-     "title": "When the heart suddenly stops",
+     "title": "AI startup Cognition valued at $78 billion in $3 billion funding round",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSndaaFhvUm1kMUpOYktkU0tWSTByZTZhMFpxWElEbXRoZkV5WVE1U1AtZ1VVa3drdl9LdHFsX2FqaW45S05UZkxxWkxzcUIzZUZCMXViLTI5QXdGWVE5MG84eXlvOUxlMVIyTWJheGFlMU42RGJQNlJtcXFKc2hRd2VMZFhyS2w0RV94Rw?oc=5",
-     "published": "2026-12-03T02:00:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM0k2QVhQTkpOVV9Sa3MwNTRucEszVmpVR0g0VzhwR0dZVXJ5SUNsUXM3Q3diSFZad2hHX2d0RWh6elNDWlN3YUN6Uk9veE5yWm1VLWQ5Tk14R1FxREVUdkZvemt4bDVKUDlsaUtCcEswbHFlRlNsWHg2eGlvbTQyVW9FbXlldVJqd2tIU3B5cXZiLXJhRVJPbnVHSkZmektBTVlVMTdvOVZ4R2N0Z1dDWVd5UzE1RmEyeVpGS2R3?oc=5",
+     "published": "2026-12-03T23:39:00.000Z"
     }
    ]
   }
