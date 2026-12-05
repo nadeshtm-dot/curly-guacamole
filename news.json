@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-04T22:25:25.784Z",
+ "updated": "2026-12-05T04:11:07.344Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Nvidia is investigating Jensen Huang over conflicts of interest",
-     "brief": "Nvidia said in an SEC filing Friday that it is investigating CEO Jensen Huang over conflicts of interest, and that it is delaying the filing of its next quarterly financial report.",
-     "link": "https://www.cnn.com/2026/12/04/tech/nvidia-investigates-jensen-huang-delays-report",
-     "published": "2026-12-04T22:25:26.005Z"
+     "title": "Pilot rescued after US fighter jet went down near Strait of Hormuz, US military says",
+     "brief": "A US F-16 fighter jet went down near the Strait of Hormuz on Friday and the US military conducted a successful operation to rescue the pilot, according to US Central Command and two sources familiar with the matter.",
+     "link": "https://www.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued",
+     "published": "2026-12-04T12:00:00.000Z"
     },
     {
-     "title": "Cuba scrambles fighter jet after mystery plane drops leaflets demanding freedom over Havana",
-     "brief": "A mystery aircraft that flew over Havana dropping leaflets demanding “freedom” has infuriated Cuban officials, who dispatched a military jet in pursuit and denounced the act as a “clear counterrevolutionary provocation.”",
-     "link": "https://www.cnn.com/2026/12/04/americas/cuba-jets-mystery-plane-intl-latam",
-     "published": "2026-12-04T22:24:26.059Z"
+     "title": "Militants storm Barrick copper mine in Pakistan, take foreign hostages",
+     "brief": "Gunmen stormed a copper mine in Pakistan operated by Canadian mining giant Barrick and have taken several hostages, including foreigners, authorities said on Saturday.",
+     "link": "https://www.cnn.com/2026/12/04/asia/pakistan-hostage-balochistan-latam-intl",
+     "published": "2026-12-04T12:00:00.000Z"
     },
     {
-     "title": "ICE officer shoots person at San Antonio shopping center, police say",
-     "brief": "A person was shot by an Immigration and Customs Enforcement officer Friday afternoon at a San Antonio shopping center and taken to a hospital, according to preliminary information from the San Antonio Police Department.",
-     "link": "https://www.cnn.com/2026/12/04/us/ice-san-antonio-shooting-texas",
-     "published": "2026-12-04T22:23:26.028Z"
+     "title": "President Trump renames California national forest after John Wayne",
+     "brief": "President Donald Trump signed an executive order on Friday renaming San Bernardino National Forest for John Wayne after the Orange County board of supervisors voted to remove the actor’s name from the local airport.",
+     "link": "https://www.cnn.com/2026/12/04/us/national-forest-renamed-john-wayne",
+     "published": "2026-12-04T12:00:00.000Z"
     },
     {
-     "title": "Color of what year? Russians say Pantone’s new ‘Aqua Splash’ revives Cold War ‘Soviet Green’",
-     "brief": "After last year’s soporific choice of the grayish-white “Cloud Dancer,” Pantone decided to inject a little more life into its next Color of the Year by choosing the light turquoise “Aqua Splash” for 2027.",
-     "link": "https://www.cnn.com/2026/12/04/style/aqua-splash-pantone-color-of-the-year-soviet-green-cec",
-     "published": "2026-12-04T22:22:26.024Z"
+     "title": "Welcome to El Niño winter, where the temps are mild and snow is scarce",
+     "brief": "Despite what it says on the calendar, many cities in the northern United States are still waiting for their winter wonderland, even with a cross-country storm on the way this weekend.",
+     "link": "https://www.cnn.com/2026/12/04/weather/super-el-nino-late-snow-climate",
+     "published": "2026-12-04T12:00:00.000Z"
     },
     {
-     "title": "What November’s shockingly weak jobs data means for you",
-     "brief": "The November jobs report was expected to show that hiring remained relatively strong, with employers adding 90,000 jobs .",
-     "link": "https://www.cnn.com/2026/12/04/economy/what-novembers-shocking-jobs-report-means-for-you",
-     "published": "2026-12-04T22:21:26.038Z"
-    },
-    {
-     "title": "John Bolton, former Trump national security adviser, sentenced to six months in prison",
-     "brief": "Former national security adviser John Bolton was sentenced Friday to six months in prison for mishandling classified material during his time in the Trump White House.",
-     "link": "https://www.cnn.com/2026/12/04/politics/john-bolton-sentencing",
-     "published": "2026-12-04T22:20:26.036Z"
+     "title": "Weak information security, evolving answers and a lot of ‘I don’t know’: Takeaways from Jensen Huang’s closed-door interview",
+     "brief": "House lawmakers on Friday released a transcript of Nvidia CEO Jensen Huang’s closed-door testimony from earlier in the week.",
+     "link": "https://www.cnn.com/2026/12/04/politics/jensen-huang-transcript-takeaways",
+     "published": "2026-12-04T12:00:00.000Z"
     },
     {
      "title": "Off-duty Minnesota police chief killed in community still reeling from last year’s school shooting",
      "brief": "To most in Elko New Market, he was simply Craig, not Chief Bell — “and without a doubt was truly the soul of the department,” his colleagues said.",
      "link": "https://www.cnn.com/2026/12/04/us/police-chief-killed-minnesota",
-     "published": "2026-12-04T22:19:26.039Z"
+     "published": "2026-12-04T12:00:00.000Z"
     },
     {
-     "title": "Five killed in incident at secretive Russian nuclear research facility, authorities say",
-     "brief": "Five people have been killed after a fire broke out at a key Russian nuclear research facility, local officials reported Friday.",
-     "link": "https://www.cnn.com/2026/12/04/europe/fatalities-research-institute-russian-nuclear-center-intl",
-     "published": "2026-12-04T22:18:26.054Z"
+     "title": "Supreme Court declines to pause firing squad execution of Fort Hood shooter Nidal Hasan",
+     "brief": "The Supreme Court on Friday declined to pause the execution of Nidal Hasan , who is set to be put to death by firing squad.",
+     "link": "https://www.cnn.com/2026/12/04/politics/supreme-court-fort-hood-hasan",
+     "published": "2026-12-04T12:00:00.000Z"
+    },
+    {
+     "title": "Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say",
+     "brief": "A Chinese AI firm blacklisted by the Commerce Department trains its AI models using computing power that appears to draw heavily on Nvidia chips , according to new research shared exclusively with CNN.",
+     "link": "https://www.cnn.com/2026/12/04/politics/nvidia-chips-blacklisted-chinese-ai-firm",
+     "published": "2026-12-04T12:00:00.000Z"
     }
    ]
   },
@@ -60,52 +60,52 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "Militants attack Barrick's Reko Diq project in Pakistan, take hostages",
+     "title": "How illegal drugs affect male fertility",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa1hQaTBubkFHZWZiMS1Ud0ZFaUdKRkR1V0ZlMG5kSFVtbTJfbXNhV2t4SW5hTExDR1UzdTRCQzRHWlg3VlBzdWlWN2I2akhlZW1wVFM0UGs4azNWN2pPMmlzbERIZy1zV2RieHN6UlJLd0Y3V0lfdkNFR2cyLS1hcG9nY2d0cGFtWEhyMDQ5MC16Vlc2TkZjY3JzdnljRmZzUTJ1OXhINXl5SWRXMlJHck9UYVV0dE1Md2dOMw?oc=5",
-     "published": "2026-12-04T21:31:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONkV5Vm8wQ3hxZ2dVbjhrZnFObXM4YktEVVJLelI3bUhETXNUTklWMXRoWlZPSXVjS0tTN0lEOGZhb0xuZmNnMUpZdzZwcGpSTUoxZVhwNDhHblowMXM1UXlIREJudzBqSHl5amR0Vm5qLVBtajVsZHRhTlJyRmlpMG1DMnIwbU9MTWM3SlFVbThwSTVDMm9HaUF3?oc=5",
+     "published": "2026-12-05T02:00:00.000Z"
     },
     {
-     "title": "Azerbaijan summons Iranian diplomat over lawmaker's remarks",
+     "title": "No landslides in Ampang, viral video is from 2022, says MPAJ",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZFBFaFlES2U4N01mRE4wcFdXb1AtZmg2MWdaX0NrM1dKLUJpOS1QVm5wdE0yTlFORUxjSmhXMUpJUmVEYzVjZzBwUzlLNUNQZlNrMHZsZHJjNU5zS2J5NXVvTG9oWWVsSWdrQlAxUzFJT0NuSFEzSm90akx1QVZUZThTZHVLblJQcUxsZ0tDV1VqZUdSczRESXdOLVU0NFZtb1lPUjdYNkw3V0NtLVQw?oc=5",
-     "published": "2026-12-04T21:22:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSDFJSWY1SVNBeGZEZ3BxOENrenlRTlNtVGNDNUE5aHRDaThGaURPVmYzV3pLRFZTeWZOVGlfaXVYNVJFSS1UbTRfMm9qcEhweGxhd2lSamVuLUlZX3NSOGpWbHZPenJ3cXZ0cmNibW1GNEVRd2VQbkU4MWk3aWd3T3hYdDM4X0dBWjVWRURVUTdYa194WWdKa01sMG9iS2xLUHhzZkVLVC1zeFNUaHdFWEVMcw?oc=5",
+     "published": "2026-12-05T01:57:00.000Z"
     },
     {
-     "title": "U.S. stocks close lower",
+     "title": "TSMC says it has not increased investment in Arizona factory",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oRlhfdXM2WHJrVDllakxCdkFZZVFPMmV0bXJQRzBRYm5WU3RwZ2NTbWlkWnJTanZXeklxb2p4M1JMQV9mNFhEQ2pNWDM0WEFkbWdNN09pbHVVcWx5RHl2cktnUDUtZk1lSU5hbEdjZEI2WnE0LWlrWUtB?oc=5",
-     "published": "2026-12-04T21:13:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV0p4TFlFR3hZRlNkQUF5N0dfN2R4VEVIaWdKdjBGMndHOXYyVW14TGtBNzRUckR4Q1FxUEhnN3hEYzhNMWNidHJTQVNjbUhHZDhicFpkaWJkS0Q3NzNGTXEyWW8tUG01VExPcWtWaEFiSFk0TFQ5U0ZXNERnRjlIckItRnBXSUVGMk82Y0pyOEVtM2RlTVFUWTFYaHFGVjNzUjBMLVlwd2hIQWh2OUZnR3U1ZjI?oc=5",
+     "published": "2026-12-05T01:51:00.000Z"
     },
     {
-     "title": "Crude futures settle lower",
+     "title": "Floods expected to hit five districts in Kelantan starting today",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM0ZqWWxQcjNmOE1NUHhmbGhvaVBCWlFDUm1HaFlkVFNKbmRpY1gyVUVJT2FvUC14U2VkaXlSZHI0ZldoY0k0Y1dESVV1Tm9oVS1KTjg1Q1FfTV9Sc3R3WEFWUlZGSVNtZk5lLTNFUGI4dzRYTnpaeDZ0Z21CQWs5cw?oc=5",
-     "published": "2026-12-04T20:15:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQVpIYTlYa0lKZlpJLWo0UlgwMTR3cXpfcmUwd0J2ZlhxSWJaZFhoS3NHSlh3N3NZWnFIOXJnRTdKa0ZZS09EU0hTbW9lU012eUpkU0NsOHZnSEEyWWdkN0oybGV2SGRYSzNUY2p5cUZ0aVFUYWZEdGVmSzFWX1c4NndMOGlBR2MzZEIwclJTV0VDNm55XzNJM0ZBZlEtRnNsT29xQjIxZmFfS2pWcWJyekVxZzI?oc=5",
+     "published": "2026-12-05T00:27:00.000Z"
     },
     {
-     "title": "U.S. dollar ticks down",
+     "title": "Do you know ... about how a nuclear reactor is cooled?",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oU3RzOU5PdVktWEdMNTEzRUdrSmd4UEllQzVGS0ZwaTZfclNNM3FUVVBMTk02bjFSTlE5a1NZMU9IQ2czbGE1X1ZEaHl2cjdGSGJOTVdiSE1PMGx1QzNiZVd1VTR4dHRYd2NSWVNTVWRnOWJUTmNVOQ?oc=5",
-     "published": "2026-12-04T20:01:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMnZrd2ZGaEtrMzM0cmE5MktaYmh1ZjB4dmttWHF6aHdWbkNiMEdxZFpwNGtXR0hqREs0aURFYk9Wb2l0blU1aElVVjBYQ1JaVmdqcE9lRXV1bFl4RXBEZV8xVi1Wa2hBWUxVbWxEeTV5UmlUU1hBVGpkWFdhdjlYRUNIelphbF91QlYzaW50ZXI5TUp1TTVhNTdTNEJiVGcxWkZN?oc=5",
+     "published": "2026-12-04T23:52:00.000Z"
     },
     {
-     "title": "New Russian attack on capital by ballistic missiles, Kyiv mayor says",
+     "title": "Sarawak’s ballot battle dwindles",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNG5uNDRmUVZZNUlubWh5T3MwbEhKZ0NhQnZjUXJPaktONUVNM3FxSWNVYUVHaDRWZ29tSmdtVWw1RDNRS2tsT2ZKd195Rk1ZbjNzQ1FWTHdobjlWclNSWVplV1k4TlVYR2NJSWxMSWdhRVZpU1BuelJFSy1HNFBubVZESm5ySjNMcmlkTGl0cGs2SVhVM3k1UmZ5XzJEMXVBR1piYng0b0RhbTNvd0stSm5SaHFnYlk?oc=5",
-     "published": "2026-12-04T19:51:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVDA0R1pRMmRlc0NpaVdFai1zZ0RGV2kxVVRudC1fZ3N3OGx3WjQ0bXBmdDZVVExXaklIOWJyUHJDTEdHZkp1WDR0TmFzeXpRTGVZMG5rc0IyY2VJUmg2dzRwa0oyS2VsY19ZRVNiQThVcm5NajM3cl9ZRjdkSHBIZDNVWWdMd2taZmF1RXZIUGRpRlpkeUpJOEdwal8wUQ?oc=5",
+     "published": "2026-12-04T23:36:51.000Z"
     },
     {
-     "title": "2nd LD Writethru: Christine Lagarde elected chair of World Economic Forum",
+     "title": "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape'",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTk8tU2k5SGZPVHlBbjNoc21TdDltUDhUSm1MT25SRTNyTmVESjVmdzYwY21rdExBLU9vY0IyZTFKXzV5U1VRMEF0ZEJMME1rWnFwSS1WcWI0RldMMGpreGkzQ1R1LU9Hb2RSU09tem5fWDg3WWtZaXZoZi1iWUZtYjBTbXhnd252d1dBZlZJS3hVdlRnWl9iZDBYb3g3LTVjTzNkeXlNQUkzLXU5NFllbjU2UzNxX1FhbTJpanlB?oc=5",
-     "published": "2026-12-04T19:00:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbE0wRkFDRGE1VWlDS0VYYWF6ZWdMQ2FpWUxGNENJYXJPZWU1UDU4Vmw2ZjRuMktMWFBjVlY2YVBKdDFuQ0xlY25HdWZNMmFEY1Zkajhma2o0dmhoMVJZTWxvLVAxTWhvRzVNVzY2REdoVDhvQVJGVnctbUtwTlBjeTJ5R3ZFYVZjV1ZLS2dJUnMyZ2xaUFlYV20tSkY2ZWo2X2RsRWcxRktWZHE3OG02MGg2NA?oc=5",
+     "published": "2026-12-04T23:27:00.000Z"
     },
     {
-     "title": "Norway approves local fees on cruise passengers from 2027",
+     "title": "Tunisia retrieves 23 bodies, rescues 14 undocumented immigrants: media",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRWRoVTRfSWtfN2dKZXYyMzBXWXdibmp5T1dvNmNvTEVBdkNBQ0xyMEZpLVh5TmtqVVVzNFI3M2ozNk5xb0lGdlJlak0tNjNfUzFsTEc3NHl1RWEtTS0zSXhxQzJhdi0xaU5yMWtOSkNKT0REajVqcTg5SURtZTAzTFZYNHMzQ2txWGJUN3MxNWl0cUduQWVGVVh6bmJxSW0wa1lFMGFuM0VwQQ?oc=5",
-     "published": "2026-12-04T18:35:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT19IU3p6RnJJckxLdHN6bjAxbUg1bzllM0JaZ0xoOElUVEM1ekUxMFV1NGJtRDh1M3J0VndUN1VXOWhiUGhlb3ltOGItU1pnSGI5cGZnMlcyWk1CWUU0bzBwR1l4bnJEQ3NsYmNUbjlweVZGdmdFTjFMU1pheFZ6SUE1Q1RIYmFUX1gtdDI2VkgzOXhkX0xPLWd5cU5BQ2Z2WUNRVUFTSkkzSzRSekVuZ0Z0UE1oOVFG?oc=5",
+     "published": "2026-12-04T22:22:00.000Z"
     }
    ]
   }
