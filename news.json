@@ -1,56 +1,56 @@
 {
- "updated": "2026-12-05T04:11:07.344Z",
+ "updated": "2026-12-05T14:08:17.549Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Pilot rescued after US fighter jet went down near Strait of Hormuz, US military says",
-     "brief": "A US F-16 fighter jet went down near the Strait of Hormuz on Friday and the US military conducted a successful operation to rescue the pilot, according to US Central Command and two sources familiar with the matter.",
-     "link": "https://www.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued",
-     "published": "2026-12-04T12:00:00.000Z"
+     "title": "More than 600,000 Russian troops killed in Ukraine war, Mi6 chief says in rare speech",
+     "brief": "",
+     "link": "https://www.cnn.com/2026/12/05/europe/russia-ukraine-mi6-ai-intl",
+     "published": "2026-12-05T14:06:17.788Z"
     },
     {
-     "title": "Militants storm Barrick copper mine in Pakistan, take foreign hostages",
-     "brief": "Gunmen stormed a copper mine in Pakistan operated by Canadian mining giant Barrick and have taken several hostages, including foreigners, authorities said on Saturday.",
+     "title": "Polish bare-knuckle fighter dies after bout, say fight organizers",
+     "brief": "Polish bare-knuckle fighter Janusz Magdon has died after he reportedly collapsed following a blow from an opponent during a bout, according to promoters.",
+     "link": "https://www.cnn.com/2026/12/05/uk/bare-knuckle-fighter-magdon-dies-intl",
+     "published": "2026-12-05T14:05:17.792Z"
+    },
+    {
+     "title": "Tragedy took his family twice. Everest helped him recover",
+     "brief": "In our roundup of travel stories this week, we have an inside look at a Turkish hamam, stunning footage of the Christ the Redeemer statue in Rio de Janeiro, plus a record-breaking ski challenge on Mount Everest.",
+     "link": "https://www.cnn.com/2026/12/05/travel/travel-news-everest-ski-north-face",
+     "published": "2026-12-05T14:04:17.773Z"
+    },
+    {
+     "title": "Love to hate the holidays? A guide to fending off the festivities",
+     "brief": "The holidays. That amorphous season that seems to start earlier and earlier, catapulted by Mariah Carey’s annual thawing , can be a time to give thanks, take stock, gather with loved ones and be cozy , but it can…",
+     "link": "https://www.cnn.com/2026/12/05/entertainment/hate-holidays-fend-off-festivities-guide",
+     "published": "2026-12-05T14:03:17.796Z"
+    },
+    {
+     "title": "Fort Hood shooter Nidal Hasan’s execution set for Saturday after last-ditch legal plea is denied",
+     "brief": "The Supreme Court and a federal district court both declined to pause the firing squad execution of Fort Hood shooter Nidal Hasan in the hours leading up to the scheduled event Saturday, capping a tumultuous week of…",
+     "link": "https://www.cnn.com/2026/12/05/us/fort-hood-shooter-nidal-hasan-execution-ruling",
+     "published": "2026-12-05T14:02:17.785Z"
+    },
+    {
+     "title": "Waves of handmade bombs have rocked Rome – and it is unclear who is behind them",
+     "brief": "A spate of homemade bomb blasts has rocked the Italian capital since August, hitting shops, bars and apartment block entrances, mostly in its eastern suburbs.",
+     "link": "https://www.cnn.com/2026/12/05/europe/rome-bomb-blasts-homemade-intl",
+     "published": "2026-12-05T14:01:17.794Z"
+    },
+    {
+     "title": "Militants storm Canadian-run mine in Pakistan, killing five and seizing foreign hostages",
+     "brief": "Gunmen stormed a copper and gold mine in Pakistan operated by Canadian mining giant Barrick, killing five people and taking foreign nationals and local workers hostage, authorities said on Saturday.",
      "link": "https://www.cnn.com/2026/12/04/asia/pakistan-hostage-balochistan-latam-intl",
      "published": "2026-12-04T12:00:00.000Z"
     },
     {
-     "title": "President Trump renames California national forest after John Wayne",
-     "brief": "President Donald Trump signed an executive order on Friday renaming San Bernardino National Forest for John Wayne after the Orange County board of supervisors voted to remove the actor’s name from the local airport.",
-     "link": "https://www.cnn.com/2026/12/04/us/national-forest-renamed-john-wayne",
-     "published": "2026-12-04T12:00:00.000Z"
-    },
-    {
-     "title": "Welcome to El Niño winter, where the temps are mild and snow is scarce",
-     "brief": "Despite what it says on the calendar, many cities in the northern United States are still waiting for their winter wonderland, even with a cross-country storm on the way this weekend.",
-     "link": "https://www.cnn.com/2026/12/04/weather/super-el-nino-late-snow-climate",
-     "published": "2026-12-04T12:00:00.000Z"
-    },
-    {
-     "title": "Weak information security, evolving answers and a lot of ‘I don’t know’: Takeaways from Jensen Huang’s closed-door interview",
-     "brief": "House lawmakers on Friday released a transcript of Nvidia CEO Jensen Huang’s closed-door testimony from earlier in the week.",
-     "link": "https://www.cnn.com/2026/12/04/politics/jensen-huang-transcript-takeaways",
-     "published": "2026-12-04T12:00:00.000Z"
-    },
-    {
-     "title": "Off-duty Minnesota police chief killed in community still reeling from last year’s school shooting",
-     "brief": "To most in Elko New Market, he was simply Craig, not Chief Bell — “and without a doubt was truly the soul of the department,” his colleagues said.",
-     "link": "https://www.cnn.com/2026/12/04/us/police-chief-killed-minnesota",
-     "published": "2026-12-04T12:00:00.000Z"
-    },
-    {
-     "title": "Supreme Court declines to pause firing squad execution of Fort Hood shooter Nidal Hasan",
-     "brief": "The Supreme Court on Friday declined to pause the execution of Nidal Hasan , who is set to be put to death by firing squad.",
-     "link": "https://www.cnn.com/2026/12/04/politics/supreme-court-fort-hood-hasan",
-     "published": "2026-12-04T12:00:00.000Z"
-    },
-    {
-     "title": "Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say",
-     "brief": "A Chinese AI firm blacklisted by the Commerce Department trains its AI models using computing power that appears to draw heavily on Nvidia chips , according to new research shared exclusively with CNN.",
-     "link": "https://www.cnn.com/2026/12/04/politics/nvidia-chips-blacklisted-chinese-ai-firm",
+     "title": "US military investigating F-16 downing near Hormuz as Trump says pilot is in ‘good shape’",
+     "brief": "The US military is investigating how a US F-16 fighter jet went down near the Strait of Hormuz on Friday, an incident that sparked a rescue operation for the stricken pilot in an area that is a major flashpoint in…",
+     "link": "https://www.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued",
      "published": "2026-12-04T12:00:00.000Z"
     }
    ]
@@ -60,60 +60,60 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "How illegal drugs affect male fertility",
+     "title": "Bitcoin down 13.8% at $41,399",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONkV5Vm8wQ3hxZ2dVbjhrZnFObXM4YktEVVJLelI3bUhETXNUTklWMXRoWlZPSXVjS0tTN0lEOGZhb0xuZmNnMUpZdzZwcGpSTUoxZVhwNDhHblowMXM1UXlIREJudzBqSHl5amR0Vm5qLVBtajVsZHRhTlJyRmlpMG1DMnIwbU9MTWM3SlFVbThwSTVDMm9HaUF3?oc=5",
-     "published": "2026-12-05T02:00:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbk9hTW5vSkowWkFwRzZvT1ZoUTUwb3dQMmZSUzViejVHTjRFZDBNVEYyOElDb0JiVV9VQ2Vsa2hWMmFlQ3NFWmlGY25Eb0tYSGlDSTFtRndzR0c3MW9RaExHOEZwNXlMcjlKZGl6YzBqUTd0SWtfSWRuR3FwanBFM0c2RjI?oc=5",
+     "published": "2026-12-05T13:19:00.000Z"
     },
     {
-     "title": "No landslides in Ampang, viral video is from 2022, says MPAJ",
+     "title": "Authors",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSDFJSWY1SVNBeGZEZ3BxOENrenlRTlNtVGNDNUE5aHRDaThGaURPVmYzV3pLRFZTeWZOVGlfaXVYNVJFSS1UbTRfMm9qcEhweGxhd2lSamVuLUlZX3NSOGpWbHZPenJ3cXZ0cmNibW1GNEVRd2VQbkU4MWk3aWd3T3hYdDM4X0dBWjVWRURVUTdYa194WWdKa01sMG9iS2xLUHhzZkVLVC1zeFNUaHdFWEVMcw?oc=5",
-     "published": "2026-12-05T01:57:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXQ2JvYjBxRDhrNUthMWE3V0RySTN5Ukhma1BuTS1EdzVsbUpic1JvX01hSnVTaW1sOUh3UEJVM0J3cDkwYjVRWEE0WGhvalRwY21fYW1oY2x4dFU4R01GMEZtX2Iwa0E?oc=5",
+     "published": "2026-12-05T12:37:28.000Z"
     },
     {
-     "title": "TSMC says it has not increased investment in Arizona factory",
+     "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV0p4TFlFR3hZRlNkQUF5N0dfN2R4VEVIaWdKdjBGMndHOXYyVW14TGtBNzRUckR4Q1FxUEhnN3hEYzhNMWNidHJTQVNjbUhHZDhicFpkaWJkS0Q3NzNGTXEyWW8tUG01VExPcWtWaEFiSFk0TFQ5U0ZXNERnRjlIckItRnBXSUVGMk82Y0pyOEVtM2RlTVFUWTFYaHFGVjNzUjBMLVlwd2hIQWh2OUZnR3U1ZjI?oc=5",
-     "published": "2026-12-05T01:51:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSXZNQklkMW1QWmxab0dFVVpnekJrSER3Q2ZkZlZoZmZTR1VlRi1uSUZjRVlUVm5HWVBSaW1ETzc0RkFrYWlBVzl4ZlBtMWtPRG43QUtxRm5lREdQV0lsMDQ5aHB3bEF0OTh2YVFCUkdLalFZTUpQWnA1RE82ZEpPclc3ZW11M2VqUWFkdS12bWU?oc=5",
+     "published": "2026-12-05T11:37:53.000Z"
     },
     {
-     "title": "Floods expected to hit five districts in Kelantan starting today",
+     "title": "Sabah & Sarawak",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQVpIYTlYa0lKZlpJLWo0UlgwMTR3cXpfcmUwd0J2ZlhxSWJaZFhoS3NHSlh3N3NZWnFIOXJnRTdKa0ZZS09EU0hTbW9lU012eUpkU0NsOHZnSEEyWWdkN0oybGV2SGRYSzNUY2p5cUZ0aVFUYWZEdGVmSzFWX1c4NndMOGlBR2MzZEIwclJTV0VDNm55XzNJM0ZBZlEtRnNsT29xQjIxZmFfS2pWcWJyekVxZzI?oc=5",
-     "published": "2026-12-05T00:27:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUjM2ZkcwY1h5M3ppMWNXdTE4dDFlQ1RpUjRFYkU2U2owc2x6endBRFdZNXVHM1NEdG1aMzlmMFFRaXJpMlpwQlJtSUg2LXJCU0JHMnpVLWE3VHJTVUVESXFMWXYzYWxSNF9IV1V6QlNTMFk4VWJERVJtNFE2ZGEwNFVoNUV3SHdPeDRWY3VhUFQ1a18xelNYQ1o0cUhCMy1KV2I2bWZEWjBnajQ5Nl9mU1IxajFIeXBxRy1kcmhPbVM?oc=5",
+     "published": "2026-12-05T11:35:38.000Z"
     },
     {
-     "title": "Do you know ... about how a nuclear reactor is cooled?",
+     "title": "Covid-19 Watch",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMnZrd2ZGaEtrMzM0cmE5MktaYmh1ZjB4dmttWHF6aHdWbkNiMEdxZFpwNGtXR0hqREs0aURFYk9Wb2l0blU1aElVVjBYQ1JaVmdqcE9lRXV1bFl4RXBEZV8xVi1Wa2hBWUxVbWxEeTV5UmlUU1hBVGpkWFdhdjlYRUNIelphbF91QlYzaW50ZXI5TUp1TTVhNTdTNEJiVGcxWkZN?oc=5",
-     "published": "2026-12-04T23:52:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOZklQUlVndUtmZU45TlF0S1hzT0F4Umc4Q19fbVR1LWlwRXNuVmk5YVpsVVZ5dmx6RHgyRkt5Ui04OVNyak51MEh1Z2VrVXU1dHZuZ0tWM2VRWFhLelpzb0lyd0RlVGJUXzhSN001VFNMSlBGUUllbTNjNk1kUE1henZtU28wNFVMakdDLVZ5NW1iMndYbHpldEhaZUROQjk3a1ZTYU1sYjFBQ3BhWF8zV0h1OE1FUEJGUmF5QU5hejlPQ3NqMExIZk9xU29qRzhqSnNka1NROU53QlZsRWxPeWRvZHRlZUlCcmxyYnBlMl9fOWNSMko4RkU3ZVpNd040b3lrWDhKX0Q4REhHZ0lMbVVB?oc=5",
+     "published": "2026-12-05T11:34:41.000Z"
     },
     {
-     "title": "Sarawak’s ballot battle dwindles",
+     "title": "Four killed by Russian attacks on Ukraine, Zelenskiy says",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVDA0R1pRMmRlc0NpaVdFai1zZ0RGV2kxVVRudC1fZ3N3OGx3WjQ0bXBmdDZVVExXaklIOWJyUHJDTEdHZkp1WDR0TmFzeXpRTGVZMG5rc0IyY2VJUmg2dzRwa0oyS2VsY19ZRVNiQThVcm5NajM3cl9ZRjdkSHBIZDNVWWdMd2taZmF1RXZIUGRpRlpkeUpJOEdwal8wUQ?oc=5",
-     "published": "2026-12-04T23:36:51.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcF9pZGVSVmR0LW5xMDdlMVhwVzVaTF9vMU90TXhEb1lUN3luNVRJamc3Vk1lMDdFbExEd2M5ZXBpRUg4aFlQTm13YVlyZmd3WDZNWGVpbWFsVkJIclZnUzZaVVRIQTIwNG1TX0w4UlpVY1FtT016TzFVM0FNejlJejgzU0l1eUNyMEQ0cHZMUFR5SGU1cWtCSjNIUGNCSEFieG5SbDJPaDg?oc=5",
+     "published": "2026-12-05T10:04:00.000Z"
     },
     {
-     "title": "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape'",
+     "title": "Heart And Soul: How my father gave me the gift of reading",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbE0wRkFDRGE1VWlDS0VYYWF6ZWdMQ2FpWUxGNENJYXJPZWU1UDU4Vmw2ZjRuMktMWFBjVlY2YVBKdDFuQ0xlY25HdWZNMmFEY1Zkajhma2o0dmhoMVJZTWxvLVAxTWhvRzVNVzY2REdoVDhvQVJGVnctbUtwTlBjeTJ5R3ZFYVZjV1ZLS2dJUnMyZ2xaUFlYV20tSkY2ZWo2X2RsRWcxRktWZHE3OG02MGg2NA?oc=5",
-     "published": "2026-12-04T23:27:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQngzcjMtZXFPS2d3QnVtVkF2ZExNMUk0VnliNlJiRmR0bzFtMmQ1SjZ3VnlGWXFNeS14TFp3Zzg1RVlsTWVxQTYwTEt1VHFJYUo3MC1STnR2Qm5WN2M3TDRaVWVyZmxoM00yQTN1R29NLWpzeWt1VmxQU19BNmJxc1J0ZWh5MXNwbFhCRHJyV0tFdHIzYkJhck9QX1RrcXNmWEVMRkdTWDFwNXdGRjZSWg?oc=5",
+     "published": "2026-12-05T10:00:00.000Z"
     },
     {
-     "title": "Tunisia retrieves 23 bodies, rescues 14 undocumented immigrants: media",
+     "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT19IU3p6RnJJckxLdHN6bjAxbUg1bzllM0JaZ0xoOElUVEM1ekUxMFV1NGJtRDh1M3J0VndUN1VXOWhiUGhlb3ltOGItU1pnSGI5cGZnMlcyWk1CWUU0bzBwR1l4bnJEQ3NsYmNUbjlweVZGdmdFTjFMU1pheFZ6SUE1Q1RIYmFUX1gtdDI2VkgzOXhkX0xPLWd5cU5BQ2Z2WUNRVUFTSkkzSzRSekVuZ0Z0UE1oOVFG?oc=5",
-     "published": "2026-12-04T22:22:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPa051dUMwcG1vV0VjejVsVUVxVDJNSnNEQzRyZnloVk9WWVpfNnI3eU02a0lJSTlHUDFpQ1FDU1BZdV9RZTM2dktrT3pUaDJpRXR2YTVLSHFXNDl4S0Y0LTZPLWRLc2NCSGs1UlZ1Q1pXX253NzI2SmJVdEs5UXh3UGhKRDhCUGZKcG8weEFnM1hja1BSQ0VVdlR2WXlsTjFSRTZWWkFuRW1pVmVvQURxRC1KRDZ0MENjb21DdlM2Tmhxemd5emEwOWVsc0Q0OXctbjhuYnk2VTFaeFVE?oc=5",
+     "published": "2026-12-05T09:36:00.000Z"
     }
    ]
   }
  },
  "log": [
   "CNN: 8 items from https://lite.cnn.com/",
-  "The Star: https://www.thestar.com.my/rss/News/Nation -> 404",
-  "The Star: https://www.thestar.com.my/rss/News -> 404",
+  "The Star: The operation was aborted due to timeout",
+  "The Star: https://www.thestar.com.my/rss/News -> 500",
   "The Star: 8 items from https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en"
  ]
 }
