@@ -1,57 +1,51 @@
 {
- "updated": "2026-12-06T03:46:48.661Z",
+ "updated": "2026-12-06T13:08:28.204Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Fort Hood shooter Nidal Hasan has been executed by firing squad",
-     "brief": "",
-     "link": "https://www.cnn.com/2026/12/05/us/fort-hood-shooter-nidal-hasan-execution-ruling",
-     "published": "2026-12-05T12:00:00.000Z"
+     "title": "Chuck Schumer to retire in 2028, ending nearly half-century career in politics",
+     "brief": "Sen. Chuck Schumer of New York, the leader of the Senate Democratic Caucus, announced his plans to retire in 2028, bringing an end to a nearly half-century career in politics and coming just days after being…",
+     "link": "https://www.cnn.com/2026/12/06/politics/chuck-schumer-retires-senator",
+     "published": "2026-12-06T13:08:28.378Z"
     },
     {
-     "title": "Beloved Fiona the hippo remembered at memorial for the joy she brought to millions",
-     "brief": "Fiona the hippo was remembered during a public memorial at a Cincinnati park on Saturday for the joy she brought to millions of people around the world.",
-     "link": "https://www.cnn.com/2026/12/05/us/fiona-hippo-celebration-of-life",
-     "published": "2026-12-05T12:00:00.000Z"
+     "title": "Fort Hood gunman Nidal Hasan is dead in first US military execution in 65 years. A timeline of the case",
+     "brief": "The US Army executed Fort Hood shooter Nidal Hasan on Saturday at the same military post, and at the same time of day , as the 2009 shooting rampage , in which he killed 12 soldiers and one civilian and wounded 32…",
+     "link": "https://www.cnn.com/2026/12/06/us/fort-hood-gunman-nidal-hasan-timeline",
+     "published": "2026-12-06T13:07:28.447Z"
     },
     {
-     "title": "8 killed, including foreign workers, after militants seize hostages at Canadian-run mine in Pakistan",
-     "brief": "Separatist gunmen stormed Pakistan’s largest copper mine, taking hostages and killing eight people including three foreign workers, forcing a halt to work at the Canadian-run project and dealing a blow to Pakistan’s…",
-     "link": "https://www.cnn.com/2026/12/04/asia/pakistan-hostage-balochistan-latam-intl",
-     "published": "2026-12-04T12:00:00.000Z"
+     "title": "Elon Musk’s robot army would be his most ambitious plan yet. And maybe his biggest mistake",
+     "brief": "Elon Musk is betting that the future of Tesla, the world’s most valuable automaker, will not be in cars.",
+     "link": "https://www.cnn.com/2026/12/06/business/elon-musk-humanoid-robot-problem",
+     "published": "2026-12-06T13:06:28.449Z"
     },
     {
-     "title": "Trump names UN ambassador Mike Waltz as next White House press secretary",
-     "brief": "President Donald Trump late Friday night named US Ambassador to the United Nations Mike Waltz as the next White House press secretary — selecting a former lawmaker with national security experience to be the public…",
-     "link": "https://www.cnn.com/2026/12/04/politics/mike-waltz-press-secretary-trump",
-     "published": "2026-12-04T12:00:00.000Z"
+     "title": "Republicans weigh a final act in power: Restricting Iran war funding",
+     "brief": "President Donald Trump has demanded complete fealty from the GOP-controlled Congress on his war with Iran.",
+     "link": "https://www.cnn.com/2026/12/06/politics/republicans-iran-war-funding-deal",
+     "published": "2026-12-06T13:05:28.452Z"
     },
     {
-     "title": "ICE officer shoots man at San Antonio shopping center, police say",
-     "brief": "A man was shot by an Immigration and Customs Enforcement officer Friday afternoon at a San Antonio shopping center and taken to a hospital to undergo surgery, according to the San Antonio Police Department.",
-     "link": "https://www.cnn.com/2026/12/04/us/ice-san-antonio-shooting-texas",
-     "published": "2026-12-04T12:00:00.000Z"
+     "title": "Why Manchester United’s fan revolt is a warning sign for all of soccer",
+     "brief": "They say you sometimes have to reach rock bottom before you can properly rebuild – but the problem Manchester United fans face is that no one knows quite where that bottom is.",
+     "link": "https://www.cnn.com/2026/12/06/sport/manchester-united-collapse-fan-warning-sign",
+     "published": "2026-12-06T13:04:28.429Z"
     },
     {
-     "title": "12-year-old among three juveniles charged after Brooklyn chef dies from brutal subway attack",
-     "brief": "The death of a New York City chef who was brutally beaten on the subway has sparked grief, outrage and calls for accountability nationwide.",
-     "link": "https://www.cnn.com/2026/12/04/us/new-york-chef-dies-after-subway-attack",
-     "published": "2026-12-04T12:00:00.000Z"
+     "title": "Ukraine finds a weak spot in Russia’s military presence in Africa",
+     "brief": "Russia’s long-held ambition to be a major military player in Africa has hit a fresh hurdle, after a vital supply route came under attack from Ukraine, raising questions about its ability to move weapons, fuel and…",
+     "link": "https://www.cnn.com/2026/12/06/africa/ukraine-threatens-russias-presence-in-libya-intl",
+     "published": "2026-12-06T13:02:28.434Z"
     },
     {
-     "title": "US investigating downed fighter jet near Strait of Hormuz as potential friendly fire incident",
-     "brief": "The US military is investigating the downing of an American fighter jet in the Strait of Hormuz as a potential friendly fire incident, three US officials told CNN on Saturday.",
-     "link": "https://www.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued",
-     "published": "2026-12-04T12:00:00.000Z"
-    },
-    {
-     "title": "Amanda Seyfried opened up about THAT dinner scene in ‘You Can See Everything’",
-     "brief": "The second act of “ You Can See Everything ,” Nathan Fielder and Lance Oppenheim’s meta-documentary about Theranos founder Elizabeth Holmes , can feel discombobulating for audiences.",
-     "link": "https://www.cnn.com/2026/12/04/entertainment/amanda-seyfried-you-can-see-everything-holmes",
-     "published": "2026-12-04T12:00:00.000Z"
+     "title": "India’s plan to supersize its parliament has sparked fears for its democracy. Here’s what to know",
+     "brief": "A move to supersize the house of representatives in the world’s largest democracy has sparked a bitter political debate over concerns it could predetermine who holds political power in India for decades to come.",
+     "link": "https://www.cnn.com/2026/12/06/india/india-delimitation-bill-explained-intl-hnk",
+     "published": "2026-12-06T13:01:28.456Z"
     }
    ]
   },
@@ -60,58 +54,58 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "Apple just broke some websites on your iPhone. Here’s why",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX1ZSMmRuN3poWnYyN3M1dkg1SXAzazJ2eEpTRVE4ZDFWSnJycVd6X1Q0bmY5SnlYX0N0RnFuVWV2RFEwTGVkcmJsY0ZuZHY4dDdFbDE0akV4VFowTk9weG1YUVl6UWRJZGZTOGlNQ2FGZ0ZPX3lFMEJ6aWdOemVDX2w5TlBrWnFWTThabjNvSWhoc2dvYnFDZlQtSU9PelhXM05uc0lIYUdvRTJp?oc=5",
-     "published": "2026-12-06T03:00:00.000Z"
-    },
-    {
-     "title": "Roads near Bangkok's Grand Palace close for royal cremation procession rehearsal",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZ2xRYjdXdTZEWFFCMTU0WjlSWVIyb0FXWmhxS0ljRFc1cHRWUDRkaXB5RGJlS1JWTDI2U2xNWTAyUFIyanNJZ2FtNHNZYm9tejlnWHNmbm9IZVA4WF8yM1FNTEwtMkM5VDlMaWE1MDdvM2hFMUdFd1FHUDlObEZMRnBiclMwa0JUVUxlNFRXdEJEZjlXUm5NamxsaElnLXJMTF9mWmM1NkNyT2dSNkZ5a1IzRG9fTlZvTW9zaElES0dBVHIxM05CZ3ZCU245VS1CMlRGWU5KRVBTRktGWmc?oc=5",
-     "published": "2026-12-06T02:32:00.000Z"
-    },
-    {
-     "title": "Surfer killed in shark attack in Australia's New South Wales",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOakl5bXJRTlNvY1VGQU1vS0dvUnd6WGxhN20zNnUtT1l2aVptNC1tak9qd3lwb2JXMENXVG5WbGNzMF9yMGRudXBZSzExRm9wYkJrcG5aNXNjNnNJTF84QWNPMURzZGVuOWFHUXo2bjZpMF9iTnZCeThpNDVXSlJaRjlSZWljUDF1VGVpLU1ra2dXT3l3T0ZFUExWS3BvdHRqdDBsZ25IclRSVFF0TTJzRg?oc=5",
-     "published": "2026-12-06T02:18:00.000Z"
-    },
-    {
-     "title": "New Zealand's Labour wins second recount in setback for National",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd1FBTWlmZ0l0Tlp1dzU5amtsTVY1MUlSNTI0MFMxck5BazRfLVp3X0JZNk9sbHR4R0dKZVMtazdVTzhpVmRhMlJYZ1hUcHFrWGlGUktRUGh3R1I5Xy1JbE9YOXRhdzFnSVBnZVcxQXF4NUZUcVhLZEpSOHJNTUwwVFBNMFhNaVV3bU9IcGlfdU1FanpMenowVXRheDV1c296SEtTN3hzNExWaXFPMTVaMy15NEd0dw?oc=5",
-     "published": "2026-12-06T02:18:00.000Z"
-    },
-    {
-     "title": "Three foreigners among eight workers killed in terrorist attack on Pakistan mine",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYkVTWEJLS1N6WmNCVUZVZ001NFZMYWU1Y2ZZdzRuNjJwRDREUm55MzlyVjRPeGJ1TWhGUHNNY1psUHFBWkMtT1dqbS0wY2V5SjJmRS10bG9DVVUtSlNwTHA4VjJTbHpsdjltQmo1UDg0aTZVVzVaV2RoYllkVG5ldUtTQkRxWjRuWFVkWnZHYXBDdnpfLVhNR0IyZEFnNnllYWJZTFFSclM5VnZ6QUpWOFlOZERzSlJVVkVtVmFEV09JX1BrN0htdlpxWlVSWU1GamxkT082MlQ1RzQ?oc=5",
-     "published": "2026-12-06T02:10:00.000Z"
-    },
-    {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HWW5UQjZqcGVpcnZRbFl0dFR1Q1ZlYVkteUFxa3hXdmNnWllTN1pNemJldDFoV05GdnhzckxkZVhiSHZVdTVtUmNWVmZodFg3dTRCb1lpQmhFVHpSVloxVXhvTEpMa0piYlJ2SGZWTXFNd0hjUFBZVWVkTXA?oc=5",
-     "published": "2026-12-06T02:00:17.000Z"
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOVRKVHhiXzJ5ZWFNN2RrYnVJc1FzeENfWWdLVVkzcV93dDZ4RGIwNzdCcVZmQ25MWktQVXZiVXpZSmZ2Q1ZaVEhnTTRnbVF2ZVNmQ1h4VGxQVHU0QzVsVURmM3JFSDhEdDEzbXNXT041Y0FIc3k2X1M4QTFBejJLQ1dyRQ?oc=5",
+     "published": "2026-12-06T12:34:36.000Z"
     },
     {
-     "title": "Let us consider the caregiver",
+     "title": "Cricket-Tongue ruled out of England's South Africa tour",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNlU2T1JhOU9iQ3VXclpwVVdYQzZvU0p2Z3ljLXdiZWFuWWRlenFES0p0blBzVzFXNmxGUUtnUWhFN0xKVTNIYTItWW0tMl9BRE9oLWlMbmU4ZEhkRjRMdkhUZ1U0MFNWcWtna3Jnc2x1aUtqRHRZT3dhbjhRMGl5Q2xTQW1PdzlrRC1Fcg?oc=5",
-     "published": "2026-12-06T02:00:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdm5pamNsTXJGVUY5MEpibTBTY3BPQ2tuakVmX2hoWnpYWVBvbno5N1pyOHRlRWl6NHJhR01HZHNiMzNadlZULWR5YUk4b2lzeUFjVUllTndKQ0tDMDZkM1pRUndSeDZPbnFodHVvdEJfY0J4Znp6d1VBN1VQVzN2UGxVVWFTYThxRUhkdlJvUWptbFc1a0dkUnFCQUhLT3pPdEcxekRMUDdaVXhydmc?oc=5",
+     "published": "2026-12-06T12:26:00.000Z"
     },
     {
-     "title": "Three teachers to be charged in Ipoh on Monday over 2026 SPM paper leak",
+     "title": "Spanish police seize 98 smuggled elephant ivory figurines",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbWl6aWd6NndJTU9QTVlJRWNuZkNCLWNjVkt6cUhmV3Nla3piWEt2SnNYQVc3bFpSeWtCUE9PTDdtMzl0WnB4amxLTlVLNlJabE1UTF9MNzM2ZVYxcXB4NHQwUHBxem1RRzV5YXRlZVFvSkdXQnprZmVOSWFwZ0VwRENiczMtWG8wUmpyVzhMSlBFZjNlSWdLTFp4TDNzV053dGQ2NE10ZzBvNmhYWlAzMndrUlpaSEFzU09Yb3dR?oc=5",
-     "published": "2026-12-06T01:32:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONENpSDNyQXBJMW5HbnZqZ19Rd09xZWtjcEdXOHNjc2NCMmVubzAzRTJHNF80VjNqQzE4QmNaWlhIQkEzdHpycVN5SjZHeUgtSkdiamdZZ0VGeTJiQnNSbDVLc3pBS2V1bm1GVDhlUUI1VktsbXRSZl9hQUdlZnlOZllPZURmVnpCaE9SNTFoNnZGSVY5czFtS19BVmJacUZSdFNmQmpWMWd3UQ?oc=5",
+     "published": "2026-12-06T12:18:00.000Z"
+    },
+    {
+     "title": "Sabah & Sarawak",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTXNXX2VFSGxDVUphdkJRZXJYTkNRQlo1OTBwWGw4TUItd0xYa053ak5YVFBjMmVpSEhDWGFyVWgyclFkY0EzS01iNUM3NGRCaTFrcjdYTVVMNHNNUHJwbi1Bd2hBbm5zNDhvRXJ3b1lfdTZJRGU2c0RTOTdma3gxWEo0bk9zbGtIUElUSmlucFZLbHFiM21scDRRM3dHUVo1ajBia0k1R2dhamQzOWo2VW42RElSMm4zWHhIOURR?oc=5",
+     "published": "2026-12-06T11:51:57.000Z"
+    },
+    {
+     "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTGZwR2RlOUJYM2J1QzBjTWZsVUd2SFRLNENzMW53dmhkOVJmclRHQTJ6OFQ0ZVB4M0VPMUxvNUd6MTBJUER1YzFwSHpUdjN3cmFqY01Fa1pkdTAtUlRfczNiVEN5dEZRT3IzTlJXMlpOa0l1YjFpd0VUZGtJaFJWekhiRU16MDMyNUFjWndUZ2NuWFRWRC1OWVo1N2pfZ1ZQX1FibkhHUWhsTHAzUzNMcF9wOWg3aDhkbEZ1Tk5YS1hkQQ?oc=5",
+     "published": "2026-12-06T11:16:00.000Z"
+    },
+    {
+     "title": "Death toll in Nigeria's Plateau attacks rises to 80, local official, youth group say",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX3ctOUtsM19xLVBqajRWaU9WOFUtaWxUSm52dzdOMmNIQTBqVWNhVEwxdE55Y29WQk5GLUQyVDFEVk5ULURYeUdJUTdDSXd6RExGa051dzF3UDZ2NVVRam0yeFlLY1F1eHNyZEpkQlJ4RUR6cExPV09BY18wc3lNZXJHWUxBcXRKMEhkNG1uZWtNa1ltY1labXlfVkZmQW5YTUVuYmt0QkN2SHNUTUtqM0lYeDRHdS10TEx3b2l5aS1Ya25mQjBNTFFSRFlCQQ?oc=5",
+     "published": "2026-12-06T11:09:00.000Z"
+    },
+    {
+     "title": "Cricket-In-form Weatherald earns Australia test recall",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa3FLSXI2anhhbFJTVVU2WnVyTFFKM0h3Q0RERjVUcnJFbDlUX2FPdmFWR0dsSHlxMERUUmZLdDktajQxbEhnUkpjdVNYcUtVMk9pM2tkVU03LThMOVVMMXcwMVd3ZHdjYms2ekp0cktvV0dvejU0dDlzVnY0SE9xQWk3NFVUYW4tTVpBU2l6ajEzeXRRVHBNblhlWG4wemFjSjFyYTBlTFVoZw?oc=5",
+     "published": "2026-12-06T10:49:00.000Z"
+    },
+    {
+     "title": "Ukrainian drones strike factory in Russia's Tver region",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa2gtb01KajJKbHVDVy1naHBhMHVSQ3dzY19kMUt2R2g2UzZfWkk1TVFYSlpLX0FoUkVGWW13WmFxNkd4Qm8wTzhYc0pHdjhHM20tRDJtN0k4cURfcDdob2hPUW9OcTJBOFBJQy1tbDh3cUNqUFpFaDBsRkRtazh3RkF0WHEwOVc3dzBnVU0xUFJoaGtzYmoxMjVIQVpiSnRLbDE1SURkdEVaUQ?oc=5",
+     "published": "2026-12-06T10:13:00.000Z"
     }
    ]
   }
  },
  "log": [
-  "CNN: 8 items from https://lite.cnn.com/",
+  "CNN: 7 items from https://lite.cnn.com/",
   "The Star: https://www.thestar.com.my/rss/News/Nation -> 404",
   "The Star: https://www.thestar.com.my/rss/News -> 404",
   "The Star: 8 items from https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en"
