@@ -1,51 +1,51 @@
 {
- "updated": "2026-12-08T04:10:27.314Z",
+ "updated": "2026-12-08T16:28:13.204Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Utah prosecutors say they won’t retry a man who spent decades on death row",
-     "brief": "Salt Lake City (AP) — Prosecutors will not seek to retry for murder a 71-year-old man who spent decades on death row in Utah before he was released on bail in September.",
-     "link": "https://www.cnn.com/2026/12/07/us/utah-man-death-row-murder",
-     "published": "2026-12-07T12:00:00.000Z"
+     "title": "Trump’s Ukraine threat to Congress has practical flaws. But it’s the messaging that will do the most damage",
+     "brief": "It is a surreal threat to do harm, laden with malice.",
+     "link": "https://www.cnn.com/2026/12/08/europe/ukraine-kyiv-trump-threat-congress-intl",
+     "published": "2026-12-08T16:27:13.361Z"
     },
     {
-     "title": "Suspects, aged 13 and 17, now face murder charges in death of Brooklyn immigrant chef",
-     "brief": "Two boys with criminal histories, 13 and 17, face second-degree murder charges in the fatal beating of a Chinese chef on a New York City subway.",
-     "link": "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
-     "published": "2026-12-07T12:00:00.000Z"
+     "title": "Ocasio-Cortez announces 2028 Senate run to replace Schumer",
+     "brief": "Democratic Rep. Alexandria Ocasio-Cortez of New York announced Tuesday she will run to replace retiring Sen.",
+     "link": "https://www.cnn.com/2026/12/08/politics/alexandria-ocasio-cortez-2028-senate-race",
+     "published": "2026-12-08T16:26:13.345Z"
     },
     {
-     "title": "Kennedy Center Honors trades opera house for DC sports arena amid Trump renovation plans",
-     "brief": "The Kennedy Center Honors has a new home this year, two miles away from the storied performing arts center President Donald Trump has shuttered.",
-     "link": "https://www.cnn.com/2026/12/07/politics/kennedy-center-honors-trump",
-     "published": "2026-12-07T12:00:00.000Z"
+     "title": "Far-right politician elected to lead German state for first time since World War II",
+     "brief": "A member of Germany’s Alternative for Germany (AfD) has been elected as state premier for Saxony-Anhalt on Tuesday, meaning the far right will be represented in the nation’s upper house of parliament for the first…",
+     "link": "https://www.cnn.com/2026/12/08/europe/afd-leader-wins-germany-ulrich-siegmund-intl",
+     "published": "2026-12-08T16:25:13.359Z"
     },
     {
-     "title": "Flight MH370 vanished 12 years ago. The search has just resumed",
-     "brief": "The search has resumed for the wreckage of Malaysia Airlines flight MH370, which vanished 12 years ago with 239 people on board, authorities said on Monday.",
-     "link": "https://www.cnn.com/2026/12/07/asia/search-for-flight-mh370-resumes-intl-hnk",
-     "published": "2026-12-07T12:00:00.000Z"
+     "title": "‘An existential crisis’: AI upended math and the effects could be far-reaching",
+     "brief": "Mathematician Kevin Buzzard was at a festival in Wales this summer when a notification on his phone seemed to suggest an unlikely breakthrough: the first computer-checked verification of Fermat’s Last Theorem, a…",
+     "link": "https://www.cnn.com/2026/12/08/science/ai-math-disruption",
+     "published": "2026-12-08T16:24:13.354Z"
     },
     {
-     "title": "What counts as a measles death? State officials’ update urges CDC to accept their total",
-     "brief": "The United States is experiencing its worst year for measles in decades, but there’s been disagreement about exactly how deadly outbreaks have been.",
-     "link": "https://www.cnn.com/2026/12/07/health/measles-death-definition",
-     "published": "2026-12-07T12:00:00.000Z"
+     "title": "Supreme Court debating legality of last-minute voter purges in case with 2028 impacts",
+     "brief": "The Supreme Court is hearing oral arguments Tuesday in a closely watched case on state efforts to prevent non-citizens from voting – and how federal law balances those efforts against the risk of disenfranchising…",
+     "link": "https://www.cnn.com/2026/12/08/politics/supreme-court-voter-roll-purges-noncitizens-arizona",
+     "published": "2026-12-08T16:23:13.363Z"
     },
     {
-     "title": "NASA releases Roman telescope’s first images of the ‘invisible universe’",
-     "brief": "NASA has released the very first images from its powerful new Nancy Grace Roman Space Telescope , revealing panoramic, unprecedented views of the universe.",
-     "link": "https://www.cnn.com/2026/12/07/science/nasa-roman-space-telescope-first-images",
-     "published": "2026-12-07T12:00:00.000Z"
+     "title": "Girl who protected others during Southport knife attack receives highest UK civilian award for bravery",
+     "brief": "A young girl who defended herself and other children during a deadly knife attack at a Taylor Swift -themed dance event in 2024 has been awarded the George Cross, the UK’s highest civilian honor for bravery.",
+     "link": "https://www.cnn.com/2026/12/08/uk/southport-attack-george-cross-scli-intl",
+     "published": "2026-12-08T16:22:13.356Z"
     },
     {
-     "title": "Belgian woman convicted of killing her husband escapes jail after swapping clothes with daughter",
-     "brief": "Belgian police said a search was underway Monday for a convicted murderer who escaped from a prison just outside of Brussels over the weekend by swapping places with her daughter.",
-     "link": "https://www.cnn.com/2026/12/07/europe/belgium-prison-escape-clothes-swap-intl-hnk",
-     "published": "2026-12-07T12:00:00.000Z"
+     "title": "After eating a cheesesteak, Missouri man dies of rare meat allergy triggered by tick bites",
+     "brief": "It began like any other spring evening: A central Missouri man in his mid-30s ate a cheesesteak sandwich for dinner and then went to bed feeling fine.",
+     "link": "https://www.cnn.com/2026/12/08/health/alpha-gal-death-missouri-man-tick-bite",
+     "published": "2026-12-08T16:21:13.349Z"
     }
    ]
   },
@@ -54,52 +54,52 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "Australia's Woolworths shuts online services after additional unauthorised access",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRlA4TkFteG8yQmZHWjBWWTg4RXZFOTktU05uQW84c3cyUFp5bUFRaXpZckpuX3hpLWJEdDkzbGhVcE5aNG9SMGlFTGp3RExuYllaSEFDOTFFUHBoNW1JeXlOb294LTJJY3lJc3kwUS1GdkRFZXV4Vk9LQ0JCUHNoY0EzR21UOHpKVDRvY3dlbzJ2cU1fSC1Beml6TXpkVmpUUmNzcUs3QUhsUGphV0p0VUNhaFFYWjVjOEwtTDhYUFhqb2tRaU9KWEYybHoyUWpxTFE?oc=5",
-     "published": "2026-12-08T04:01:00.000Z"
-    },
-    {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xNGZieDNwLUFncGxxdzBoemt0QUpXbVpsTVM5UjJVRGdOUmMzNjZwM0xDY29GekxQOEhERUt2WGNtT01XUkdZNmhMQkFFeVYzMEtJb01LNFpxbEh4V2tyNmxoQmVibU0?oc=5",
-     "published": "2026-12-08T03:22:26.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcjJUc3JTZ3MwdDE5WHBBSVNEUGRBN2s3U0dQWkFwamxqQVZ5dlpyVzl6YlhyMnNPT2hRakN5LW5tcGFpakNIcnYxUkpMdGJ0UjhIVTJkRzVqN1FnU2Y1SzVNRURpdmhGdVo2dHpJSDFfTm8taTQ0cWpBeDdnVDZHSWxOQVlRNm1OVHRyQllVeTBNTmRmV2pEa1dCUDlodk9xNDlKcGpFZDdBQQ?oc=5",
+     "published": "2026-12-08T15:04:54.000Z"
     },
     {
-     "title": "South Korea plans to lower age of criminal responsibility to 13",
+     "title": "YTL-HM (4677HM), YTL-HM: PW YTL CORPORATION BERHAD (KIBB) - Market Watch",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcHBBWHV3S1hXNTI1aXFDblg2X0d1djlOSGx6Yi1hTHFjSTYzcnNGVXg1RGU4TEhEMmh5SmRfMm1STHdKckhITDNyWV80enNKaGN3dFRLaU12S2xtVzV6aUc3QWRxeG0zcGxrTDFEeFlHVzV4UHJQTWNXeHVmazI3Tkc3WGVtNTNMcEFBZ1ZKNFRCVEdzLWVjQk94OVVTWEpaaGhncF9QX2pxTWhqbS1KaUx3?oc=5",
-     "published": "2026-12-08T03:14:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vMFNJNU5oUXd2dWNraHYwcnZmblZlVl9iUDctRERKX0sxenM4alp0NlZzYUotamxrM0JVTEdoa0RGLWlaZG1oMEt6dktsd0FPam84SGcwcXJ3RzU0dk81R1BtUDU1Qi1qd0d1QUFyZXBWUnFDc2pnX0ln?oc=5",
+     "published": "2026-12-08T11:12:00.000Z"
     },
     {
-     "title": "Fire at TNB substation disrupts power to UM",
+     "title": "HSI-CWYT (0652YT), HSI-CWYT: CW HANG SENG INDEX (MACQ) - Market Watch",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORjFfRUt0cndzeUhDazFkckppQTQzaTljdWl3Z3M1bFlrMERqYVB5MjVrVHgtc3FGd2Y4SFRkalctS0R3QThzVmRJN3VRZkZFOU5YcVJ0X0o5VTZ4Yl8zMlB3MmRCXzRQRENZLVUzaXpPZkhvdmoxNkJEV3VYZGZaZk9zSktCQ2RxMElldjg1ZUJQaTNZanpTMA?oc=5",
-     "published": "2026-12-08T02:46:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5U2UxYXNYMU54RUJMdl9TY2R0Q19vZi1VN1FMbkhIRHljbmVqODR4Tk1JQTNXYl9Gbm5nWkhyVHhqeXlXWlpKLVdHSHZDMHFvWUdRZ29XV2tzeDBHVTY3OEY0eFRhRXhyNkZfeDNvRzdUYlQ4UkY3NDdrRFQ?oc=5",
+     "published": "2026-12-08T11:12:00.000Z"
     },
     {
-     "title": "Bursa Malaysia undertakes error trade management for Ni Hsin shares",
+     "title": "MRDIY-C75 (529675), MRDIY-C75: CW MR D.I.Y. GROUP (M) BERHAD (AFFIN) - Market Watch",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdkxuZWxRYm9EY0pZSVJ4QUFqelNINmN6N1RIT1JlRXB4dmpNalp5TWhvS3Q0TXUxS2hiUW5lTVJvcmROcGZ4ZUJuSnc5VGpUVkJhU2JYMVJRUmJIWjlLZFhPdk9mX1p5UTM0bjUwTXo2U1EzZkZuUUZsY2NTYVFmV1B4ek4xTzVHcXo5X0pEd294cDR1cnM3b3oyZzdZQnBnN05BM3FtVFNOSlk2MW5ZOGRjSEJoYVkydW1FRlZXck9zNFNBWEJz?oc=5",
-     "published": "2026-12-08T02:02:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PdF9MUHM3UGs4RWQwUVI1MlE3Z0c0SkN4WXI1bk50WWdFeWloQ2o2NU1FaFlNb2lESU5WVmRQYmgyMmxHcVBHR1hpZUhUZXBaRFVFeUx2SnVnaklpbVQxM09nYmpPYUQ5RDJnU2RxRzY2TEdJcXB6bjBNbXRlUQ?oc=5",
+     "published": "2026-12-08T11:12:00.000Z"
     },
     {
-     "title": "The values we inherit from our forefathers",
+     "title": "SDG-C48 (528548), SDG-C48: CW SD GUTHRIE BERHAD (CIMB) - Market Watch",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa2JOSi1oWC1GODVDcTVScWljNlJNeFVnWUgtb0VVZDVYZFRXNks2NFh0Mzk1M0FWdENoWUxqbEM5dlZ5MTh4Vk5KLWlPY2lENUpQUU9GcFdLWkpER3o5MFRtQXhFdDBzZmtBdllaMEY0MnE1Mkg4dXU0YkFzX19fX3lQQ0hsdldnbGFsTnZWX1N4S2l3TDlOS2EwejNNY1ppVGYySnBnYzhmdVd2ZlpnU2NZMUxFNzFp?oc=5",
-     "published": "2026-12-08T02:00:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5qZzZ6dmIwdXB1Q1BhVzl3V1puaUhrdHRYS3N4Q3hKZS1qNzFVVl9YS1F0THh4Ym45WFVvRW1oRkhtSFNJa1R6b3FXZVVyTGNNNGxENWcyOVdybWJTX2V3eWV1aEFPSXlyUk4yYXZ2bzR1eUhqaGZQU3VGWQ?oc=5",
+     "published": "2026-12-08T11:12:00.000Z"
     },
     {
-     "title": "11 detained over fatal accident in Johor",
+     "title": "E%26O-C26 (341726), E&O-C26: CW EASTERN & ORIENTAL BERHAD (RHB) - Market Watch",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ1lGZmZMLVJZajdFQlFoQTdEUTJPT1dpcTIwc3ZZVEV6N2hvZHZ3RnJMekhpbHJVQ3ljc1BBcUhGUVVaV0VkNFhOQm9qZVJtdG5zWk8telllT2ZXOFJTdnNEUHl2a3E1MmdEaVRIUXZrX3NqSmlmakV4X3loVVlRR2hWSHBlbXF4NDdmbG5OT3pkRVV1?oc=5",
-     "published": "2026-12-08T01:16:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1meFdXelZSS3JJQjBwR0hXenJraWwyWFRmbm5jNGo1a3BkX3piUVp3ajZzNXMxYUtqQ1pKU2pxV3I4Z002NFRyQlFaV0xGNWMtRG85akdsN3pMZVRTZVNrTV9SUnd1VXVPanVaWkNHTmdHQ2E5TVB4X19XVDdvUQ?oc=5",
+     "published": "2026-12-08T11:12:00.000Z"
     },
     {
-     "title": "Exclusive-Hasan's remains transferred to aunt, interred after Fort Hood execution, Army official says",
+     "title": "HARTA-C3X (51683X), HARTA-C3X: CW HARTALEGA HOLDINGS BERHAD (MIBB) - Market Watch",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMjZHZXA4TVdjamJYT3NmTnJCYU1aeFE4cFhoQW1feEI0WERNcnExT3ZDYllMMG9hZ3VuUEZjT2ItQXRvTTZZcW1iV2VITURuc2hjYW9TOVpyZTVFNmJONS1PWFhGVGl4MzNsSzU2LVJjNi1VMlc2a3hXYXpuVGJGNmtzT0JyUS00a3VhZVY5MGxhWmVvR0lLY0JpLXBXZURJaWx0RG1ENllpTUFnUG1abllTcTA0WkdMaW53SkRWOGhYMnJXaktBMEhkQWlfd0xFd1d1R1JhcEhkZmJuRVM4eVhaN18?oc=5",
-     "published": "2026-12-08T00:52:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYVFI2bzNseDdHX2VHcXdoUGpzSTQxNGc2MGVtMG56UUMyT2hFYTl1d3JvWWJYYzdQd3g3dzd2NG4wYkg5bXViQ1BDN3pzTll4VUJ1aDY4QVpNU0FLN1RSY05qYUlhNWk4WmxHOW5RV0pOTFQtODJZYWdBRHdSQQ?oc=5",
+     "published": "2026-12-08T11:12:00.000Z"
+    },
+    {
+     "title": "NATGATE-C28 (027028), NATGATE-C28: CW NATIONGATE HOLDINGS BERHAD (AM) - Market Watch",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVkFjLWtwQWprSkt6TmlZcTN3MGZxV2MyM29QQ3Mzb2d5OE1XTVNUN1lRNGRSNmNObXY5R2swVllUQ290ZHllSXF4aGJRLURVZmh5ZTNMdlQxX3VHSURQckxackE2TVhsSlNIOERvb3NlN1VlREs4MzgzUTdRWTlIZg?oc=5",
+     "published": "2026-12-08T11:12:00.000Z"
     }
    ]
   }
