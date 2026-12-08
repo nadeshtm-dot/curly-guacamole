@@ -1,57 +1,51 @@
 {
- "updated": "2026-12-07T14:57:46.800Z",
+ "updated": "2026-12-08T04:10:27.314Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Tesla and SpaceX call off talks for history’s biggest corporate merger",
-     "brief": "Tesla and SpaceX have called off talks to merge Elon Musk’s two behemoth public companies, holding off what could have been a significant force in the AI industry and the largest-ever corporate merger.",
-     "link": "https://www.cnn.com/2026/12/07/business/tesla-and-spacex-merger",
-     "published": "2026-12-07T14:57:47.043Z"
+     "title": "Utah prosecutors say they won’t retry a man who spent decades on death row",
+     "brief": "Salt Lake City (AP) — Prosecutors will not seek to retry for murder a 71-year-old man who spent decades on death row in Utah before he was released on bail in September.",
+     "link": "https://www.cnn.com/2026/12/07/us/utah-man-death-row-murder",
+     "published": "2026-12-07T12:00:00.000Z"
     },
     {
-     "title": "Community calls for justice after Brooklyn immigrant chef dies from brutal subway attack. Here’s what we know",
-     "brief": "A 13-year-old charged in the fatal beating of a Chinese chef on a New York City subway is due back in family court Monday as public outcry grows over transit safety and attacks against Asian Americans.",
+     "title": "Suspects, aged 13 and 17, now face murder charges in death of Brooklyn immigrant chef",
+     "brief": "Two boys with criminal histories, 13 and 17, face second-degree murder charges in the fatal beating of a Chinese chef on a New York City subway.",
      "link": "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
-     "published": "2026-12-07T14:56:47.082Z"
+     "published": "2026-12-07T12:00:00.000Z"
     },
     {
-     "title": "Golden Globes 2027 nominations: ‘The Odyssey,’ ‘La Bola Negra’ and ‘The Invite’ score big",
-     "brief": "Nominees for the 84th Golden Globes were announced Monday morning, honoring this year’s best performances and productions in Hollywood — and serving as the informal kick-off to awards season.",
-     "link": "https://www.cnn.com/2026/12/07/entertainment/golden-globes-nominations-2027",
-     "published": "2026-12-07T14:55:47.092Z"
+     "title": "Kennedy Center Honors trades opera house for DC sports arena amid Trump renovation plans",
+     "brief": "The Kennedy Center Honors has a new home this year, two miles away from the storied performing arts center President Donald Trump has shuttered.",
+     "link": "https://www.cnn.com/2026/12/07/politics/kennedy-center-honors-trump",
+     "published": "2026-12-07T12:00:00.000Z"
     },
     {
-     "title": "AOC’s 2028 dilemma is now real rather than theoretical",
-     "brief": "Senate Democratic leader Chuck Schumer says he alone decided that it would be time to pass the baton in 2028.",
-     "link": "https://www.cnn.com/2026/12/07/politics/chuck-schumer-retire-aoc-senate",
-     "published": "2026-12-07T14:54:47.020Z"
+     "title": "Flight MH370 vanished 12 years ago. The search has just resumed",
+     "brief": "The search has resumed for the wreckage of Malaysia Airlines flight MH370, which vanished 12 years ago with 239 people on board, authorities said on Monday.",
+     "link": "https://www.cnn.com/2026/12/07/asia/search-for-flight-mh370-resumes-intl-hnk",
+     "published": "2026-12-07T12:00:00.000Z"
     },
     {
-     "title": "What counts as a measles death? An update today should align federal and state totals",
+     "title": "What counts as a measles death? State officials’ update urges CDC to accept their total",
      "brief": "The United States is experiencing its worst year for measles in decades, but there’s been disagreement about exactly how deadly outbreaks have been.",
      "link": "https://www.cnn.com/2026/12/07/health/measles-death-definition",
-     "published": "2026-12-07T14:52:47.099Z"
+     "published": "2026-12-07T12:00:00.000Z"
     },
     {
-     "title": "Couples to get married at Stonehenge for first time in 2027",
-     "brief": "For the first time ever, couples will be able to get legally married inside a stone circle at Stonehenge in southern England from 2027.",
-     "link": "https://www.cnn.com/2026/12/07/travel/weddings-at-stonehenge-from-2027-intl-scli",
-     "published": "2026-12-07T14:51:47.096Z"
+     "title": "NASA releases Roman telescope’s first images of the ‘invisible universe’",
+     "brief": "NASA has released the very first images from its powerful new Nancy Grace Roman Space Telescope , revealing panoramic, unprecedented views of the universe.",
+     "link": "https://www.cnn.com/2026/12/07/science/nasa-roman-space-telescope-first-images",
+     "published": "2026-12-07T12:00:00.000Z"
     },
     {
-     "title": "Who is Gadi Eisenkot, the little-known Israeli politician who could end the Netanyahu era?",
-     "brief": "Exactly three years ago, Gadi Eisenkot experienced every parent’s worst nightmare.",
-     "link": "https://www.cnn.com/2026/12/07/middleeast/who-is-gadi-eisenkot-israel-netanyahu-intl",
-     "published": "2026-12-07T14:50:47.094Z"
-    },
-    {
-     "title": "US military says friendly fire likely downed fighter jet near Strait of Hormuz",
-     "brief": "The US military said Sunday that the downing of an American fighter jet in the Strait of Hormuz last week was due to friendly fire, according to a preliminary review from US Central Command.",
-     "link": "https://www.cnn.com/2026/12/06/politics/fighter-jet-strait-of-hormuz-downed-friendly-fire",
-     "published": "2026-12-06T12:00:00.000Z"
+     "title": "Belgian woman convicted of killing her husband escapes jail after swapping clothes with daughter",
+     "brief": "Belgian police said a search was underway Monday for a convicted murderer who escaped from a prison just outside of Brussels over the weekend by swapping places with her daughter.",
+     "link": "https://www.cnn.com/2026/12/07/europe/belgium-prison-escape-clothes-swap-intl-hnk",
+     "published": "2026-12-07T12:00:00.000Z"
     }
    ]
   },
@@ -60,58 +54,58 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "Football: Soccer-England to host Nations League finals if Tuchel's side qualify",
+     "title": "Australia's Woolworths shuts online services after additional unauthorised access",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSFQyNmljdEp2amFxXzBHQmRBRlhzR3BKTEw4R1M5SkdyOGw0Z01zWlhkc1BSNHJLT2hNMTN6TDd3OUNqbDZzUElyZkpMRWRqTlphRnZxekY3UXItXy11U19ITkluYTRTVmVRY0xMX3pYSmpEbVkyR2J6TnljMjFiWldwa0o2bktYaWs3Y3VaNTliUUFLRnNidlNPTmN6NGJHQjBtODA2bDRrQXVySm1lWlZQOVBpdEpfVzV4Q0ZIdVBTZw?oc=5",
-     "published": "2026-12-07T14:45:00.000Z"
-    },
-    {
-     "title": "CoreWeave prices $3 billion equity offering to fund backlog through 2027",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTkRqUGJZYmFvX1VGZXQtbzFTTGwySFI4RXpmME5NLUdFd2E2amJteU1ENURTbWhfYzlpUDF4OG00TGdZSVJGU2RmdlZXU3FDbU0xV1hOYnBmYURXQ2FxckxuUzVvLUJDcWpITFMyUDkwRU5jUlcxSzVTenUxaXdsUmVhaFAxQlJzREl6eU92cE56YmpxSlM1bFF0bS1NMVZLbXZxNk9GcUVGUFVHRFRlYlJLMGRibTBqY0YwNjdmcVdMUQ?oc=5",
-     "published": "2026-12-07T14:39:00.000Z"
-    },
-    {
-     "title": "German financial watchdog urges financial firms to prepare for quantum computing risks",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbG5kRHNaU0tGSFEzWXZIcUVFamcxdmVubXNmb1BqVUhNSlBmZ2NqS3ctY21pQkVZVXA0NlVkbk8tVVpWWTdsWFNZdG9NZXhTVldSQ1VDbTc4ajZhUnNmZksxanBUeU5vZnA5eVNkRmtROEUzekMxcEFRa0d1QkNoZkd3QUc3ekcwWXpIaXk1aFUzTWp3NlVpeDFLWGNvdUs1YUNXSTh2aTh6RDdxa1kteXE2OEZEdjhiSTJTQkw0TFdLV0JjY3VLSExDcUwxWDV4MTdyYzRn?oc=5",
-     "published": "2026-12-07T13:21:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRlA4TkFteG8yQmZHWjBWWTg4RXZFOTktU05uQW84c3cyUFp5bUFRaXpZckpuX3hpLWJEdDkzbGhVcE5aNG9SMGlFTGp3RExuYllaSEFDOTFFUHBoNW1JeXlOb294LTJJY3lJc3kwUS1GdkRFZXV4Vk9LQ0JCUHNoY0EzR21UOHpKVDRvY3dlbzJ2cU1fSC1Beml6TXpkVmpUUmNzcUs3QUhsUGphV0p0VUNhaFFYWjVjOEwtTDhYUFhqb2tRaU9KWEYybHoyUWpxTFE?oc=5",
+     "published": "2026-12-08T04:01:00.000Z"
     },
     {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOVRKVHhiXzJ5ZWFNN2RrYnVJc1FzeENfWWdLVVkzcV93dDZ4RGIwNzdCcVZmQ25MWktQVXZiVXpZSmZ2Q1ZaVEhnTTRnbVF2ZVNmQ1h4VGxQVHU0QzVsVURmM3JFSDhEdDEzbXNXT041Y0FIc3k2X1M4QTFBejJLQ1dyRQ?oc=5",
-     "published": "2026-12-07T12:45:01.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xNGZieDNwLUFncGxxdzBoemt0QUpXbVpsTVM5UjJVRGdOUmMzNjZwM0xDY29GekxQOEhERUt2WGNtT01XUkdZNmhMQkFFeVYzMEtJb01LNFpxbEh4V2tyNmxoQmVibU0?oc=5",
+     "published": "2026-12-08T03:22:26.000Z"
     },
     {
-     "title": "Badminton: Aaron Tai bags rising star award at World Tour Finals gala dinner",
+     "title": "South Korea plans to lower age of criminal responsibility to 13",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdTROVmZlaG5hUnRJWmtYT3R6RDJrM1BDeHM4NW5jZnZGMlJfRmw4YWpsTU54MHJXcVVJREV4TXI4UVFHQ2VLVnNlQmY0eDBBbkR1WHNiZ3BhalIzVlR3SzJYVEVNdklxUU9ac05HYmVIMDVvOXZiSXgyaUxUSFlMSHhvMHJYT04teWdJOUdjWXNVa2xCWlJmdzV5M0xHZlczR2h4U2dvNVdMczdFR2xINmxualN6WUFUVmZj?oc=5",
-     "published": "2026-12-07T12:44:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcHBBWHV3S1hXNTI1aXFDblg2X0d1djlOSGx6Yi1hTHFjSTYzcnNGVXg1RGU4TEhEMmh5SmRfMm1STHdKckhITDNyWV80enNKaGN3dFRLaU12S2xtVzV6aUc3QWRxeG0zcGxrTDFEeFlHVzV4UHJQTWNXeHVmazI3Tkc3WGVtNTNMcEFBZ1ZKNFRCVEdzLWVjQk94OVVTWEpaaGhncF9QX2pxTWhqbS1KaUx3?oc=5",
+     "published": "2026-12-08T03:14:00.000Z"
     },
     {
-     "title": "Nigeria declared Ebola-free after no new cases found",
+     "title": "Fire at TNB substation disrupts power to UM",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObzg0X2t2QzQtMktXdGVtckVWUU5BdjdET05meGtvT1lnaXdQbEptOXUtbkJDUzVVRnpyN3hfaXR3UjVjcHhjaUVzdEJEU3gwWE1PUHEwUW5sckNyc0tfN1VoUkJFaE9pR2w3MFc5OVAtQmFScHVwU1ZzazBxZkpEQ0pVR0R0eVp6dl8tbDNqajRlSmxtdXp4VHVIbXFaOUFvdThj?oc=5",
-     "published": "2026-12-07T12:18:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORjFfRUt0cndzeUhDazFkckppQTQzaTljdWl3Z3M1bFlrMERqYVB5MjVrVHgtc3FGd2Y4SFRkalctS0R3QThzVmRJN3VRZkZFOU5YcVJ0X0o5VTZ4Yl8zMlB3MmRCXzRQRENZLVUzaXpPZkhvdmoxNkJEV3VYZGZaZk9zSktCQ2RxMElldjg1ZUJQaTNZanpTMA?oc=5",
+     "published": "2026-12-08T02:46:00.000Z"
     },
     {
-     "title": "HSI-PWZE (0652ZE), HSI-PWZE: PW HANG SENG INDEX (MIBB) - Market Watch",
+     "title": "Bursa Malaysia undertakes error trade management for Ni Hsin shares",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVN1FHUW0zYUR0eFBnWGFkSzdBSXJvbE9VSjdTYnNtazI5bUpOaFA2R0J0QjQtTmlDc1UxelBuOE9ZSmh4VVhQZmE2eXdpaTlheE9fa0hfR0YycmRUVWRhM2RXVFh6ZGFjTGlhTmNDaTdqeVY3b2IxaVVvYk4?oc=5",
-     "published": "2026-12-07T11:13:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdkxuZWxRYm9EY0pZSVJ4QUFqelNINmN6N1RIT1JlRXB4dmpNalp5TWhvS3Q0TXUxS2hiUW5lTVJvcmROcGZ4ZUJuSnc5VGpUVkJhU2JYMVJRUmJIWjlLZFhPdk9mX1p5UTM0bjUwTXo2U1EzZkZuUUZsY2NTYVFmV1B4ek4xTzVHcXo5X0pEd294cDR1cnM3b3oyZzdZQnBnN05BM3FtVFNOSlk2MW5ZOGRjSEJoYVkydW1FRlZXck9zNFNBWEJz?oc=5",
+     "published": "2026-12-08T02:02:00.000Z"
     },
     {
-     "title": "UEMS-C2U (51482U), UEMS-C2U: CW UEM SUNRISE BERHAD (AFFIN) - Market Watch",
+     "title": "The values we inherit from our forefathers",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zVEY5bGdyRTlkY0w5UmNNTzRxUHZVTDZLR3VwOWNWN2pkempVTmlPQmpORUpRVVlYenppRkRieWlNdU4zN2V0MHpGSkczZVowVXRLM2FmTWRtUjNESmJhU0UtUC1nS3R4VlVZbVRGdWxoUEdhWHVxamwzamM?oc=5",
-     "published": "2026-12-07T11:13:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa2JOSi1oWC1GODVDcTVScWljNlJNeFVnWUgtb0VVZDVYZFRXNks2NFh0Mzk1M0FWdENoWUxqbEM5dlZ5MTh4Vk5KLWlPY2lENUpQUU9GcFdLWkpER3o5MFRtQXhFdDBzZmtBdllaMEY0MnE1Mkg4dXU0YkFzX19fX3lQQ0hsdldnbGFsTnZWX1N4S2l3TDlOS2EwejNNY1ppVGYySnBnYzhmdVd2ZlpnU2NZMUxFNzFp?oc=5",
+     "published": "2026-12-08T02:00:00.000Z"
+    },
+    {
+     "title": "11 detained over fatal accident in Johor",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ1lGZmZMLVJZajdFQlFoQTdEUTJPT1dpcTIwc3ZZVEV6N2hvZHZ3RnJMekhpbHJVQ3ljc1BBcUhGUVVaV0VkNFhOQm9qZVJtdG5zWk8telllT2ZXOFJTdnNEUHl2a3E1MmdEaVRIUXZrX3NqSmlmakV4X3loVVlRR2hWSHBlbXF4NDdmbG5OT3pkRVV1?oc=5",
+     "published": "2026-12-08T01:16:00.000Z"
+    },
+    {
+     "title": "Exclusive-Hasan's remains transferred to aunt, interred after Fort Hood execution, Army official says",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMjZHZXA4TVdjamJYT3NmTnJCYU1aeFE4cFhoQW1feEI0WERNcnExT3ZDYllMMG9hZ3VuUEZjT2ItQXRvTTZZcW1iV2VITURuc2hjYW9TOVpyZTVFNmJONS1PWFhGVGl4MzNsSzU2LVJjNi1VMlc2a3hXYXpuVGJGNmtzT0JyUS00a3VhZVY5MGxhWmVvR0lLY0JpLXBXZURJaWx0RG1ENllpTUFnUG1abllTcTA0WkdMaW53SkRWOGhYMnJXaktBMEhkQWlfd0xFd1d1R1JhcEhkZmJuRVM4eVhaN18?oc=5",
+     "published": "2026-12-08T00:52:00.000Z"
     }
    ]
   }
  },
  "log": [
-  "CNN: 8 items from https://lite.cnn.com/",
+  "CNN: 7 items from https://lite.cnn.com/",
   "The Star: https://www.thestar.com.my/rss/News/Nation -> 404",
   "The Star: https://www.thestar.com.my/rss/News -> 404",
   "The Star: 8 items from https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en"
