@@ -1,50 +1,50 @@
 {
- "updated": "2026-12-10T06:42:04.598Z",
+ "updated": "2026-12-10T23:55:05.954Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "The White House’s Natalie Harp problem",
-     "brief": "The Natalie Harp story sounds in some ways like a frivolous and even silly one.",
-     "link": "https://www.cnn.com/2026/12/10/politics/natalie-harp-trump-health",
-     "published": "2026-12-10T06:40:04.819Z"
+     "title": "Gadi Eisenkot is Israel’s new leader. Here’s what it means for the US and the world",
+     "brief": "Gadi Eisenkot , a former Israeli military chief and a relative newcomer to politics, has become Israel’s new leader , ousting Benjamin Netanyahu, the country’s longest-serving prime minister, from power.",
+     "link": "https://www.cnn.com/2026/12/10/middleeast/gadi-eisenkot-israel-prime-minister-policies-gaza-world-intl",
+     "published": "2026-12-10T23:54:06.194Z"
     },
     {
-     "title": "Hegseth vows US help to hunt alleged culprits who tried to ‘assassinate’ Colombian president",
-     "brief": "Defense Secretary Pete Hegseth said the United States will help Colombia hunt down those behind a claimed attempt on the life of the country’s President Abelardo De La Espriella .",
-     "link": "https://www.cnn.com/2026/12/09/americas/colombia-president-drone-attack-latam-intl",
-     "published": "2026-12-09T12:00:00.000Z"
+     "title": "Thomas Markle pleads not guilty in Los Angeles to child sex abuse material charges",
+     "brief": "Thomas Wayne Markle, the estranged father of Meghan, the Duchess of Sussex , pleaded not guilty Thursday to charges that he kept child sexual abuse material, including photos where officials say Markle himself was…",
+     "link": "https://www.cnn.com/2026/12/10/us/thomas-markle-arraignment",
+     "published": "2026-12-10T23:53:06.201Z"
     },
     {
-     "title": "More sex abuse survivors sue groups for allegedly covering for César Chavez",
-     "brief": "César Chavez , already accused of sexually assaulting women and teenagers during his years as leader of the United Farm Workers, now faces allegations from two women who say he sexually abused them as children at his…",
-     "link": "https://www.cnn.com/2026/12/09/us/cesar-chavez-sex-abuse-survivors-lawsuit-hnk",
-     "published": "2026-12-09T12:00:00.000Z"
+     "title": "‘A counterintelligence catastrophe’: Lawmakers say Jensen Huang’s latest testimony did not allay bipartisan concerns",
+     "brief": "Lawmakers from both parties expressed alarm Thursday after the latest closed-door testimony from Nvidia CEO Jensen Huang, saying he failed to allay their national security concerns and suggesting the administration…",
+     "link": "https://www.cnn.com/2026/12/10/politics/jensen-huang-testimony-congress",
+     "published": "2026-12-10T23:52:06.213Z"
     },
     {
-     "title": "Trump administration withdraws American Bar Association’s authority to accredit law schools",
-     "brief": "The Trump administration on Wednesday stripped away the American Bar Association’s long-standing ability to accredit law schools, escalating its feud with the group amid President Donald Trump’s efforts to influence…",
-     "link": "https://www.cnn.com/2026/12/09/politics/american-bar-association-accreditation-revoked-education-department",
-     "published": "2026-12-09T12:00:00.000Z"
+     "title": "‘Overnight, you’re a felon.’ Federal hemp THC ban upends small businesses",
+     "brief": "When hemp became legal in 2018, it opened the doors for a booming multibillion-dollar industry of beverages, gummies, salves and other products containing the plant’s compounds (cannabinoids).",
+     "link": "https://www.cnn.com/2026/12/10/economy/federal-hemp-thc-ban-small-businesses",
+     "published": "2026-12-10T23:50:06.235Z"
     },
     {
-     "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
-     "brief": "Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, a government official told The Associated Press on Wednesday.",
+     "title": "Four Republicans join Democrats in House vote to rebuke Trump’s war in Iran",
+     "brief": "The House of Representatives on Thursday voted for a fourth time to rein in President Donald Trump’s war powers in Iran, offering what is likely a final rebuke of the unpopular conflict before a Democratic takeover…",
+     "link": "https://www.cnn.com/2026/12/10/politics/house-votes-trump-iran-rebuke",
+     "published": "2026-12-10T23:49:06.273Z"
+    },
+    {
+     "title": "Criminal investigation underway after apparent AI-involved attack shuts down several state unemployment systems",
+     "brief": "Online systems that many out of work Americans rely on went dark this week in a suspected AI-involved attack as suspicious activity on several states’ unemployment websites unfolded so quickly that officials believe…",
      "link": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk",
      "published": "2026-12-09T12:00:00.000Z"
     },
     {
-     "title": "Kash Patel made an unannounced visit to Russia, sources say, in a rare trip for an FBI director",
-     "brief": "FBI Director Kash Patel made an unannounced visit to Russia on Sunday and met with Russian law enforcement officials in Moscow, three sources familiar with the meeting told CNN.",
-     "link": "https://www.cnn.com/2026/12/09/politics/kash-patel-russia-visit",
-     "published": "2026-12-09T12:00:00.000Z"
-    },
-    {
-     "title": "Violent attack on a nail salon owner the same day New Yorkers marched for Jacky Liang is a hate crime, mayor says",
-     "brief": "A vicious attack on a nail salon owner that happened the same day thousands of New Yorkers demanded justice for Chinese chef Liang “Jacky” Jie Cai has been classified by the NYPD as a hate crime, Mayor Zohran Mamdani…",
-     "link": "https://www.cnn.com/2026/12/09/us/new-york-salon-attack-hate-crime",
+     "title": "US will help Colombia hunt alleged culprits who tried to ‘assassinate’ its president, Hegseth says",
+     "brief": "Defense Secretary Pete Hegseth said the United States will help Colombia hunt down those behind a claimed attempt on the life of the country’s president Abelardo De La Espriella .",
+     "link": "https://www.cnn.com/2026/12/09/americas/colombia-president-drone-attack-latam-intl",
      "published": "2026-12-09T12:00:00.000Z"
     }
    ]
@@ -54,52 +54,52 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "TSMC's November revenue jumps 63.5% y/y on AI demand",
+     "title": "Urgent: 4 more Chinese villages named Best Tourism Villages by UN Tourism",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMTBDeFEzYVAzV3B3Rm12bExzYlV2YnVPaGx5bmtpc2tUQkt2TTlLNEZScWFhOTRVYlpnNkJyTUVqRWR2ZWpBVmhRTVJXUmxWa1dVNERwNmVTRWxER3g4ZUNsS1JCRVFUN3I0U1FMS09XQW94ZEtJWENVNV9DWmpWOWNiZERVTm96QUlYNHRfcVZBWTJsZUlvREdyQ2ZXMTg0SGtEYzRaUQ?oc=5",
-     "published": "2026-12-10T06:07:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWkw2Mm14NkFUaldVOHVXaFdSaXVrcG9Gb2F2QnNaNVZ3S0wwY2RQNlFvSmd3UzA3czBQV21OUGxzNXByam5RaFRsYzJOQUdSTFkzV3lRb2VPaXR1bWtUdFNSU2tkdXN6enVzYjhpQnV5ZkxpeUYtTURkR0RKdEF5REZzRjdzZlE0RkhTZGJUdzlrbTVkdEExZWJVckFJcjk2bEdaak9wQ0pxbjd1RkItMkozbndkTUwzLVMtTjdn?oc=5",
+     "published": "2026-12-10T22:33:00.000Z"
     },
     {
-     "title": "Cricket-Australia bowled out for 379 in first innings v New Zealand",
+     "title": "Flash: 4 more Chinese villages named Best Tourism Villages by UN Tourism",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVEpobjAtQWZVZndIT0U3SVlia3RTYlM0RTgyUVNvcndreG9oVzNVbnBRNVJ3eV9URF9OVFBpVHFrMjNaN1h6QkQya2FxaVJ2ZE0tX3BIYVF4UmxKd2hHMkJsRmp5cFlXczZzelRMYWRNNFN2WC1zYVNJcXQ4QXp6S1F1NkFpeFptMXM2Z2F2QlVTaUVXUzhRb1Y4b2lwcUd0YTU4RmhjMjVCMDhFVnpsNFdlNTJYME5uYXFn?oc=5",
-     "published": "2026-12-10T04:26:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZGNLZkJTMVpKaW9aVXhGclhHRUd3b2p3SUpZVXRNQUp4YVlVU0tlXzlpTG5iLTdlNmNhdk92ZmktWUF3Njl2anZyTXBPZTMtQlI1U3ZHSWJTUlBGMEFTRnJLU2lub1A1RWRPMUZqajdYVkFWRWZOLWpWSE94OVcyeHgzSHlQZkVCZF96Nl9mZUcxLVQ4bVVMMkt3SEt3RG1XZWh6UFh5ZEJOREgtS2l5WDRCbVRoTExKVmdVUg?oc=5",
+     "published": "2026-12-10T22:31:00.000Z"
     },
     {
-     "title": "(Video) What went wrong with Malaysia’s ambulance contract?",
+     "title": "Quake felt in Venezuela's capital Caracas - Reuters witnesses",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjRKZnJrc1pGTzYxSi1nOGJyVElPOGtfSlpBV0tYRUtlRTV6WjdHRHhRNThtN05tMHVHTnFrVnhNeFNoQmVaZjU4T3dtdThibllFX2VjVnhKdmZGSnRYeEc3ZWZmZWxjZUpqRFZnNUVTenJHaWJfbno3MnNCYXo1d1VLNG96aVAtSlBqQXFveFNZUElVVEpuRnZaWXZJUU1tV05KVlo4UDQ?oc=5",
-     "published": "2026-12-10T04:14:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3JSM3o1d3Fna1Vpa19yTkhoT3c3VjE1WkVPeTczM1FqenVaY0FLX1ZwMTVyTFVBZVBNMVVSQ29TMTBZUlYwN0gybXlnWUhINlpZRTNwZXpfSGVyS3I3Q0lyUEpmc1psVllPZmlidjg2dVdRbDkxUXN4MjAwbHZRTi1nMWlBNmEzTFFQTE1LSDRTdzJuc3VEYXJwLTlPOUxCODQyQW54MXY3SXR3a3p1Umh3?oc=5",
+     "published": "2026-12-10T21:49:00.000Z"
     },
     {
-     "title": "Rugby-Jones to stay on as Japan coach through 2027 World Cup",
+     "title": "France's highest court to hear Marine Le Pen appeal on March 4",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUGkyN2pwSGMxcC00d2pOR25aaHlaeWFoZENzclZhNDRjSVpkTnRoZVVnajZfR2ptNGx0N1d6M2lJQkU3eFlGTzFzZlZBcnB5ckh4QUt0bnUyVUpwX2pCaGdpN1ViZGkwQVcyR2tzWVh6T1BPakw2MDVXVjVUSDBpcWtCUTNxUWZHVUpSaUFpcjcxQXlydHlpZ183VkV0MWJuSkwzcm9kYVF4X1VqSzFn?oc=5",
-     "published": "2026-12-10T02:28:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlBWVVFDRDVzN0RyNVJ5eVFpU0NIZ09aV2pMeHgxNkpkUGFSSHgwc253OFRsNk5sYkQ5ZXJweVo5T0tHQzhMVUc3dVJhbTl1c1phWW1JNVBnT2lhLTJqd1RpNFJ3dDdiYmVZLThpZmNSWE5XN2FjSWdHaTl1RC1SNVFfTnIxWHJTODRpSmtHM3lBNmxoZmVnU25feTVoQ29INUN1dGpJS0hlUTZLOHhXMEpPbw?oc=5",
+     "published": "2026-12-10T21:23:00.000Z"
     },
     {
-     "title": "Latest",
+     "title": "U.S. stocks close lower",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JRGdjLTFvdHdRek1CTlNQQUx4cjNSSjFWNFdQYlBURW9zOENhTl9oaU9Lb3l0NGlDV2pKQVgyblViRFlfemxGcUF6ay1URnl1YTkxQmZmMDBWZDRrN3A0T2FWNlY5a1E?oc=5",
-     "published": "2026-12-10T02:12:31.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5VUQxSGVLcDNCZ2Jock4tVFQ0UVBENS16QXotU0pKc2kwd2UyY0lzZlE3c05NTUIwY1BMX25SQXY5QzRUMTJfcmtoNW8tMVRWSkh3TTZyeVVCU0xoRngydmFNcWgxQWFzWnZ5TTNPelZwNEVuTVg4OWFB?oc=5",
+     "published": "2026-12-10T21:17:00.000Z"
     },
     {
-     "title": "The kind of trouble your tonsils can get up to",
+     "title": "French poll shows Lisnard second, Melenchon third in presidential race",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR1J3dlRtdXZ6eTY3OHBNRkE3YlNoSDBVUlU3NUJwcDI0QTE0WTVTMHdUc3lPeng3a1loU1ZpRjVWckJCV2phOWwtdHlXaWdjX0RhX3k5S3ZrWklsakZ3M3hPOEJ2MWlhT0xVOWdITnM2M2l1eDF1X3NQNm9hQUlzdkFnRF8xY0JSU0RKclVJcXZhY1ZaeWZXSDByZzF1UVVMVnJyYXFGNFVEUk5waHpONnNQSm5lQQ?oc=5",
-     "published": "2026-12-10T02:00:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdTlEemlELU1HS1FnckU1THJPd1NseC01U0tNS2Z4NHVIVWJOd1dMRXNYNVIwX0tOeVNDdjVBR2JLeVUxYkRscE54ZzhmejVLdmR1OWozY0xxWkhyU3c5M3JBaS1Jb2FYSllkNHJaNlJweGhiN3lTdG1ibkVXZXpPdnpneHgyS2ZNYXJzdW9QckhpTVJiS0VyVTVfN0hhZUUtcFBOWllHbVBaaXVkdzBoMVd1eV9VTFlCQ0E?oc=5",
+     "published": "2026-12-10T21:08:00.000Z"
     },
     {
-     "title": "New Covid-19 subvariant Perijove detected in Malaysia, Health Ministry says risk is low",
+     "title": "Aid access restrictions heighten famine risk in Yemen's Taiz: UN",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMTMtSnIzcDdybFdsYlFpa2YxUVBHRm5lNC1Oc0JVaExrLUdJVWp0TU8yMmd0S3dJbkFDSFkzdzB4V3o5VkdsaUhLS1pMZExaSHJTQkJoRkgxNXpiNG93ZWZDbUFyT1NZbHdWMk8xbEUyRGJCMXE0d2ZOVl80eV9lV0xJbFFyMGVxaVRtRUZaeGJ0aDRjQWtOWV9KQXk3NU5lMWw4MW1KVmgxRzZOSjNfNEx5U0dSbzhXby14TlU4b2xQTW9pREhEcnNTTlROQS1FYmc?oc=5",
-     "published": "2026-12-10T01:37:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWEZ3blBsZUlmSVkxSmpwd2RkRldOVDgtMmMtaWpiQWhxVkpaWHAxaUJyUmdyVkdFZE8yWXZwbndwOV9fa2hqNHo0WTQxSWpqU1Vxa3AyTG9nalFjVjhNbUxtZGk1Q19MR2ZtcjhHUWJSbkE3RHAwa1NtRDdRQXJsbWNUNjE4V0YwOXFqN2VTdGNuSHVpMDYzOXJBZVotN19ZSlhQbGZndUJBTjVJeTFrVFdiOXk?oc=5",
+     "published": "2026-12-10T20:49:00.000Z"
     },
     {
-     "title": "South Korea, US reaffirm North Korea denuclearisation goal at talks",
+     "title": "Crude futures settle lower",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWTJKUVVySnY3UDFtNTdGN3R2dm5WRUx2Rk1Kb3JGN3U4VE1pUlhPMkhkUnBkelhScGljdzFEcGU0UzhtemdNR0xpS2laa2FtY2haWDlyeVFERDMxdGQtZEplT3JjTm4zcS1mMHBSNkwxbG5rY2dMcG41eFl1VHIwQjllREJ1NVBzMzhTZVl2MUxOWnpLbEtzcmF6ZjRTWms1MkJ0Z0lIaXFlYk1XMGZTMC1JNF82QQ?oc=5",
-     "published": "2026-12-10T01:07:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOXzJTb1N6UnZLaFlpQjBRLU9WYi1LUjJUSUo0VEhoRmhEYXBUUXdyOEEzU1NwdGI1YnV6aS1nbWhqb1BuX1F2WEs1empQMkk2c0lRamFORzNtbFBHQ1lIcElaZTBRT2NUeVRpaUNMTEpmbG9YS21ydE5wR3RoRnVoSQ?oc=5",
+     "published": "2026-12-10T20:19:00.000Z"
     }
    ]
   }
