@@ -1,51 +1,57 @@
 {
- "updated": "2026-12-10T23:55:05.954Z",
+ "updated": "2026-12-11T14:39:34.839Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Gadi Eisenkot is Israel’s new leader. Here’s what it means for the US and the world",
-     "brief": "Gadi Eisenkot , a former Israeli military chief and a relative newcomer to politics, has become Israel’s new leader , ousting Benjamin Netanyahu, the country’s longest-serving prime minister, from power.",
+     "title": "11-day-old baby dies from cold in Gaza as winter storms flood tents and shelters",
+     "brief": "An 11-day-old baby in Gaza has died from hyperthermia as Palestinians sheltering in tents face deadly winter storms, flooding and restricted aid amid near daily Israeli strikes on the enclave.",
+     "link": "https://www.cnn.com/2026/12/11/middleeast/newborn-baby-dies-hypothermia-gaza-israel-intl",
+     "published": "2026-12-11T14:39:34.935Z"
+    },
+    {
+     "title": "Punch the lonely monkey, who captured hearts around the world, has died",
+     "brief": "Punch the baby snow monkey, whose devotion to a stuffed orangutan captured hearts around the world, died on Friday, a zoo near Tokyo where he lived announced, triggering an outpouring of grief online.",
+     "link": "https://www.cnn.com/2026/12/11/asia/punch-the-monkey-dies-intl",
+     "published": "2026-12-11T14:38:34.957Z"
+    },
+    {
+     "title": "Passport details of Harry and Meghan, Sam Altman and other leading figures posted online in hack",
+     "brief": "Passport details belonging to a slew of politicians, royals, business leaders and other prominent figures, including Prince Harry and his wife Meghan, have allegedly been posted online after a cyber security…",
+     "link": "https://www.cnn.com/2026/12/11/world/harry-meghan-passports-cyber-security-intl-hnk",
+     "published": "2026-12-11T14:36:34.981Z"
+    },
+    {
+     "title": "Ukrainian general among four killed in Kyiv car explosion",
+     "brief": "A Ukrainian general and three others have died in a car bombing in Kyiv, one of the highest profile Ukrainian figures to be killed in the conflict.",
+     "link": "https://www.cnn.com/2026/12/11/europe/ukraine-general-car-explosion-kyiv-intl",
+     "published": "2026-12-11T14:35:34.968Z"
+    },
+    {
+     "title": "Tech sell-off spreads worldwide as higher interest rates threaten AI boom",
+     "brief": "A sell-off in tech stocks extended globally Friday amid growing concerns that the Federal Reserve could derail the AI bonanza that has powered the bull market of recent years.",
+     "link": "https://www.cnn.com/2026/12/11/markets/stocks-selloff-asia-ai-fears",
+     "published": "2026-12-11T14:34:34.960Z"
+    },
+    {
+     "title": "The market is starting to separate the AI winners from the losers",
+     "brief": "We’re getting a closer peek behind the Jensen Huang circular financing curtain, and it ain’t pretty.",
+     "link": "https://www.cnn.com/2026/12/11/tech/the-market-is-starting-to-separate-the-ai-winners-from-the-losers",
+     "published": "2026-12-11T14:33:34.979Z"
+    },
+    {
+     "title": "Voyager 1 is sending data again, but its troubles are not over",
+     "brief": "Voyager 1, NASA’s farthest deep-space probe, is sending data back to Earth again after a concerning three-week hiatus during which it returned only an empty “carrier signal” — a continuous radio signal that normally…",
+     "link": "https://www.cnn.com/2026/12/11/science/voyager-1-data-glitch-fix-troubleshooting",
+     "published": "2026-12-11T14:32:34.966Z"
+    },
+    {
+     "title": "A first day in office for Israel’s new prime minister – here are the challenges facing Gadi Eisenkot",
+     "brief": "Gadi Eisenkot , the former military chief who ousted Benjamin Netanyahu to become the country’s new prime minister, began what he acknowledged is the “arduous” and often “unglamorous” work ahead of his government as…",
      "link": "https://www.cnn.com/2026/12/10/middleeast/gadi-eisenkot-israel-prime-minister-policies-gaza-world-intl",
-     "published": "2026-12-10T23:54:06.194Z"
-    },
-    {
-     "title": "Thomas Markle pleads not guilty in Los Angeles to child sex abuse material charges",
-     "brief": "Thomas Wayne Markle, the estranged father of Meghan, the Duchess of Sussex , pleaded not guilty Thursday to charges that he kept child sexual abuse material, including photos where officials say Markle himself was…",
-     "link": "https://www.cnn.com/2026/12/10/us/thomas-markle-arraignment",
-     "published": "2026-12-10T23:53:06.201Z"
-    },
-    {
-     "title": "‘A counterintelligence catastrophe’: Lawmakers say Jensen Huang’s latest testimony did not allay bipartisan concerns",
-     "brief": "Lawmakers from both parties expressed alarm Thursday after the latest closed-door testimony from Nvidia CEO Jensen Huang, saying he failed to allay their national security concerns and suggesting the administration…",
-     "link": "https://www.cnn.com/2026/12/10/politics/jensen-huang-testimony-congress",
-     "published": "2026-12-10T23:52:06.213Z"
-    },
-    {
-     "title": "‘Overnight, you’re a felon.’ Federal hemp THC ban upends small businesses",
-     "brief": "When hemp became legal in 2018, it opened the doors for a booming multibillion-dollar industry of beverages, gummies, salves and other products containing the plant’s compounds (cannabinoids).",
-     "link": "https://www.cnn.com/2026/12/10/economy/federal-hemp-thc-ban-small-businesses",
-     "published": "2026-12-10T23:50:06.235Z"
-    },
-    {
-     "title": "Four Republicans join Democrats in House vote to rebuke Trump’s war in Iran",
-     "brief": "The House of Representatives on Thursday voted for a fourth time to rein in President Donald Trump’s war powers in Iran, offering what is likely a final rebuke of the unpopular conflict before a Democratic takeover…",
-     "link": "https://www.cnn.com/2026/12/10/politics/house-votes-trump-iran-rebuke",
-     "published": "2026-12-10T23:49:06.273Z"
-    },
-    {
-     "title": "Criminal investigation underway after apparent AI-involved attack shuts down several state unemployment systems",
-     "brief": "Online systems that many out of work Americans rely on went dark this week in a suspected AI-involved attack as suspicious activity on several states’ unemployment websites unfolded so quickly that officials believe…",
-     "link": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk",
-     "published": "2026-12-09T12:00:00.000Z"
-    },
-    {
-     "title": "US will help Colombia hunt alleged culprits who tried to ‘assassinate’ its president, Hegseth says",
-     "brief": "Defense Secretary Pete Hegseth said the United States will help Colombia hunt down those behind a claimed attempt on the life of the country’s president Abelardo De La Espriella .",
-     "link": "https://www.cnn.com/2026/12/09/americas/colombia-president-drone-attack-latam-intl",
-     "published": "2026-12-09T12:00:00.000Z"
+     "published": "2026-12-10T12:00:00.000Z"
     }
    ]
   },
@@ -54,58 +60,58 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "Urgent: 4 more Chinese villages named Best Tourism Villages by UN Tourism",
+     "title": "EU expected to lift sanctions on Venezuela's Rodriguez, sources say",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWkw2Mm14NkFUaldVOHVXaFdSaXVrcG9Gb2F2QnNaNVZ3S0wwY2RQNlFvSmd3UzA3czBQV21OUGxzNXByam5RaFRsYzJOQUdSTFkzV3lRb2VPaXR1bWtUdFNSU2tkdXN6enVzYjhpQnV5ZkxpeUYtTURkR0RKdEF5REZzRjdzZlE0RkhTZGJUdzlrbTVkdEExZWJVckFJcjk2bEdaak9wQ0pxbjd1RkItMkozbndkTUwzLVMtTjdn?oc=5",
-     "published": "2026-12-10T22:33:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ0h4Zlc5NDFfOWZwV3JqbFVnWElNbXR6RnpPdktSWTE1UlBpM3JHcGJSUWVqU3VXaVNKTTZFcnl0TXliQVVKTUliRDdNbTRXbDlqc183MmxPNFlBNEMycGg2enRKa1c1Y1V0Y1Z5Qk5mZUdib083aF9RelJRMGR1ZF9PZU1mZjZHQjhqWVJDTFJFY0duRHNvSTNpaXhjR21sajZOWjduMEVMaVRROHh5Y09TQ0ZEb2Q5?oc=5",
+     "published": "2026-12-11T13:52:00.000Z"
     },
     {
-     "title": "Flash: 4 more Chinese villages named Best Tourism Villages by UN Tourism",
+     "title": "Armed men off Sabah bring back jitters",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZGNLZkJTMVpKaW9aVXhGclhHRUd3b2p3SUpZVXRNQUp4YVlVU0tlXzlpTG5iLTdlNmNhdk92ZmktWUF3Njl2anZyTXBPZTMtQlI1U3ZHSWJTUlBGMEFTRnJLU2lub1A1RWRPMUZqajdYVkFWRWZOLWpWSE94OVcyeHgzSHlQZkVCZF96Nl9mZUcxLVQ4bVVMMkt3SEt3RG1XZWh6UFh5ZEJOREgtS2l5WDRCbVRoTExKVmdVUg?oc=5",
-     "published": "2026-12-10T22:31:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRm43UkVqcVNBYXFMUFN6UXZIdkJMdVpfVWJjQmtLdGJ0S1R5Z1JjQkF3YnVoa0Y1endQX2dzTnhVTHpLUkxXSl9LNmZCQ09VaHQ3SEZiZzB0UU41WmpzeGV1dVk3dW5YSVd4aUQ0azNkN2w5b3BBWWZfLW1TMktiajNzWkF0NkxWZ3d1eDItZGhUUQ?oc=5",
+     "published": "2026-12-11T12:41:00.000Z"
     },
     {
-     "title": "Quake felt in Venezuela's capital Caracas - Reuters witnesses",
+     "title": "Three killed and another 33 people injured in company fire in East China",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3JSM3o1d3Fna1Vpa19yTkhoT3c3VjE1WkVPeTczM1FqenVaY0FLX1ZwMTVyTFVBZVBNMVVSQ29TMTBZUlYwN0gybXlnWUhINlpZRTNwZXpfSGVyS3I3Q0lyUEpmc1psVllPZmlidjg2dVdRbDkxUXN4MjAwbHZRTi1nMWlBNmEzTFFQTE1LSDRTdzJuc3VEYXJwLTlPOUxCODQyQW54MXY3SXR3a3p1Umh3?oc=5",
-     "published": "2026-12-10T21:49:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWm13eTFCXzVJS1VPcmdpbEs3ZVRiMFRyWFhOVDZCXy1oZ1MzYVQ2RUlfUDJvN3l2RFZNOHkwN2lWX3lTNVFCMFRKVFhRS2pGNGxkRVh0WGJiQm95cGd5c01uZGFfRV9RVjlfTzJlSnFxdHhKNjExQjR1ZG1ybkdwLWlsOVg4b2JVNTBRSEFoZndkYVVYQWxIYmtvUllROWlmaW94RnJmRXJXWmVjQmlBRjBTYUZaOXI2LTE1VGlhUmhsNHN6WTdxdnB4WlR1WTlL?oc=5",
+     "published": "2026-12-11T10:57:00.000Z"
     },
     {
-     "title": "France's highest court to hear Marine Le Pen appeal on March 4",
+     "title": "Tennis-Zverev and Rybakina named 2026 world champions by governing body",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlBWVVFDRDVzN0RyNVJ5eVFpU0NIZ09aV2pMeHgxNkpkUGFSSHgwc253OFRsNk5sYkQ5ZXJweVo5T0tHQzhMVUc3dVJhbTl1c1phWW1JNVBnT2lhLTJqd1RpNFJ3dDdiYmVZLThpZmNSWE5XN2FjSWdHaTl1RC1SNVFfTnIxWHJTODRpSmtHM3lBNmxoZmVnU25feTVoQ29INUN1dGpJS0hlUTZLOHhXMEpPbw?oc=5",
-     "published": "2026-12-10T21:23:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONW9CVTVBdDczS0VhMXNkU1k4ZEhKeEVkdFl2NWd3eU1SQ1FWa2E2alY2M245LXZKc1c5Nkc0VWlxamRLMk1Ybk1tNjcxTTRFdE1pejlNM0NPa2phd3hEeWRzcGlnSm5xTHJfaXU4VnBEd2VKSFRKdm9JWG9LOXdmQzh2T3BkanRvS3pUd3hYYThuWnFndmRJTkVyVll4ZzA2NDcwN0M2ZlhsZkdWU3VYMmdFQ3RGUWp4dnB4MlV2QQ?oc=5",
+     "published": "2026-12-11T10:43:00.000Z"
     },
     {
-     "title": "U.S. stocks close lower",
+     "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5VUQxSGVLcDNCZ2Jock4tVFQ0UVBENS16QXotU0pKc2kwd2UyY0lzZlE3c05NTUIwY1BMX25SQXY5QzRUMTJfcmtoNW8tMVRWSkh3TTZyeVVCU0xoRngydmFNcWgxQWFzWnZ5TTNPelZwNEVuTVg4OWFB?oc=5",
-     "published": "2026-12-10T21:17:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JYlhwNE9Bci1DdmF4TE1tX1hTS25ZNjZiczJRal9yTW5kSmtJYllfMllXd1ZQLWRZOEJSWU5ZcGZzTm5IMjY1Wk5rTHdJcjJHUFFFVTVNYzNPOEYwaFN6Z08wYnBmQWJI?oc=5",
+     "published": "2026-12-11T10:22:57.000Z"
     },
     {
-     "title": "French poll shows Lisnard second, Melenchon third in presidential race",
+     "title": "El Niño has devastating impact on Chile's bees and honey producers",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdTlEemlELU1HS1FnckU1THJPd1NseC01U0tNS2Z4NHVIVWJOd1dMRXNYNVIwX0tOeVNDdjVBR2JLeVUxYkRscE54ZzhmejVLdmR1OWozY0xxWkhyU3c5M3JBaS1Jb2FYSllkNHJaNlJweGhiN3lTdG1ibkVXZXpPdnpneHgyS2ZNYXJzdW9QckhpTVJiS0VyVTVfN0hhZUUtcFBOWllHbVBaaXVkdzBoMVd1eV9VTFlCQ0E?oc=5",
-     "published": "2026-12-10T21:08:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLTlUSnI3MkJCWE9TWmtCd3pRVXFpazByQWRGSmZjdi0xWFRIWGFMcl8tTG4xNnliYnFpbUE1SVpmNC1XWm1iZzAwaV81c0JjVFZueDdPd2JoMzcxQUZVbld5Z0gxQ2dqM0pYZXRPdl96VTFrMDBRNjBLWGZIbXlNX1hfb3ZEOXAtZXNkWGRFZDlacm8wVzNRQlNJTUJ5OFhDWTRsVkQ2YWpvdWVhdmZhbWRfMGNNMU0?oc=5",
+     "published": "2026-12-11T10:18:00.000Z"
     },
     {
-     "title": "Aid access restrictions heighten famine risk in Yemen's Taiz: UN",
+     "title": "Starchild: Malaysian kids get creative with stamp designs",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWEZ3blBsZUlmSVkxSmpwd2RkRldOVDgtMmMtaWpiQWhxVkpaWHAxaUJyUmdyVkdFZE8yWXZwbndwOV9fa2hqNHo0WTQxSWpqU1Vxa3AyTG9nalFjVjhNbUxtZGk1Q19MR2ZtcjhHUWJSbkE3RHAwa1NtRDdRQXJsbWNUNjE4V0YwOXFqN2VTdGNuSHVpMDYzOXJBZVotN19ZSlhQbGZndUJBTjVJeTFrVFdiOXk?oc=5",
-     "published": "2026-12-10T20:49:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNklIWFVBenN4RzFQWEY2a3dJQU1QTGhCMDlJeDllRmgyUG9paVhwc1paMTNEUC1hTGFab0tHWXdmc21Jbl9wYWlLMFEwLU5FMXZ3WEI2Wkd2d2x5QXRpNWg2UDZ1alpuZnNOTnBmTEZwQUtoeENwbHJrWlU0WWYxZzZBQmd6THpJcnlFbzdMSEZueVlhd3lNNmRhWnlTcDhnNGZJUUhOSUpKaEEtYXRqRA?oc=5",
+     "published": "2026-12-11T10:00:00.000Z"
     },
     {
-     "title": "Crude futures settle lower",
+     "title": "Japan not liable for accidents in US nuclear project it finances, trade minister says",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOXzJTb1N6UnZLaFlpQjBRLU9WYi1LUjJUSUo0VEhoRmhEYXBUUXdyOEEzU1NwdGI1YnV6aS1nbWhqb1BuX1F2WEs1empQMkk2c0lRamFORzNtbFBHQ1lIcElaZTBRT2NUeVRpaUNMTEpmbG9YS21ydE5wR3RoRnVoSQ?oc=5",
-     "published": "2026-12-10T20:19:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSDhkTTNPWHktXzJGQmdweEJlNzVIXzNEX2JJQ0lHMUZEdy1oakRxbG5ET3ZYcU1NSkZKVDU3eHl3TlJOcmlIWFFmV2dfRnFqcy1HN1lvalVGeWxQekZZS2lUbkdqUG5lWVlIY0o2SlVBcWN6MDE3cy16YURGRHVRcVAtQ1VIOFdYUUJMM2hwekJMRDdyWTRjLXpxczRFZDIwUEdhcTBoaW1QNENjUmNsSDlXT1phc1VxSW1NMDFpNFJ1VnAwd2QzS0tvOXcwQQ?oc=5",
+     "published": "2026-12-11T09:43:00.000Z"
     }
    ]
   }
  },
  "log": [
-  "CNN: 7 items from https://lite.cnn.com/",
+  "CNN: 8 items from https://lite.cnn.com/",
   "The Star: https://www.thestar.com.my/rss/News/Nation -> 404",
   "The Star: https://www.thestar.com.my/rss/News -> 404",
   "The Star: 8 items from https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en"
