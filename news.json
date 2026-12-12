@@ -1,56 +1,50 @@
 {
- "updated": "2026-12-12T07:33:19.632Z",
+ "updated": "2026-12-12T23:54:41.687Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Massive blasts rock Serbian town home to explosives manufacturer; ‘very many injured’",
-     "brief": "A massive explosion rocked an area outside Serbia’s capital home to a major explosives manufacturer overnight into Saturday, video geolocated by CNN shows, with officials saying “very many people” have been injured.",
-     "link": "https://www.cnn.com/2026/12/12/europe/explosion-serbia-explosives-manufacturer-intl-hnk",
-     "published": "2026-12-12T07:33:19.830Z"
+     "title": "Rallies and vigils across America demand justice in fatal NYC subway beating of Jacky Liang",
+     "brief": "Liang Jie Cai crossed an ocean to build a future for his 11-year-old son.",
+     "link": "https://www.cnn.com/2026/12/12/us/jacky-liang-brooklyn-rallies",
+     "published": "2026-12-12T23:54:41.866Z"
     },
     {
-     "title": "1 dead and another injured in ‘targeted attack’ on Milwaukee mosque. Here’s what we know",
-     "brief": "A gunman livestreamed himself shooting people as worshipers finished afternoon prayer at a Milwaukee mosque Friday – the most sacred day of the week for Muslims – killing one person and injuring another before an…",
+     "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+     "brief": "The Social Security Administration has cut off computer connections from state unemployment insurance programs in an apparent attempt to protect its huge trove of data from also being affected by cyberattacks that…",
+     "link": "https://www.cnn.com/2026/12/12/politics/cyberattacks-social-security-administration-cuts-off-states",
+     "published": "2026-12-12T23:52:41.885Z"
+    },
+    {
+     "title": "Community grieving after gunman kills volunteer security guard in ‘targeted attack’ on Milwaukee mosque. Here’s what we know",
+     "brief": "A gunman livestreamed himself shooting people as worshipers finished afternoon prayer at a Milwaukee mosque Friday — the most sacred day of the week for Muslims — killing one person and injuring another before a…",
      "link": "https://www.cnn.com/2026/12/12/us/milwaukee-mosque-shooting-hnk",
-     "published": "2026-12-12T07:32:19.853Z"
+     "published": "2026-12-12T23:51:41.937Z"
     },
     {
-     "title": "Senate votes to avert government shutdown ahead of midnight deadline",
-     "brief": "The Senate voted Friday evening to fund the government into March, settling the issue hours ahead of a midnight deadline.",
-     "link": "https://www.cnn.com/2026/12/11/politics/government-shutdown-senate-vote",
+     "title": "In Israel’s Hostages Square, a place of mourning becomes a site of celebration after new government sworn in",
+     "brief": "Every Saturday night, Hostages Square in Tel Aviv was where Israelis came to grieve, to cry and to protest.",
+     "link": "https://www.cnn.com/2026/12/12/middleeast/israel-hostages-square-eisenkot-celebrations-latam-intl",
+     "published": "2026-12-12T23:50:41.927Z"
+    },
+    {
+     "title": "Lutnick tries to deflect blame for chips going to China, pointing finger at Bessent",
+     "brief": "Preparing to face angry lawmakers next week seeking answers on the administrations’s handling of chip export rules, Commerce Secretary Howard Lutnick has looked to preempt reproach by blaming someone else: Treasury…",
+     "link": "https://www.cnn.com/2026/12/11/politics/lutnick-bessent-blame-china-chips",
      "published": "2026-12-11T12:00:00.000Z"
     },
     {
-     "title": "Anthony Joshua beats rival Tyson Fury in lackluster bout to become 3-time heavyweight champion",
-     "brief": "There were more boos from fans than fireworks from the fighters.",
-     "link": "https://www.cnn.com/2026/12/11/sport/tyson-fury-anthony-joshua-wnba-super-heavyweight",
+     "title": "Ukraine blames Russia after blast kills general in what appears to be one of the highest-profile assassinations of the war",
+     "brief": "Ukrainian authorities have blamed Moscow after a car bombing killed a Ukrainian general and three others in Kyiv, in what appears to be one of the highest-profile Russian assassinations of the conflict.",
+     "link": "https://www.cnn.com/2026/12/11/europe/ukraine-general-car-explosion-kyiv-intl",
      "published": "2026-12-11T12:00:00.000Z"
     },
     {
-     "title": "Pete Hegseth can’t punish Dem. Sen. Mark Kelly for urging US service members to refuse illegal orders, appeals court rules",
-     "brief": "A divided federal appeals court on Friday said the Defense Department cannot punish Democratic Sen.",
-     "link": "https://www.cnn.com/2026/12/11/politics/mark-kelly-cant-be-punished-video-soldiers",
-     "published": "2026-12-11T12:00:00.000Z"
-    },
-    {
-     "title": "Passport details of Harry and Meghan, Sam Altman and other leading figures posted online in hack",
-     "brief": "Passport details belonging to a slew of politicians, royals, business leaders and other prominent figures, including Prince Harry and his wife Meghan, have allegedly been posted online after a cyber security…",
-     "link": "https://www.cnn.com/2026/12/11/world/harry-meghan-passports-cyber-security-intl-hnk",
-     "published": "2026-12-11T12:00:00.000Z"
-    },
-    {
-     "title": "NBC’s 100th anniversary special omits ‘The Apprentice,’ the hit that made Trump a TV star",
-     "brief": "NBC celebrated its 100th anniversary Thursday night with a three-hour televised extravaganza featuring cast reunions, musical numbers and heartfelt tributes.",
-     "link": "https://www.cnn.com/2026/12/11/media/nbc-100-anniversary-trump-apprentice-cosby",
-     "published": "2026-12-11T12:00:00.000Z"
-    },
-    {
-     "title": "Exclusive: Trump’s AI-made Lincoln promenade images have sent architectural firms fleeing",
-     "brief": "Two architectural firms have backed away from helping to design and build President Donald Trump’s latest construction project in the nation’s capital — a proposed promenade at the Lincoln Memorial that would give…",
-     "link": "https://www.cnn.com/2026/12/11/politics/trump-lincoln-promenade-ai",
+     "title": "Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say",
+     "brief": "",
+     "link": "https://www.cnn.com/2026/12/11/politics/chinese-speaking-hackers-ai-breach-80-us-government-websites",
      "published": "2026-12-11T12:00:00.000Z"
     }
    ]
@@ -60,58 +54,58 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "Mega projects like ECRL must benefit local communities, says Anwar",
+     "title": "Golf: LA workers take Olympic warning to IOC doorstep",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVDRMbGlZM3gzMkl3QWFoVVEwZEtudHJ0RWttSEIwZzVyVDEtd1lxWWlpRi1uV0ktaXdZaEJ6LWVXdWJiSWN6LUN1eFhGZ2NKU1NaYlZkVkxEMF9vS0J6YlZDdFVCSS1LUGpDWkJvY2lxbzV5NGozc3hOWGFEdkhidS1CaEUyN0lwTjJWOWxqZU1hcUExQjNvcll3SFR0UkdKNDJ6bXZraHB5LUd0RlRrRUpSSDhxUQ?oc=5",
-     "published": "2026-12-12T06:37:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHlQYUdvakxDVFBwX2xVRjJ0a2JreXhyRG9VLU5abUdUdklta2VyeXZxUWYyQ3N2bmRPdmFaVnlCNFJUYk1YNkUyNGlDaWZQVm5zYWpfUF9RdmgyV2Y4NVNfUFYtT3E0Mm9MYlNLcDN2Z1YwclpCOVVmQWQ5NFZLRWJQd3oybTNlQUNELTNzNWppYlc2aUNWbkJ5Sk8?oc=5",
+     "published": "2026-12-12T23:30:26.000Z"
     },
     {
-     "title": "Police to meet Indonesian authorities to bring back Devid Udin to Malaysia",
+     "title": "Golf: Play with your swing, not against it",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOFZ2MEs3ay1GWmVYT3VmeGtOWXRYY2NDR3UxOFlGM0VqUWlpdjlBRzJ0MG0xdUR4S1FIaVRUS0RScW9fd3lJU1loU0lrX1RseDFHQVNMY1k3LW5OZ2N4SG9HdndBSkppenhlYmNWMGNFbk9XWGtycS1WN1cxWlJZZlZ5TGw2YU1sd2pzaVM2TVBwcURoWU5UOTNzb3dQOVJoUHpsVEZ3ODZwZEQwV1IzZnFnV1I2UXRUUE1qVGp0eUNoZw?oc=5",
-     "published": "2026-12-12T05:31:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMU5kVUJja1Q1TjZEU0RSWUJ4SHg2NldaU3NWZHZmYTdxMWkweFdENWwtRXI3Z3g3ZmR5UkNQM2I4N1RfSWRFTzlDaHh6WjR0c1hhY210OTVHSXNpcDhzcjY2WlppNVRFWFU5bVdsSDdFQWdzd1lOcEdCdVBYU0tpV0syNlhDVkpCYUVlRw?oc=5",
+     "published": "2026-12-12T23:29:44.000Z"
     },
     {
-     "title": "QuickCheck: Was a tiger spotted in Muar?",
+     "title": "No walk-over in the park",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWnZaLWNrVnRiYjNpV3Iwd2V5NDhiZDlia3NsZFpESTUwWVRyVFJNLUFsdWpIRkxhZm5mazhXQW1OUHFaX3VFeFppV1JyNTM5clpYQ1EzMnZQSmpsb1A2WEtwUEEtdE5IbzVYV1dhRktDX1JWd0dGcjNyNGw2b1l3SEF2TkRFZDRMQUJtU0lmNXNsVklnMU1LUQ?oc=5",
-     "published": "2026-12-12T05:10:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeFNhdExMaTc2MUVNUUtPVFBwbWZ3c3VfWjBWQ1BzUUFXdFRrN0FoeHk4eEtXUk5uWWxrVFhxbDBZLVJIbGowa0I0T000V3BFaGdxM2RubHAzMkI3MS0weDhOMXBiU0NDMk9XY0ZPcHpJRUZQZHhISzg1MG9ObjJhOVh0Szl3TGlveE1WQ1ZnQjhFQ05pcUx5S0pNOFRpVGs3?oc=5",
+     "published": "2026-12-12T23:19:54.000Z"
     },
     {
-     "title": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports",
+     "title": "Man dies in pre-dawn fire",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQamQtN0xWLURQLU9rMnN6SF8zRXNNWEFhcGtESnkzaGJRUjNWRkU0R0ZuX0ZRNjBHWnZQRWlZQV9MN1FmVDBWN2E4WlJsMllyVGdOZE5FS1c5LWJDY0hEV2xmZjNaSDhfUUdoeEJEX3ZGRVpyYVVFZTFNcmpHT3dwemwxNnFWc1NMNllya3cwTXc2d0VCSWdOZFB1N1o1ZDJrSURvRlBjTElZUUJDWGdHdWpnMFUxVEsxR2t5R2lxMDl2dzFwR001ZDU3azN4ZDBlVnFHSQ?oc=5",
-     "published": "2026-12-12T05:04:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMHdKLTRWY2tycWVWVHk1bHZhak1RWTBheFVIc3hXRjVrNlIyNFRfWXIzMUtXM0tEWldTQ3VNYWNDT3FWeE8zUzYyOGM4eWZTTDhodmV4dzNDQTZEdGxGUHAzLTNQN2hFamh5TUVTZWd2RWNjUnRkLTBWRVJYeVZMaw?oc=5",
+     "published": "2026-12-12T23:14:41.000Z"
     },
     {
-     "title": "Sarawak polls: 71 police reports lodged during 14-day campaign",
+     "title": "Canada concludes trade deal talks with India, Carney says",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWG5GYmpnYkxWLUxYQ2pGS3FSOUVMOHRIa2ktOHczeVlXdk1HQURnSEpCcGU5RXhfTExUTGVCQmgxc2VCUm5jNUlWU1ZiTy1IQWhoSjBkUlRYV2JGWTBRRGVTNDhqbU9WdVFIeGdBb2JQaW1QUlM3UERCYkl3VHFhak9Yano0YVZrdzBDSUxrWFpPdkRTcC1MUVNfMm54cjdkWlFZYVNvT2tRZS1LQUNEbg?oc=5",
-     "published": "2026-12-12T05:03:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMjl0dkV3MlFHZFZjTG9lVGZUQnhFaFF4TUNhNmdYQnJHSUI2YTJ1SXdWbVhveEZjMzNIOGhHOENaX25zSEZXMWtKYVA0QVlGWGpsWmc3ajdFbGxzY0pWazl0V0MySXFPS2lFUkt1c3FoaUk5OXBEczdXdkRreTQ2enE3NFlGLUFkVW9PQWc0amRNVEFEWjJtVWx1aEZVVVotZHNPZGxzajQ?oc=5",
+     "published": "2026-12-12T22:16:00.000Z"
     },
     {
-     "title": "Cricket-Australia trail by 101 runs at lunch on day four after Blundell ton lifts NZ",
+     "title": "North Korea warns Japan's missile deployments will become targets for its strategic weapons",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaHp2MFp3YTBXX3ZTSmpHX3cxeGhFTlJyMVpIVjBONDhGMXRfbnhlUzB3NmVwZDFsaDRWRm84TkN5Z0J5YmVyekwydXloREVOd2RrVENoN0Fsc3dieWJydUNla01hX0JIVHBXMW9ETlk1aVlxOHFsRWMtSEF1c3MwZENpMDlseDNRTWFnWHowR3hVRnliTWo3c0x4YXprM3NCUkh2MGE4LWd3WlJKdFpWcUp3THUyV29WMmRJZEJ2aHZGT0VfSXQ2b19tOERNVXgxRkE?oc=5",
-     "published": "2026-12-12T04:52:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaW42ZEFqRl9Mc3JfOFp6Q0FCa0Ezb2pOU2ZfSHJ6TldwN0RJQ2tGanlFSjVzQWtWd04zQVp0S1R0SVJhUGE4T202bktnVDN4SDlHTlJFV3dtVEFPLW5pc3VHZTNFTW9lNkQwWW5LS0Jfc1RQYkxCcTNxb19scVRhRjZ5bVRGNndIbUhsU1BPUW9US0w0dUw5UjhkaFBwNUItVm1NNnk1VHFPMjYtaklxWEJlR0ctenZHYjdsal9PMmJjeDlsdm9CcmpwUDhQNHJIU1hNSEJUVDZHUQ?oc=5",
+     "published": "2026-12-12T21:37:00.000Z"
     },
     {
-     "title": "Selangor Sultan questions if corruption is behind weak enforcement in state",
+     "title": "Other Sports: Alpine skiing-Austrian Huetter claims back-to-back Beaver Creek downhill wins",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWENVOGhJTlRSLUxLdHB2dEJvU2VPVVhaUjloVl9WdEQtWlkzbDVjOFNEeVZyTFhEMUp1RWVhRW02NlBoNTBCYzhrdGJGZkw4NloydnFIWTZ2amtuTHo3TW43X2RQZ2lDdHBxZTY0SHRqbE9PYTJSajdfb25tSUh4LXBJOHlVbDRKQlRlT2NGN21WcHk3LVVrZU02YlVpZzhVLVFPVHJRUE1nQTdET1VCOVlBUllsZDBIZ0llMUlrUDhBeVE?oc=5",
-     "published": "2026-12-12T04:50:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcHlzaTlXdVNId094WGV4QjZaYlNwazd6djB3dl9CaEEtRWdXdl9YS2MxSmV3YjFFTXhvOHZuY3VSdzZSUGtKZ3ZIa3UwUUNINVdsV3o4T1pzdC1BcDZRenhiU1UxcTA1bnYxSWNHeDdVZlFhWnlYeUlNSm5xNWYxUUZ1VkpoVjkxZFMyWXdJd2Jpdk90ekU4X19hWXRpV1hJRHZpMGJmdjgtTUk0OHdHYmJZQ2xoaW9OUU9WaWV5TXZfZlhRT0ZF?oc=5",
+     "published": "2026-12-12T21:04:00.000Z"
     },
     {
-     "title": "Proposal rejected but scope for improvement must remain",
+     "title": "Football: Soccer-Sundowns stun Palmeiras in shootout to set up PSG Intercontinental Cup final",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV1lpUmVhb3UyaUFkM09VdUx2bkJrdWdNSFB6cGYtM0FYQlpnbUhhMEVHcjY4SnpOTmVkR2ZpSm80SmV6aVRWdUczb1BqVzZYckZ0a1ZIemJfT3o4eWw1NEFkTWVrVmdnUmZRUW96Y3RhaVhRMFJzT1pqdnJmbElRNzB4QXpVaFVDU3U1OEh0TnpnNWMzV19qMXVSSGlhMDdsN1VibUgzTkhiaUR4akE?oc=5",
-     "published": "2026-12-12T04:48:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZHZFYjJmaXRUczQzM3hEaV9vRWpNMUljTjRCODZsOUZIMWl1TXpjdFhNZVJNNUd3ME1OaVpJT2dqVS1WV2RWeUgxanJKUlhQUVByLXpfWlI2cTJRVWZTNWxGbko3cWZkVDVOWDZfOTgtbHJJOXR4TTFJUVhJbG13cG1lb0kwWjhlNUM4YmVHVmFOVl9vS0d0QmRoNXVIdnhvTkp6emJkeEZ2cTRwVk5pZ0ZIY1ZSaUlHOF9IcjdsaFQtWlpMaV9qNTJJNXZkQlgyR1E?oc=5",
+     "published": "2026-12-12T21:03:00.000Z"
     }
    ]
   }
  },
  "log": [
-  "CNN: 8 items from https://lite.cnn.com/",
+  "CNN: 7 items from https://lite.cnn.com/",
   "The Star: https://www.thestar.com.my/rss/News/Nation -> 404",
   "The Star: https://www.thestar.com.my/rss/News -> 404",
   "The Star: 8 items from https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en"
