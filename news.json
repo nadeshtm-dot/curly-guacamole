@@ -1,45 +1,39 @@
 {
- "updated": "2026-12-13T12:56:44.747Z",
+ "updated": "2026-12-14T04:18:40.965Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Christmas means splurging for some families. For this one, it means hanging lights to make ends meet",
-     "brief": "It’s peak season for Anna Ortiz as her family pulls up to a ranch-style house and gets to work.",
-     "link": "https://www.cnn.com/2026/12/13/economy/christmas-lights-family-affordability-squeeze",
-     "published": "2026-12-13T12:53:44.992Z"
+     "title": "Brian Thompson’s family, in emotional letters, urges life sentence for Luigi Mangione ahead of sentencing",
+     "brief": "Ahead of Luigi Mangione’s sentencing in federal court Friday, the family of UnitedHealthcare CEO Brian Thompson called for him to receive a life sentence in impassioned letters filed in court.",
+     "link": "https://www.cnn.com/2026/12/13/us/magione-sentencing-thompson-family-impact-statements",
+     "published": "2026-12-13T12:00:00.000Z"
+    },
+    {
+     "title": "A popular Japanese princess will never be empress. Her supporters are angry",
+     "brief": "Admirers of Japan’s Princess Aiko, the only child of the emperor, are known to cheer wildly for her whenever she appears in public, hoping to catch a glimpse of the woman they believe should succeed her father.",
+     "link": "https://www.cnn.com/2026/12/13/asia/japan-princess-succession-protest-intl-hnk",
+     "published": "2026-12-13T12:00:00.000Z"
     },
     {
      "title": "Trump prepares to play G20 host as multiple shadows loom over the summit",
      "brief": "President Donald Trump returns to one of his favorite roles this week as he welcomes world leaders for the Group of 20 summit in Miami: playing host on the global stage while simultaneously showcasing his own properties.",
      "link": "https://www.cnn.com/2026/12/13/politics/trump-g20-leaders-host-doral",
-     "published": "2026-12-13T12:52:44.994Z"
+     "published": "2026-12-13T12:00:00.000Z"
     },
     {
-     "title": "He died confronting an armed attacker outside of his Milwaukee mosque. He’s now being hailed as the hero he strived to be",
-     "brief": "Will Perry was supposed to stand guard outside the Milwaukee Islamic Dawah Center on Friday.",
-     "link": "https://www.cnn.com/2026/12/13/us/milwaukee-mosque-shooting-david-alston",
-     "published": "2026-12-13T12:51:44.983Z"
+     "title": "Cyberattacks are ravaging the world. And AI is just getting started",
+     "brief": "A surge in cyberattacks recently has disrupted government services and crippled the operations of major corporations across the globe, prompting urgent calls for a new global body to combat the burgeoning threat,…",
+     "link": "https://www.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk",
+     "published": "2026-12-13T12:00:00.000Z"
     },
     {
-     "title": "Departing Congress after 40 years, Pelosi says she chooses to ‘just ignore’ Trump antics",
-     "brief": "In the 10 years that Nancy Pelosi has spent tangling with President Donald Trump, she said she’s learned the best way to deal with a man she once called “the worst thing on the face of the earth”: ignore him.",
-     "link": "https://www.cnn.com/2026/12/13/politics/nancy-pelosi-congress-retirement-trump",
-     "published": "2026-12-13T12:49:44.997Z"
-    },
-    {
-     "title": "Rallies and vigils across America demand justice in fatal NYC subway beating of Jacky Liang",
-     "brief": "Liang Jie Cai crossed an ocean to build a future for his 11-year-old son.",
-     "link": "https://www.cnn.com/2026/12/12/us/jacky-liang-brooklyn-rallies",
-     "published": "2026-12-12T12:00:00.000Z"
-    },
-    {
-     "title": "‘As if an atomic bomb had hit’: What we know about the blasts that destroyed a Serbian explosives factory",
-     "brief": "At least 13 people have been killed including a firefighter and over 1,770 injured after a wave of blasts at an explosives factory near the Serbian capital Belgrade.",
-     "link": "https://www.cnn.com/2026/12/12/europe/serbia-explosives-factory-intl",
-     "published": "2026-12-12T12:00:00.000Z"
+     "title": "Former Canadian Prime Minister Paul Martin dies at 88",
+     "brief": "",
+     "link": "https://www.cnn.com/2026/12/13/americas/paul-martin-canada-obit-intl-hnk",
+     "published": "2026-12-13T12:00:00.000Z"
     },
     {
      "title": "Community grieving after gunman kills volunteer security guard in ‘targeted attack’ on Milwaukee mosque. Here’s what we know",
@@ -48,9 +42,9 @@
      "published": "2026-12-12T12:00:00.000Z"
     },
     {
-     "title": "Israelis hail ‘miracle’ at Hostages Square rally after Eisenkot unseats Netanyahu",
-     "brief": "Every Saturday night, Hostages Square in Tel Aviv was where Israelis came to grieve, to cry and to protest.",
-     "link": "https://www.cnn.com/2026/12/12/middleeast/israel-hostages-square-eisenkot-celebrations-latam-intl",
+     "title": "Jacky Liang’s 11-year-old son, now in the US, awaits his father’s funeral",
+     "brief": "Liang Jie Cai crossed an ocean to build a future for his 11-year-old son.",
+     "link": "https://www.cnn.com/2026/12/12/us/jacky-liang-brooklyn-rallies",
      "published": "2026-12-12T12:00:00.000Z"
     }
    ]
@@ -60,58 +54,58 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "Armed men fired on Nigerian opposition leader Atiku's convoy, campaign says",
+     "title": "Trump says he may veto defense spending bill if it restricts military action in Iran",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ0pndkRzWU5BOTg1NzlZRG5scWs2c2JRVjdtV2UySU5HbmNQUkIwRVNJcUVaOTJ3MDRhM3MyUHFIelJ6clpFb1pTVnBPbFVMNkR0U0IteGFlNHVObkxuMmVvSml2N1U3ZTZVSnJ5VlVvanc1S1RfX1dGYjk3X0NFRFNvanRDVWFGbVcwbUYtVVFKM3JKc29rVmozR3pSc2Nqdkw4NnJJNXdkclp3TzBISXBiVFZuX0t6N1lIVjg0bDJfMzg?oc=5",
-     "published": "2026-12-13T12:13:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSlRwNG1RNUFmVUk0d3pKcXFaRVE4N3BQa0szTW9mQjkxVERvQ2xWd3FPLXNLREJEdllNSHZPX2lpbEcya3gyaU9WRlZPRzRNNC1xZVQzT1RPOVNmeTB3TVljTXM3LXZ5aDVvOExSRVQzeHJ5Wml1N2dTRWx4aXYtc3ZONGRZelhjVGUxT2xSb2x6c2lFQTBzZ1JHQ3JYV1JQSmdVTlY5eWdOZGVhRDBOZ3VyVHdLRE41V0pZLTN2TlNUZXJENlIxSWlzMk5xZw?oc=5",
+     "published": "2026-12-14T02:19:00.000Z"
     },
     {
-     "title": "Badminton: Eogene battles back from behind to edge Pranay for Odisha Masters title",
+     "title": "Human remains discovered in ditch near Pagoh",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb0dRdlZ4Sm1PM2tsS1dHUGRhTTBhc0pWTnFFU2Z2Ul90X0dYYTJaNnM3RTVQUGNzYzhFM1FtOVpsSVNZbVZtV1otdnQ2dEs4NGJTSUVWeGdrV1h4c3A2R0RsNERIZUZMcnBpSC1TRlJNdlFnR0ZrUXo0bFRNTU5IRnExcDRiZTdqRl9GMkxUTWVQbmI0TFo1SVM1bnZQY3hnYjI4eFNEMUhVOTZ2dEd2MmFEMUdCVFhhOTlPd1Y3N2s5SUE?oc=5",
-     "published": "2026-12-13T12:05:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNVlRVWhhOFB4TTVoOFJvVXhRVEhaZUgwcEt3RnhDeU9mVG1JVjFRQ0Z4UkJpY1ZkSzhpZmF2S0syYzhrYzQ1M19QQTlpY2dVWnJyOEN3WFpERFo0RmNCbmlUcXM2NnI4b3RCUnBramRwckQwalFNOHZhNm1BSFRWbWlHa1hXOHppVi1iems5dldYb3U1Qk5BZ2VB?oc=5",
+     "published": "2026-12-14T02:15:00.000Z"
     },
     {
-     "title": "Pope Leo to appoint seven new cardinals in February, including New York archbishop",
+     "title": "When a child has diabetes",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVjY0dmU2cXo1SnNnbHFvOXpqbjBEOXFCZm9Va3FaSHI2WmJrdHJUd1JlM0dtOUxjblRyMjZLQUVDOW5YblNHRXBRd1NaVXNsN2hlQktPa1lSeXdhdEJaZ3Q5RHFtZUNUVkl6Q3pmczdFdDA2clpLbTZWVDU4dUd5eTZ3SjNFT2JiS1p0SUlIcFp6M0Iyckx5dHJTM0dVNGJWblZQd2JJY193UmhmN0NtUFFES2ppdF9uU3FTc0xidUhOdFJJdGVLMXNR?oc=5",
-     "published": "2026-12-13T11:35:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQclVKc3lZS1Ayd1k1UjFCRncxRklzNDQ0TFBDWlJyb1FSY0h5ZlRvV0MzQnc2S2p4WmVNZFdFWnRxMWU0bWQ0Y0JweGs2V2N1THZfT0hPTDdmX1JTTm1fN050WW9NSEhEMmtRZTlCSmlhcVpaWHBCY0s2M2p3amlrVENMb3BJQlo1Ty1nc0JpRXdFUnM3WXNzWndwQ3RTSnc?oc=5",
+     "published": "2026-12-14T02:00:00.000Z"
     },
     {
-     "title": "French Green party backs hard-left Melenchon's presidential candidacy",
+     "title": "QuickCheck: Was a soul concert in Seri Kembangan cancelled at the last minute?",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbnA2RGY1alZFTW5vLS02WV9oZW9FTjlxYXJhZFRBeVNYeUNjSzZLUzlCOXRUTzg1WUV5clN2cElrYTV3Y3BsaHBDLUFwdXk1TGJ5WjUyZzg4OWhIN0l4bVZ6QjJzN01CUmxBajV0VU82ZDg0VXMtM0hQMmQxSlo4dkJhTWt4NENRMXlQbTBUVlFUaVBFM0tJemZNMDBvVGsxYnFaVVBNb1RNWmJPM1U3QTdBQzh5MTIzbUZ4cg?oc=5",
-     "published": "2026-12-13T11:18:00.000Z"
-    },
-    {
-     "title": "Badminton: Zi Yu-Noraqilah tame Thai top seeds to bag women’s doubles title at Odisha Masters",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOE1hRW5VUFZUY0lwLXc1TnI0UEItYnhZbDFxOU5Nb1JQdlpZV0RfSFZuZDBSczF3c0hRRDM3bmprZHVxMzgtWDhHUVlUbmpLUzk3T2lDQTBpZFUxOW1XbVg1elctYlUyVGh5RG82d1dpOXpON1hlVkJCZF9pNFYxcUVEdHJ6TnozYmdLUVJhbkdVSWRKM2FFbnNseHRHZjBkZFkycll1VWFpYklsZVVOVkFSQWRRLVNzWG9oOUx2c0R4TzJCak5uUV9EeEhUWlR1?oc=5",
-     "published": "2026-12-13T10:53:00.000Z"
-    },
-    {
-     "title": "Other Sports: Darts-Greaves becomes first woman to whitewash opponent at World Darts Championship",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSEpuS3NjRlNzV3Y3RDc1cVJoU3c0RmdzWV9vbW80WV9QeEtObDlaNkxhQks5dGhRYl9PeHRPZjh4UTZzeFhCenBDWG5mR2RNTzBSR2RuaUNDZ3BJSk5VWHZleGVQTmYtUTJUbTNWTTF1MmhMODhQcVg0SWdzdVFkMHZiTEFWb09CbTE2aEozeUEwazFjZnp2SUNTR3QwcW1BeWhpRWJNUnRFdWstYkJMc1VvR2pObmxyNmdmVk8yX0hNU2JVRVZFc2t4RzlLZEE?oc=5",
-     "published": "2026-12-13T10:10:00.000Z"
-    },
-    {
-     "title": "Cricket-Marsh retiring from IPL for family reasons",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTFh1M0dlNFFZa3ZqVzRJZW9vQXhhOXR2VG1DZTBHUWQycDl2R1BkRkpzRUFqd25xUm82cy1MTUtKSUZESEFZNDItaVFVSG0tTnRZc3MxdTl6MTdtUFZ2amtUWEtCQnNDX09WYlRsdE9VM1pCUFFBbU5qMXhXdHRCYTJIWHc1REFPWjhZNGdSNWFYc1RJdm9ZY2hQZkUzQ1ZYLTZLWQ?oc=5",
-     "published": "2026-12-13T10:07:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUUpIdmV2MWVwUkRGMjNBZmpON2lVdnI3bmRhV3FWZWZTN0RHMVJtYVZmWTB4Z1h1aHRRYXBncVpzWm5TSWRDUVFsM2U5dFh1bjBjTVllWk9DcjRxQmYyNkxqQ0JqYWFvX2tmSVZFQV90N2dJUnRxWlFxUVctYXhXdElERmRTTzZVaF96TkRmTVZTNEtCUVNRTFlLSVRNYzZTM2hpMDdkSkhkWjFFQXRhcWwxZzlmbGVXLW5wRzdBeE1FU3R1SkxjNWQ5UQ?oc=5",
+     "published": "2026-12-14T01:43:00.000Z"
     },
     {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iTGF6eXR5RHpfNTF5NTN5bi1NRnBOeWlJUlI5N1djMVFVUWlVOVZMWDVrZFUwSDNXVndSOWVmQndhWDBOMEZjWFo1bjMtWkc1TW0zY1o5amVlUmRteVUyTDRjSlVrRFNM?oc=5",
-     "published": "2026-12-13T09:49:45.000Z"
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSk9oMFJnbnJtcXhZOGpTbUd2QnJzUkFpQ2FqUkM0SmxQWVFqYUt0WFhxSEQ0cmJOU3h4Z1ZvMGRkNXU3b0R6cmhMeXhmaFhXZVU2VVQ2ODRWc2pKUEFEWXp6SE1iTlN0MXVDTDNYZmxOMXNmZGpha3Jud29Gcm5oM2xDNWVBeFpHbEdRdQ?oc=5",
+     "published": "2026-12-14T01:07:54.000Z"
+    },
+    {
+     "title": "You better watch out: AI-generated scam ads on the rise, especially during festive seasons",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYW1CdzZNSFhINjhmU0ZQcmFuOEkxUmtMa0Q4b0t0RHozMkwybEhFRUUzZ2lDTkVsSTNWczJ1eEtENjYzRzJMdUpYbUdlaDhkOFU1OHV4TDdxdllEczBTMDBtSXpMdUNyQjMyZEkyYmUwOEhYblVobzEwU2x6QklHX3ZkLVhCV1FaYUJkVktrQk5PNkZ0c0Q4cWN0bUVPX2tsN0VYMENjYnd6UjlzTTZyNEdzRmRUdGQ3cGN0U1E2YmhTdkkwdmk5eUlBcXl0Q2YwcEh2ZDcycjE?oc=5",
+     "published": "2026-12-14T01:04:12.000Z"
+    },
+    {
+     "title": "Carina Lau, Michelle Yeoh among A-list guests at Louis Vuitton flagship opening in Hong Kong",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQeElRanRUd1hESUJ2eDBYTmQwLUtlS3NwNGRyMUVnMFRRbFltQm1GY0x4OGhvOWxFZWtOVXVXMHUybjJlRHNCYnZrLUFfNmFOLXRLcVBsZTFWSTdOWmZKQnJaX1ZFWWVDbE13Vll3eXNOcDJyR00tS25Gc28xREZuTG9Kd0syUUhpSDFxdHlldm9UZ0pNTFZkbEkxVkJGdURCdVUzYi1YZ1RDUlpqam5XeEZodkk4ekhjRlhCdFBMSEpoYXFnZEg5VXFodkFlUmEwT1hZNEVJTUpvZ2FlMTdRSFdES3BUNG5l?oc=5",
+     "published": "2026-12-14T01:01:00.000Z"
+    },
+    {
+     "title": "Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRmpOMTJFYWNuWnB5UVNkUld1MjliSlk4OUJOa3FWNWFxVmoyRUM0Z29mWUtIdjhmNFFvdkYzNXQwRWI5akk5Mm1CWldQQ3FGRFpyVDlaVEs4dWdHTHdTOXkycnBKcUh4VlZ1aC1ubWNmd2NoTnQ1RjlabEFNZTNyRnhrRzcyUks2QjJQWmZYMjBqQjBPZEtFZFRtTGtoVTVpalNrcUpYM2FOM1VpekZFWklLQm13UWl5TUlpVWFxQW54OTRTaW9QUmtxamo0eUpGNzMw?oc=5",
+     "published": "2026-12-14T00:09:00.000Z"
     }
    ]
   }
  },
  "log": [
-  "CNN: 8 items from https://lite.cnn.com/",
+  "CNN: 7 items from https://lite.cnn.com/",
   "The Star: https://www.thestar.com.my/rss/News/Nation -> 404",
   "The Star: https://www.thestar.com.my/rss/News -> 404",
   "The Star: 8 items from https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en"
