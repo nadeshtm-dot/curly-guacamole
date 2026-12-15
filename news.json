@@ -1,51 +1,57 @@
 {
- "updated": "2026-12-14T22:13:12.928Z",
+ "updated": "2026-12-15T16:36:43.547Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Judge throws out charges accusing former FBI Director James Comey of leaking sensitive information",
-     "brief": "A federal judge on Monday dismissed charges against former FBI Director James Comey, striking another blow to the Justice Department’s efforts to go after President Donald Trump’s political enemies.",
-     "link": "https://www.cnn.com/2026/12/14/politics/judge-throws-out-doj-charge-against-james-comey",
-     "published": "2026-12-14T22:13:13.034Z"
+     "title": "Is The Garment a sweater or a joke?",
+     "brief": "In March, Robert Cole, a teacher in Richmond, Virginia, uploaded a knitting pattern to Ravelry , a website and online forum popular with knitters and crocheters where people can buy patterns for projects.",
+     "link": "https://www.cnn.com/2026/12/15/style/the-garment-knitting-pattern-cec",
+     "published": "2026-12-15T16:36:43.738Z"
     },
     {
-     "title": "California’s Supreme Court presses lawyers on governor’s move to commute hundreds of death sentences",
-     "brief": "California’s Supreme Court justices pressed attorneys Monday on whether Gov.",
-     "link": "https://www.cnn.com/2026/12/14/us/california-supreme-court-death-row-commutation",
-     "published": "2026-12-14T22:12:13.070Z"
+     "title": "DOJ argues Trump’s arch necessary to defend DC from terror attacks, prevent ‘harm and death’",
+     "brief": "The Justice Department asked a federal appeals court to allow work to begin on President Donald Trump’s triumphal arch, arguing in a court filing Monday night that the 250-foot structure is necessary to defend…",
+     "link": "https://www.cnn.com/2026/12/15/politics/trump-arch-washington-justice-department-filing",
+     "published": "2026-12-15T16:35:43.791Z"
     },
     {
-     "title": "Teen charged as an adult in Jacky Liang’s killing could face life in prison, DA says",
-     "brief": "A judge ruled Monday that Naizaya Gaddist, the 17-year-old charged in the fatal beating of Brooklyn chef Liang Jie Cai on a New York City subway platform, will continue to be charged as an adult, rejecting a defense…",
-     "link": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next",
-     "published": "2026-12-14T22:11:13.062Z"
+     "title": "Russia and Ukraine begin the biggest prisoner swap of the war",
+     "brief": "Russia and Ukraine exchanged hundreds of prisoners on Tuesday, in the first wave of what is expected to be the biggest swap of the war so far.",
+     "link": "https://www.cnn.com/2026/12/15/europe/russia-ukraine-prisoner-swap-intl",
+     "published": "2026-12-15T16:34:43.763Z"
     },
     {
-     "title": "An American scientist went to China for his mom’s birthday and never came back. His wife is counting on Trump to free him",
-     "brief": "On November 5, 2024, Yufang Rong’s world was turned upside down.",
-     "link": "https://www.cnn.com/2026/12/14/china/us-scientist-youlin-chen-detained-china-trump-xi-intl-hnk",
-     "published": "2026-12-14T22:09:13.051Z"
+     "title": "NY governor announces $350 million in funding for subway safety after Jacky Liang’s death",
+     "brief": "New York Gov. Kathy Hochul on Tuesday announced $350 million to install modern fare gates at 50 more New York City subway stations, weeks after the fatal beating of 42-year-old Brooklyn chef Liang Jie Cai renewed…",
+     "link": "https://www.cnn.com/2026/12/15/us/ny-hochul-subway-safety-announcement",
+     "published": "2026-12-15T16:32:43.759Z"
     },
     {
-     "title": "‘Highly likely’ Russia will intensify pressure on Ukraine and increase hybrid attacks on NATO allies, UK intelligence says",
-     "brief": "Russian President Vladimir Putin is “highly likely” to intensify pressure on Ukraine in 2027, as well as ratchet up hybrid attacks against NATO allies, such as sabotage, arson and cyberattacks, according to a…",
-     "link": "https://www.cnn.com/2026/12/14/europe/uk-intelligence-russia-intensify-ukraine-war-nato-intl",
-     "published": "2026-12-14T22:08:13.076Z"
+     "title": "ICE officers testify Bay Area detentions were greenlighted with heart emoji not arrest order",
+     "brief": "A supervisor’s heart emoji in a Microsoft Teams chat and not an arrest order was enough to detain immigrants picked up by federal agents during vehicle stops in the San Francisco Bay Area, U.S.",
+     "link": "https://www.cnn.com/2026/12/15/us/ice-bay-area-detentions",
+     "published": "2026-12-15T16:30:43.779Z"
     },
     {
-     "title": "Deadly 5.4-magnitude earthquake in freezing northwest China kills more than 60",
-     "brief": "At least 62 people have died and more than 100 others were injured after a 5.4-magnitude earthquake struck China’s northwest Gansu province early Monday, damaging thousands of buildings, blocking roads and trapping…",
-     "link": "https://www.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk",
-     "published": "2026-12-14T22:07:13.078Z"
+     "title": "Newly released video shows moments leading up to brutal subway attack of Jacky Liang",
+     "brief": "Videos shown in court Monday give the public a fuller picture of the moments leading up to the brutal killing of Brooklyn chef Liang Jie Cai, who was severely injured and later died after a confrontation with two…",
+     "link": "https://www.cnn.com/2026/12/15/us/new-video-jacky-liang-subway-attack",
+     "published": "2026-12-15T16:29:43.787Z"
     },
     {
-     "title": "The issues where Democrats could try to get Republicans on board for veto-proof majorities",
-     "brief": "Being in the minority in Congress is rarely fun — and Democrats could make it especially miserable for Republicans when the new Congress convenes in January.",
-     "link": "https://www.cnn.com/2026/12/14/politics/democrats-veto-proof-congress",
-     "published": "2026-12-14T22:06:13.066Z"
+     "title": "Trump admin tries to deport man it alleges attacked US troops before living in the states for 17 years",
+     "brief": "An Iraqi man who the Justice Department says attacked US troops during the war in his home country has been living in Kentucky for 17 years.",
+     "link": "https://www.cnn.com/2026/12/14/politics/doj-alien-terrorist-court-iraq",
+     "published": "2026-12-14T12:00:00.000Z"
+    },
+    {
+     "title": "Oklahoma town’s police force resigns after 70-year-old woman stunned with Taser during traffic stop",
+     "brief": "On Old Highway 51 in Howe, Oklahoma, two vehicles pulled over onto a leaf-covered shoulder, the beginning of what seemed like a relatively low-stress traffic stop this month.",
+     "link": "https://www.cnn.com/2026/12/14/us/oklahoma-police-resign-taser-traffic-stop",
+     "published": "2026-12-14T12:00:00.000Z"
     }
    ]
   },
@@ -56,56 +62,56 @@
     {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DejhrT29HaGVXX3kwOFVtcjZxa21SYlNCMEhzYzRtemR3OUl2MHVmZmYwS3RTcVNNcU9XeDBKUVJ0LWVrQTY2YkxfQklaX0tBM09tYV83eFNQU3RwaHd0WTJtYTU5VThB?oc=5",
-     "published": "2026-12-14T21:11:38.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1maXB4N05zUm5xdERUVzJmc3Fvdk1NXzVfLUxHU2xlaHd2bnpOOTZqdjRrRGZGQXk5WGtGTUNobDFjMUJfRGlSU3FWel96R2FiN0p1N1BhejhId2lTN1g5RmxlcHUzODEt?oc=5",
+     "published": "2026-12-15T16:11:09.000Z"
     },
     {
-     "title": "U.S. stocks close lower",
+     "title": "Athletics: Danial pips Puripol in photo finish to win 100m gold at Asean University Games",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kWGVJVzY1bmVDMExvSjdMWG1PX0RyZjU2X3c5eWVZT0tmZHpxNGFPcEFkeGdjR2VSdW9RLVR3VEpfd0RHMWZUWWMyTnNXUktxTjJheFJLLUhWc0IyUVV3YVpCdXFhU2NYUGFuMlY1QlNIOGRoMkhhSUdR?oc=5",
-     "published": "2026-12-14T21:10:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQd3hZZWhUMlJXY2VKX3YzSk1Sakdid1FYQjA4YVhySVl4bGFDbm15bFJVcHJydXFnYzIwMDBZSHJfYVd0YnRrTTdoS3pUZWMxZzBrZW1MdzNDWDV0ZHVxUS0zMVdwVTJCc1Y3YUh3VUxJNHhEanZwaWR5Y2NwdEpIaVlTelVsaTEySWtxeXhiUWZsY3dKcTZLdF80NlR6bzhobnVjek52eFh1T1Nrdzl1Q1ExUDY3T25MX0ZpcEctVjgtU0JfeXBvbWwzNVQ?oc=5",
+     "published": "2026-12-15T14:39:00.000Z"
     },
     {
-     "title": "Renewed fighting in eastern DRC disrupts health care for displaced people: UN",
+     "title": "Authors",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV2gzd3l2R3puRl9CZTJBeFR0NDZxZUpFVVByMmFGMTBCR0Z3R3JWeWVzYUNkd0hqd2ZfNW5GNkJqTVQ2V0dmNkVCbkRJaERqN2NBTW9fQm5DRUxUdTczNS10d0FJbHFpMFNHTGtfZmNxdzE0cmRLWnd5ci1sMEdMNWdsck9lbzlta2xRMXFHTXVDZzhYTHlEREhxUDdYSENjLTJsYUdEaloxLXZ0a05sRTRmMUlpRllHVndfUDRVcURfWk0?oc=5",
-     "published": "2026-12-14T20:47:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QcU16U0FFSzk3MzlYa2VlQUU4RFJLVEVHTVBvM0tFMkhGUWlyYVJFY3BPdl9xUnhERFE0MmlUNElkRUQ0UGRnX09nNUViRUxIUTlYd21oNE9fTk1Xbnc?oc=5",
+     "published": "2026-12-15T14:10:30.000Z"
     },
     {
-     "title": "Crude futures settle higher",
+     "title": "UK sanctions South Sudan individuals suspected of driving atrocities and instability",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNE9Ecm5tRWdfVnU0ME1KcWZFZkdqd1k2S3JRd3REd0puemxnNFJJcDBDeEhua2lxLVRQZW83ak1lZy1EUnU5X0h5bTl2MTQ5VmE5Mm00MmJCMDNhUUdiWGNBLV9DRFRBcmpzclBtWlB0MFV4SGlKSnJRLURMSkpQTWF3?oc=5",
-     "published": "2026-12-14T20:12:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaEVOUm14ME1iV2dCeHRRZGszWVh2Vmt5Ylk5bVZZQkY1b0pMeDVTSmlxZzZVeWZITk5kY3JWalN4N3ZjTUVYS3p3elR6X21ScXhySjRhY0tVdml5UGpmSG9qOG1Ma0ZaQ0hUbWJqOXBlVTY4cGkxdENRdGdMR2VKZi1iQnRRbHhJSjZFVk1PVURfQ0JveGRvSExtNHdHNmlDZ2o4TGV4QjNIdDUtcW43aGdhOEJBR3N0NmlJS05rc0ZDNzRLcWtXdkFwVko5dw?oc=5",
+     "published": "2026-12-15T10:32:00.000Z"
     },
     {
-     "title": "U.S. dollar ticks up",
+     "title": "Heart And Soul: A memorable bucket list trip to China's Zhangjiajie",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40N3owMzRva2Zjbzl2S3dxUFFwRVRRS3FMSXJmYmNCY2tNbllJd01Ud3NHNXpUVEhOaGRDLXh2by1DUkprZmlSOW1QWXpmYkZxbEpMM0VCelpIcTdyTWg2aGVVaF9jT182TTlkTm82NEJtVHNEbWc?oc=5",
-     "published": "2026-12-14T20:03:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWFRwTGhPdk5MWGVYZmdfQ0dOamxsbFB1VHBoc1Foc2lndzhpV3JOYlJ5d0lHZzRsQmRrQm45Rk10dkZnN1N3a1Q3LVZCVFlKY24ySnBHNGpFS1NOeGFxTmpDNG9MX1hrRTlZaUdzeVdNb3JOLVlCeV9NUE1Ld04wNTZ3ZUJSdWlPTFdQYnBpRFA5c1hHV21ScVRJaGNadHNPV1B5YVJKQXprdE54eTRYWTdnc21WaGo0WThUc2g5Z3Q?oc=5",
+     "published": "2026-12-15T10:00:00.000Z"
     },
     {
-     "title": "EU reaches political agreement on 22nd sanctions package against Russia: Kallas",
+     "title": "Two university students detained after fleeing from police, crashing into rider",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWTZZSFp0eEtSSHZaZUNNQkRKTjBhNy1zNlpfLV9wZnhfSDFPOWIxV3FoZWFTdjRjSUFWNDAyd0d6cGd0S2ZmSXRIcEJjRVJZNkgwbFZGM3N5LVFuak9SLTRBVDItYUlKaEdGT3NMODc5aXFNLTdSY3Z6Z3c0SnluQXNrczNTeG9RbWVUMTZTRExVeGRlS0tHclNHUWk1QURSVDJQcWNmUnNacnVWVmpXN3ZWRTBfeUo0NEF3ZnhQUjVYbThocEE?oc=5",
-     "published": "2026-12-14T19:42:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbjYwUjFZYWZfRkE5SWxVd1FlMlRNT3d2RHlLMVZJYkotOU5KaVloUkNJTmNVOWdQSXNDUEVYaVNleFRqWUg4N3pZYnpWNnQ5eFFMZzFDV2xXN0RwQkpIOW9YZTJiNFRRd2RXMGMteXFxalFpM3VkMjZvM1l2Sy1keVJ6b2ttbzZTdFhEdFJjN3p4M01XVm83WGxpbm5ReEd2ZHptTWk5dW1BQ1V0VUFYU2FZWjZDQ1l3ZmdRbW93SnpEUjByQXRn?oc=5",
+     "published": "2026-12-15T09:24:00.000Z"
     },
     {
-     "title": "Some 150 Lebanese army, security personnel injured over 2 weeks of Hezbollah protests",
+     "title": "Ex-Selangor Royal Council secretary stripped of Datin Paduka title by Sultan Sharafuddin",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTjl1S0JaUllkYzVPWFRIdS1BX3JwUl9IQXN0cVczOENkOHBhUGlRYmxXeTVGeGlQWTdkbUtWZWRRQnFuZDF6OFZZWDUybUFBZFRsVENWeTBNYTQxci1zWHJSSDZHU1FubEFIc1A5dnV0ZHpkMHdldnNUVUZDcmtLM054RU43Y0tjMlBsVzdyUmVwZ1Y5NnZ6TGpFZ1Y1QUp2WndfZU5BcEZJVDQzSFlPc3VQNms0NC0yc1ZBMXl4bXdheDRvSGZSVmhFc3FEdw?oc=5",
-     "published": "2026-12-14T19:38:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa3Vob0RfWEZlNUlCeFNQWlRaVTMwdnRub1k0QzRYeWNxdkNuenV5ZUF1Z1Z1OGZud1RXdlhxbm5IY2hsSExoNTRzNUdXWmM5aTY5NmtBaVI0ZEJKY2gxNDA0V3kxbUhOcGlpQlY4c0xvcV80M3M3RHRFUVhWWWpkS2dqXzFhMmtuMFU2TF9LMWNVTlNTd3U5aUFMeVFjeHRNbTg2aklEcWY4VnUwSXdZT0R0Qmwzbl8tM1dlR0RKbkdUMEdiWHhKblRkd0puZVNi?oc=5",
+     "published": "2026-12-15T09:21:00.000Z"
     },
     {
-     "title": "Georgia's GDP projected to top 50 bln USD by end of 2027: PM",
+     "title": "EPF encourages Malaysians working in Singapore to save for retirement",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc3U4N2xqT180UUVFbzljb0pFdjNWanR4bTJaRTI1TFBiOEhTZVcwMHAtOXdfYldYUXNZXzRDd1JMQlhrcXUyNjFDeWlkeGI1aE1MSllCVzZ3VHM1VEgyZHREdTdRWDY3QTdMeWVwMGpFMVl4V0s1ZHlCX2YxX0M1MldCd0JjeUdjdHR3YmZhbUpBZnVOdXdocXBqU3JERWV2WFlESlFwWjlVUE5HUTlR?oc=5",
-     "published": "2026-12-14T19:09:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOWRXWXpoRUlsMkFJUTdMTG9nZEIxX0lBVmlyLU9PdWpBUUZ2azk5dnNWY1ZPRUIyeWR4ZGZ3RnZaQm1lM0FnTndqZ1FYZEJ4RFJwNEZjVnRJUHBqVFM4MUlmWU9laGpMUE1GMFhiUXZ4eV9oeEhYRGd6TlRZVF9ITE85c3NMTF91aUQzdGhPRzRvTHhscFM5dEIzMHVnYTFWVF8wbmZ4VTgteWpGSlV4ODNlcXNLT1N5NTVlVi1iVU9aeE9yRFlGVnFB?oc=5",
+     "published": "2026-12-15T07:24:00.000Z"
     }
    ]
   }
  },
  "log": [
-  "CNN: 7 items from https://lite.cnn.com/",
+  "CNN: 8 items from https://lite.cnn.com/",
   "The Star: https://www.thestar.com.my/rss/News/Nation -> 404",
   "The Star: https://www.thestar.com.my/rss/News -> 404",
   "The Star: 8 items from https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en"
