@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-17T18:57:00.905Z",
+ "updated": "2026-12-17T22:42:52.499Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Trump administration extends Obamacare enrollment after complaints about new ID requirements",
-     "brief": "The Trump administration on Dec.",
-     "link": "https://www.cnn.com/2026/12/17/health/obamacare-aca-deadline-extended",
-     "published": "2026-12-17T18:57:01.018Z"
+     "title": "Authorities are working to bring federal agent charged in Alex Pretti’s killing into custody. Here’s how it could play out",
+     "brief": "Minnesota authorities are working to bring federal immigration agent Jesus Ochoa into custody on a nationwide arrest warrant after charging him with two counts of second-degree murder in the shooting death of…",
+     "link": "https://www.cnn.com/2026/12/17/us/jesus-ochoa-authorities-custody-efforts-hnk",
+     "published": "2026-12-17T22:42:52.713Z"
     },
     {
-     "title": "Britain’s medieval House of Lords to be replaced with an elected senate – but King Charles has some questions",
-     "brief": "British Prime Minister Andy Burnham announced plans on Thursday to replace the House of Lords, the 700-year-old upper chamber of the United Kingdom’s parliament, with an elected senate.",
-     "link": "https://www.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl",
-     "published": "2026-12-17T18:56:01.070Z"
+     "title": "High-level military planning is underway for a potential US operation in Cuba, sources say",
+     "brief": "",
+     "link": "https://www.cnn.com/2026/12/17/politics/cuba-military-planning-potential-us-operation",
+     "published": "2026-12-17T22:41:52.736Z"
     },
     {
-     "title": "Nvidia catapults US stocks after Lutnick hearing provides ‘no smoking gun’",
-     "brief": "US stocks raced back to life Thursday as traders concluded the bipartisan grilling of Commerce Secretary Howard Lutnick did not intensify the Nvidia scandal.",
-     "link": "https://www.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks",
-     "published": "2026-12-17T18:55:01.076Z"
+     "title": "Canada issues emergency checklist as it warns of AI-enabled cyberattacks",
+     "brief": "Canada is the latest country to urge its citizens to prepare for AI-enabled cyberattacks that could disrupt banking, communications, power, and other national infrastructure.",
+     "link": "https://www.cnn.com/2026/12/17/americas/canada-digital-disruption-checklist-ai-cyberattacks-latam-intl",
+     "published": "2026-12-17T22:40:52.724Z"
     },
     {
-     "title": "Following the Netanyahu era, Israel’s new government is hoping to reset its global image. Will it work?",
-     "brief": "The letter from the Moroccan king to Israel’s new leader was bursting with praise.",
-     "link": "https://www.cnn.com/2026/12/17/middleeast/israel-gadi-eisenkot-government-foreign-relations-intl",
-     "published": "2026-12-17T18:54:01.074Z"
-    },
-    {
-     "title": "Scientists discover the first new land mammal in the US in more than 80 years",
-     "brief": "A tiny, “live fast, die young” species of shrew with a voracious appetite is the first land mammal to be discovered in the United States in more than 80 years.",
-     "link": "https://www.cnn.com/2026/12/17/science/shrew-new-land-mammal",
-     "published": "2026-12-17T18:53:01.079Z"
-    },
-    {
-     "title": "House votes to override Trump veto of Epstein bill in rare act of defiance",
-     "brief": "House Republicans delivered a stunning reproach of President Donald Trump in their final hours in power, voting to override his veto of an overwhelmingly popular bill to force the release of more government files on…",
+     "title": "Congress votes to override Trump veto of Epstein files bill in major act of defiance",
+     "brief": "Congress has delivered a stunning bipartisan reproach of President Donald Trump, with both chambers voting to override his veto of an overwhelmingly popular bill to force the release of more government files on…",
      "link": "https://www.cnn.com/2026/12/17/politics/veto-override-trump-epstein-bill",
-     "published": "2026-12-17T18:52:01.061Z"
+     "published": "2026-12-17T22:38:52.738Z"
     },
     {
-     "title": "Smithsonian names interim secretary as Lonnie Bunch retirement approaches",
-     "brief": "The Smithsonian Institution has named an interim leader as the world’s largest museum and research complex continues to navigate pressure from the Trump administration to present the president’s preferred view of…",
-     "link": "https://www.cnn.com/2026/12/17/politics/smithsonian-secretary-christopher-browne-lonnie-bunch",
-     "published": "2026-12-17T18:51:01.064Z"
+     "title": "Lake Superior gives up a watery secret after researchers make remarkable discovery",
+     "brief": "The masts of the schooner Tom Boy still loom proudly above its deck, the long boom known as the bowsprit aiming ahead like a giant pointing finger.",
+     "link": "https://www.cnn.com/2026/12/17/science/lake-superior-shipwreck-discovery",
+     "published": "2026-12-17T22:37:52.745Z"
     },
     {
-     "title": "How each member of the House voted on overriding Trump’s Epstein files veto",
-     "brief": "The House voted 415-5 Thursday to override President Donald Trump’s veto of their bill aimed at forcing the Justice Department to release more records related to the investigation of Jeffrey Epstein.",
-     "link": "https://www.cnn.com/2026/12/17/politics/epstein-files-veto-override-house-votes-vis",
-     "published": "2026-12-17T18:50:01.077Z"
+     "title": "For the first time ever, a Florida chimp got a lifesaving pacemaker",
+     "brief": "Roger, a 35-year-old chimp who lives at a sanctuary in Florida, has become the first chimpanzee to receive a pacemaker.",
+     "link": "https://www.cnn.com/2026/12/17/health/first-chimp-pacemaker-roger",
+     "published": "2026-12-17T22:36:52.730Z"
+    },
+    {
+     "title": "Before the superhero movie boom, Patrick Stewart made Professor X one of a kind",
+     "brief": "Already beleaguered by a swath of negative reviews , the superhero-filled “Avengers: Doomsday,” out this week, is also for better or worse the swansong for one of Hollywood’s preeminent superheroes: Sir Patrick…",
+     "link": "https://www.cnn.com/2026/12/17/entertainment/patrick-stewart-professor-x-avengers-doomsday",
+     "published": "2026-12-17T22:35:52.748Z"
+    },
+    {
+     "title": "15-year-old charged in attack on Jacky Liang can be released from custody, judge rules",
+     "brief": "The 15-year-old girl charged in connection with Jacky Liang’s fatal beating in the New York City subway will be released from custody and can go home with her mother while her case plays out in Family Court, a judge…",
+     "link": "https://www.cnn.com/2026/12/16/us/charges-three-suspects-jacky-liang-hnk",
+     "published": "2026-12-16T12:00:00.000Z"
     }
    ]
   },
@@ -60,52 +60,52 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
+     "title": "T7 Global unit inks manpower supply contract",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNXzZkU29Ebk5vVUNsdFZMbXA4a3JXRnczR1R4eF9BeDhObzhCZzZKOEctc05NYTZrTjQ0TTZidnp6bml5TDBKTXhjcTY3WkJweGZWYzhEeWZDRzBIdDQtWnNtdWRXQVB1dUFQYVd2WkJ0WUE1a3BaeFVkQ1dkazg0NGh2dGUwbld4NUtVNDFuel8zdHMtSGs2cE9Wd0hhcUFOc0V0T04zYlU?oc=5",
+     "published": "2026-12-17T21:56:15.000Z"
+    },
+    {
+     "title": "U.S. stocks close higher",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBwalpLYmJubmd1Ul9zN1lXQlgwRnlnbDRaSDhIdzZrYVpSTERjWmZsbi1GQndVLU5zdWhGM1AtVEViLTl1dmJrdlVZb3BNamZtZG9JTXpZNjZUR0NUanRHamxoZ0dEd3QxdHlpRWlkVzdkYldoVVhSVzh5VQ?oc=5",
+     "published": "2026-12-17T21:10:00.000Z"
+    },
+    {
+     "title": "Crude futures settle higher",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVjRxYndaVHhUTy1NcldfbWtoaTdlX0xhVGxiUTZna1dlaUFEWWg5RjdCWTAtRmxYMDh1T1lEUUdidnZlS3RRWUg1eUt1dmtlLU03UzNXMDh3VjRGenhLN2tIVWI4MmlOUEdvcjhaQkpEQUszZW9fWW0zMTJyZllOZVFB?oc=5",
+     "published": "2026-12-17T20:14:00.000Z"
+    },
+    {
+     "title": "U.S. dollar ticks down",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xWkV5MVZ0bXlnYVpjVHpSVHB2SGhYZ0REM2l6c2tSb3BCVFJJZEwyZl9XM0JROFllMmlMMUgxRDhpNU1MLWRHY2R0TzRwbFNmU1BLSnpvSVJQZ2lERWtUYUlSYjNyYXlaWVB2TTdsOTQwZm16Zkx3eQ?oc=5",
+     "published": "2026-12-17T20:05:00.000Z"
+    },
+    {
+     "title": "Flash: Chinese national killed in armed robbery in Chile's capital Santiago -- media",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS0dkdjk5YlVqU09ySWVCSnNieC1aS052TW12emRxMWRISUdqY3JLSjhxa3BYUVE3ZW9OUC04NkZaaUtMMG1xTzcwV2x6bVdFaGgtcDhBaEoweUo0bi10X1RIZ1U5MEhyMmJjMjlaMUhHc0JfWUE4YXo1N2RHUWhKZmREaTBGa1p3UVVoUTVueHpQNDdvM042aGFyRDc4RkZESkg4elgzQjBiR1JXMEtJSjRGQ05xNHc2NU1KNjBOZFFtb1ZzM2wwWURLemxNWkU?oc=5",
+     "published": "2026-12-17T18:25:00.000Z"
+    },
+    {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZNll3TFlHWXEtQkQxZUxsTWQteXJxSmZKSkhKd1VfWE80a2N2M19tbXFCRDhUOUtlQjYwVnRvVWF1LTZWWENrUHBIcHJHNDFaOVplcFVDQUlrUFh1dEI4dGRzWS1YdVE?oc=5",
-     "published": "2026-12-17T16:00:12.000Z"
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWNMOEozSkJLSDhTNkM5dGY4MTlEMTcxOHR5Z1RVUG1aU0QyMXZJNXQ5bHVxT1ZFTW0xdFZ4STdranlYTjgzZjM1dE95U21Ob2FiR2p0Y0tlWWpSZk13aVpHNGdJUDVEME5nclREZUoyeTJQcWpYZXlfSmxvNTJOYkxuaEV3dERCckdDbHlyZHZPem1DbUVFXw?oc=5",
+     "published": "2026-12-17T15:37:18.000Z"
     },
     {
-     "title": "Brawl erupts in Kosovo parliament after lawmaker slaps colleague",
+     "title": "No immediate threat to unity government’s stability, says Anwar",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObnVTMjVFa044aTlGeXlJejUwRnJBbWVfWk92S09uVlRnQTVMenhuNUFjRXdyTEdqZHc5aHpLZ1RFbTRENWNnVkZqa2lMQTRsYldmM2VXYWN1QlZFcnVwWnNTTW9GYTI5Y3VnVXl0OFBSTVVxLVQyZ0l0UzR5LXd5TTJjV2VaNUFuaC1uVnE2Q1I4ZDc4WW9EeGcySWhpdlRmOUZ4eWE5UnV5bEY5cU5TMnM0UQ?oc=5",
-     "published": "2026-12-17T12:51:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMUNicWRnTnBkc1FTMmFzRVdzR2J0U2RRV3EwbHlLZUItVGEtS3RUMmNyNnBtU25UQnM2aGF3cWlIWTFBWEdIZGd3UVhKajdHeGk1eWs1YlJ1S3Q4X3Zob2oxdF81dllDZjVEeTQ3V21xYmE3YlVkVVZibVp2SGJyS0ZXX2R6MUd2YjFGN2RXVjNDTmpGVG1MMUY4ZXZjX0t0bVJGbDZ4QzBrUjdfbDNqWQ?oc=5",
+     "published": "2026-12-17T14:24:00.000Z"
     },
     {
-     "title": "TikTok fined record $2 billion by EU over harmful addictive designs",
+     "title": "Golan Heights shelling: MalBatt troops safe, ordered to raise alertness, says Chief of Defence Forces",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbjEtR3lyVXRId3Nfd3o0OHBFeU5tb0dmMWIxeXpDZkgyMnAtZ0lSV2RGNFBraXRocVZQZ25Jbzd5NDRER2t1bmJjcEU1dTN5a2s5MzZZN0NVYmpKZGxKaG93dVROY3NsVW1NQmVTaVpJR0JOVDJIa3lTUDNJWmM2QWFsdE5FcHZlc2I1SFNHajkzVnFDcHFhNjdvb2RZTnpRSjNpWmRRbWU3S0l3dnd6U2RGLWs?oc=5",
-     "published": "2026-12-17T11:28:00.000Z"
-    },
-    {
-     "title": "FBMKLCI-CRZ (0650RZ), FBMKLCI-CRZ: CW FTSE BURSA MALAYSIA KLCI INDEX (CIMB) - Market Watch",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPekdXQzJOR0lNWll0MjM5Y2hWbDFUaWtmVUJyMm5ocXRaQ3ZTR3JpcDFLMVZMMkZhSGVBS1lySzUyMTdsNkc2Yi1lZ1dRNFVHYkpuaVZHX05meHViTUZ6VExQRDlkaTZqSlE4Vkd0UHBSbHpNWm1HRW9mWXpNTDFLeg?oc=5",
-     "published": "2026-12-17T11:12:00.000Z"
-    },
-    {
-     "title": "Badminton: Herry has options to fill Wooi Yik's void at Asian meet",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVhWeDhlTkdKZjJCOWhYUGJrQWc1bTk2T0poeTZLbXd4b2Z4bk9zdXpGS1RDYXdoNEtYX1o4VGxEaHNfUF9pUlc5TWR4R09tZzgzT1BnRXctMGRhUUJKWFVqdk1nTmNwRk1vWDg1d0dRWUlFTXRUM0xKV2E0dWxtR2pOcUQwVU1TOEtwX21EajY5ODhIbkpDRnI5dVZ2NTZKNU9obzZlNDhVSDV4UzhZXw?oc=5",
-     "published": "2026-12-17T08:32:00.000Z"
-    },
-    {
-     "title": "Mapping chances of achieving basic savings benchmark",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdmVPLW5PSzZCZ3VzbkY2b0ZZQXN4TUI5TTAwQUlVa3ZrVEVEaXc4bmktT2MzUWN2Q29RSUFOX3AzWUM1WEpkb3lqQVNEckFhRjZVMVNhVUE0bzduVFprSXR3SjhoYmFPdFVlU3AwclkyR3JTa3BYaGVON05tS3B1UExmX3kyaTVyYUI4RWhYLUdOS3pDWGNrZ2xRRnVvU09lek1QbHJWSWczUQ?oc=5",
-     "published": "2026-12-17T08:08:38.000Z"
-    },
-    {
-     "title": "US states sue AI companies to require safety measures before release of ‘high-risk’ models",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdUdfb290VUlNUWg4U1k0bkVOSm9tdzhjaTR3MFBURkUybUhTaDdabXdhWTdBUFpFVktyZGpWQWxXdlF3VUZsbXJ2TU9kNGVKdEVMN0k4dk5takNTTFNFX0JhcHdydFlfQ2ptWlR2Ym5KX29yR0pDS0JhS1RzYXFtMkZlVzdld2ZubEl5QTFCRTNmRlJ5VkwzMUYwTjgxNGdzM1dSRmxndHdjVFpsQkw2Z1Q0bkJ6YlJaQ29ENEpLMnFYaTU4MEp2MmRORlpubGt5OVFqWW95N0E?oc=5",
-     "published": "2026-12-17T07:00:00.000Z"
-    },
-    {
-     "title": "Drug kingpin: Devid Udin ran from Tawau to Tarakan with friend's help, say cops",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONkVIRUdoejRnM1NXR01IYWdNMU5zQXVKQXJWWjJHQnZDQmIwNWkwenRsMnh2ODVGLXA4d0ZhWUp1b0tBXzRYRXZOel9lZkhSQjhGWlY1Ry1Dd1l0TGpRWG9RSlIwdmRmWDAwbTZlaUkxMlBUcmlFMmJSU044Y19LLUw2a1JHYlB0TzZpeUtWaHZ2dWZSWTR2UDJaUkQ1elpnNHI2cTdsSXVROG5qTm4xemtEZ0MycUpZSlVfc1JWNnozd3MweWJheQ?oc=5",
-     "published": "2026-12-17T06:06:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWE90eUN3RklvNGdLU2hka2d3RHpqdkZqaE1MSDJMQk1zNjR4TDdWbU5UbTNHQnUyclpxdW1iQjJ4RE9Ic2ZtcnFzakJBMlRmUmRySjk0TENvM0VkZGJTOGNZOTE0MEJWeDgyN1RtWG5BQU5vUjA3eUdudGNVdkZ0dVFYcE9oSVl3R29yUm5sWms2SDlwdnQtamU4OElndWZ1RjVydWM1Q3RLa1loc3VxelZZSWp6QWtGUW50QTFVV0w5bEYtUDFHcWxTTjVUbUdRZzhOeDEzbFBNTzZJQkRNMUNR?oc=5",
+     "published": "2026-12-17T13:41:00.000Z"
     }
    ]
   }
