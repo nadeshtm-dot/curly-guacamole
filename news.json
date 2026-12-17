@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-17T00:50:22.184Z",
+ "updated": "2026-12-17T07:00:22.826Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Air Force’s new nuclear missile program coming at higher cost, later than planned",
-     "brief": "The Air Force announced Wednesday that it will move forward with its Sentinel intercontinental ballistic missile program meant to modernize the US nuclear arsenal, but the system’s price tag has more than doubled…",
-     "link": "https://www.cnn.com/2026/12/16/politics/sentinel-nuclear-missile-air-force-cost-increase",
+     "title": "Former Marine accused of training Chinese military pilots has been extradited to the US",
+     "brief": "A former US Marine accused of training Chinese military pilots has been extradited to face charges in the United States, ending his family’s yearslong fight to keep him in Australia.",
+     "link": "https://www.cnn.com/2026/12/17/australia/daniel-duggan-us-marine-china-australia-extradited-intl-hnk",
+     "published": "2026-12-17T06:58:22.968Z"
+    },
+    {
+     "title": "Following the Netanyahu era, Israel’s new government is hoping to reset its global image. Will it work?",
+     "brief": "The letter from the Moroccan king to Israel’s new leader was bursting with praise.",
+     "link": "https://www.cnn.com/2026/12/17/middleeast/israel-gadi-eisenkot-government-foreign-relations-intl",
+     "published": "2026-12-17T06:57:22.966Z"
+    },
+    {
+     "title": "Israeli artillery fire kills four UN peacekeepers in Syria",
+     "brief": "An Israeli artillery shell hit a United Nations facility in southern Syria, killing four peacekeepers, an Israeli military official said.",
+     "link": "https://www.cnn.com/2026/12/16/middleeast/israel-un-peacekeepers-syria-intl",
      "published": "2026-12-16T12:00:00.000Z"
     },
     {
-     "title": "CFP warns Texas Tech it will forfeit its playoff game if QB Castellanos plays while ineligible",
-     "brief": "The College Football Playoff warned Texas Tech on Wednesday that it will forfeit its playoff game at Miami this weekend if starting quarterback Thomas Castellanos plays while he is ruled ineligible by the NCAA.",
-     "link": "https://www.cnn.com/2026/12/16/sport/thomas-castellanos-texas-tech",
+     "title": "Trump vetoes new Epstein files bill, setting up override vote Thursday",
+     "brief": "President Donald Trump late Wednesday night vetoed bipartisan legislation aimed at forcing the Justice Department to release more records related to the investigation of Jeffrey Epstein just before it was set to…",
+     "link": "https://www.cnn.com/2026/12/16/politics/new-epstein-files-bill-law-trump",
      "published": "2026-12-16T12:00:00.000Z"
     },
     {
-     "title": "Venezuelan delivery driver shot by ICE officer in Texas received no additional time in prison",
-     "brief": "A Venezuelan delivery driver who was shot in his car by a U.S.",
-     "link": "https://www.cnn.com/2026/12/16/us/austin-ice-shooting-assault-guilty-plea",
+     "title": "Speaker Johnson strikes last-minute deal with Democrats on US spy powers — as conservatives revolt",
+     "brief": "In one of his final acts in power, Speaker Mike Johnson struck an eleventh-hour deal with Democrats to renew a controversial government spying program that has infuriated the GOP base, capping a week of chaos for…",
+     "link": "https://www.cnn.com/2026/12/16/politics/house-fisa-ndaa",
      "published": "2026-12-16T12:00:00.000Z"
     },
     {
-     "title": "Florida couple charged with manslaughter after pet raccoon kills baby at daycare",
-     "brief": "A Florida couple is facing manslaughter charges after a 4-month-old girl was killed in a pet raccoon attack at an unlicensed home daycare facility in south-central Florida on Monday, officials said.",
-     "link": "https://www.cnn.com/2026/12/16/us/raccoon-kills-baby-florida-daycare-hnk",
+     "title": "Judge grills DOJ on why it’s just now trying to deport alleged terrorist who’s lived in Kentucky for nearly two decades",
+     "brief": "Ali Hassan, an Iraqi man, had been living in Louisville, Kentucky, since 2009, where he ran a tire shop and raised his three children.",
+     "link": "https://www.cnn.com/2026/12/16/politics/judge-grills-doj-iraq-war-terrorist-deportation",
      "published": "2026-12-16T12:00:00.000Z"
     },
     {
-     "title": "Jimmy Kimmel renews contract with ABC, months after Trump demanded his firing",
-     "brief": "Jimmy Kimmel, one of the last men standing in late-night TV, is staying on ABC for another year.",
-     "link": "https://www.cnn.com/2026/12/16/media/abc-disney-jimmy-kimmel-contract-trump",
+     "title": "Little clarity on whether China and US will cooperate on AI ‘guardrails’ following Trump and Xi’s dinner",
+     "brief": "US President Donald Trump’s final meeting of the year with Chinese counterpart Xi Jinping has produced little clarity so far on whether the world’s top two powers will collaborate on AI guardrails — but both sides…",
+     "link": "https://www.cnn.com/2026/12/16/asia/china-xi-trump-ai-chips-intl",
      "published": "2026-12-16T12:00:00.000Z"
     },
     {
-     "title": "Federal charges announced in two violent NYC subway attacks as officials vow to crack down on repeat offenders",
-     "brief": "Federal prosecutors and investigators rolled out a new initiative targeting repeat violent crime offenders in New York City’s subway system on Wednesday, as they announced charges against two men with prior felony…",
-     "link": "https://www.cnn.com/2026/12/16/us/nyc-subway-attacks-federal-charges",
+     "title": "National Park Service will now allow guns in visitor centers, other public building areas",
+     "brief": "America’s national parks will now allow people to carry firearms in public areas of buildings such as visitor centers, the National Park Service said Wednesday.",
+     "link": "https://www.cnn.com/2026/12/16/politics/national-park-service-allow-guns-visitor-centers",
      "published": "2026-12-16T12:00:00.000Z"
-    },
-    {
-     "title": "Witkoff and Kushner witness major prisoner swap between Russia and Ukraine",
-     "brief": "Russia and Ukraine exchanged hundreds of prisoners on Wednesday, with US envoys Steve Witkoff and Jared Kushner traveling to Belarus to witness the second day of the biggest swap of the war.",
-     "link": "https://www.cnn.com/2026/12/15/europe/russia-ukraine-prisoner-swap-intl",
-     "published": "2026-12-15T12:00:00.000Z"
-    },
-    {
-     "title": "ICE San Francisco director testifies officers detained people before arrest orders were issued",
-     "brief": "The director for U.S.",
-     "link": "https://www.cnn.com/2026/12/15/us/ice-bay-area-detentions",
-     "published": "2026-12-15T12:00:00.000Z"
     }
    ]
   },
@@ -60,52 +60,52 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "Brazil's congress passes bill that could punish banks for denying services to authorities",
+     "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMXEzTlNFWWN6bVVNXzlVRExXZmhxNm5BWFpxUkY3cVpzWlg4VEtGWTB0bTJQRDMyZkp0SmFoZElEODI1MC1IaE5lbkJ5MFpzZWJJYmNGR1pTU0RRNUdHVzJrRE9Mc084XzJIdUxYSXhfVldWdFdWVXRHcGdNVjZTLXgtTDhUaThod0RGY0FwUklQcFI2VzRIcjdPLXduOTkxM2Ftc25ZTDBYYkduOHVxeDZfOW43SVJTQmViWDNpbE53ZGJPM3ktMUhOUUVnbk8wYkNCMlpaYw?oc=5",
-     "published": "2026-12-17T00:43:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuNW1RZU40akVRWWtxVG40amd6WVIxNlNFeDFmNHEtSmVlNVR0bUFNNjV3Q3BKdVVpTV84SXNLNVBsWnZlcnpNTkVuYlR3SmtRanBvanEtVFRTRDlqNERiWjZzWG1WejA?oc=5",
+     "published": "2026-12-17T06:50:23.000Z"
+    },
+    {
+     "title": "GPS will back Anwar’s unity govt until Parliament is dissolved, says Abdul Karim",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTjVob2l2OFpTYnlZdjhGaGZydXRlTWNJV3JscnBOZmFwYlU0Mnh3ZTBwY1RCRDBXaEFGeGxIbnpNY0ZwRFgxTldRQW9Xc3pULVY2MzFmUHdWWG5CM3hWZWdlbnMwTEt4c193eWVOV3NwZmYySmF0SFRyNkN6M3AzbTBLNHVVOVk3U2JUeTUwU01xcVJVTzZRWmtwSzA3bHhSUUM1STJDT0swbkZTNkhqclczaHJGazJibmVCMFRfR0w3SDh2d0Zv?oc=5",
+     "published": "2026-12-17T05:45:00.000Z"
+    },
+    {
+     "title": "Umno supreme council discusses aligning Perak and Pahang state polls with GE16, says source",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQc0Ruc2o4Q1FEX1ZnVlo1TEdOQTVpM1QyelE5TEJNYlVWYUJLSldOa2E3bFI5QzN2Q1pMZmtITWtDYTVkY1Jkbkp5QlRaOG1wTFFzb1VKV1k4Vjk5MXJRN052UGZacFZsbjFtN28tcHZzaUZ5ZVpZYlhLQ0NwZC13TzJkMTFkQkFNUTVSNGhnZG1zWlhSUzVwTE9iVWlhMlBWcmx6RWdDRW9BSVJMNUZnVXF1dThyTkpId21zajQ3d0JPSm1fd0kxRHpPYUh5QXZpTjZSSHhqdw?oc=5",
+     "published": "2026-12-17T04:58:00.000Z"
+    },
+    {
+     "title": "QuickCheck: Did the MACC issue a notice asking for an upfront 'float security' payment?",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZEJKYWhQZ1pWcWthdjFRV3hkSWJDNGw2WTRvUUdDTmJxU1pVaWd3cVdvUjFXSnlBdEJodWU0elIzQV9Pem1Pb2JkcDd3ZHYzeFQwaWp1M2NRTF9LZk1yTHlkWlJQWG54d21YLXY4Q01WaVNBYTNGck92bUk4eWI0VDY3aGVrOTVQZUZwc1lILVdtaU9yZE9IUFZvUk56U0dHQXVNQkFxN0FNN01ZTzZ2MG5FRlJXQ0pnbkRJX3ZsWFlQYVZfX01OR0Jlc2N5VDZyOXhFNUs1MzUxeW1N?oc=5",
+     "published": "2026-12-17T03:48:00.000Z"
     },
     {
      "title": "Consumers must not be affected by transaction fee",
      "brief": "",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOTFDUkQ2V0VVa2d6V2QxT2lmbTBzcEcwem01REhGeGtIWEtXVWpCZUZaMVYzdmhCUGVHR1RrWG1hdEtUamxyejltU2RZWWwtdGZsTFpqaUhQUDJoTkNkakdhbEp5d0NlMTE4dDNmRENxM0VtUkw2N0RWM3l6VFZZS3BnMkJmaFUwTWZ1SVF5WGdsSFpQZDEwSF9SRnk0ZUhMR0lmbjd3?oc=5",
-     "published": "2026-12-17T00:40:46.000Z"
+     "published": "2026-12-17T03:10:34.000Z"
     },
     {
-     "title": "Between the moon and the keris: Is a new political order emerging?",
+     "title": "Alleged drug syndicate mastermind Devid Udin lands in KLIA, say cops",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRHNiZW91RDdRTGNhanBBWUtWQ2lEay1ibEdHWS1idWZjdDgwMzZBUzdtc25ETGJtTUs4cEtqWHRmN3FBT3RrZ0s3eXBDaVBXUmFxYTBoaE54VUFjYzViNVliYUE1SWRHalFzRGQ2dThFekhmOWhTX2hLSkFIY09iVjkzQk1HaG43TngwUkRPZjctUnNpb21lX2ZUWVdTNGdtMHBIcWdJV1pYR2pvRjhsbW9uZm55UXpPcEE?oc=5",
-     "published": "2026-12-17T00:39:49.000Z"
-    },
-    {
-     "title": "Swimming: Xin Lin and Hoe Yean light up the pool with new records",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQXVUUU52cVpQQWxSUlQxOWFfRXo3aHk5SFVrUDB2dVk0Um9kTXJRUmdnNVhWa085cUR0Zk00ZGgzTW43T01QdklKQkk0OUVBRGY0MWNWNzBqaS1Nb21sWUxnbWdhZ3FGcHQ3aHB6aUF5S3BqY3Q2MjB6ZFM3bU9lNlFHNVdfRktZMWh1U3VZcjJac2hZMjZBNnRQMUU3c25GRVFDWExXTVozRHdG?oc=5",
-     "published": "2026-12-17T00:33:45.000Z"
-    },
-    {
-     "title": "Athletics: A Thai tribute",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6aUZEemRsaW9jb3JFVjVsVS1UTFNReEViNmNhclVYUkNKblM0TjAtYkJBeTIwRFFmcTBWNkQxNjhmVzQyUDh6VFhISU9ROG9yNkZXMEVSRWNFUzlzWndyNC1nWWE1dVBoSjY1eTFDejVHTXdxLThJ?oc=5",
-     "published": "2026-12-17T00:33:45.000Z"
-    },
-    {
-     "title": "Motorsport: Rider Hakim credits sponsor for sticking with him",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa29sdmJDcWh6WTg1c1c5eVNlUXFja0ttQ3FGc1RZS1R3YnZLanVJSlJBeVNPMl9FbGt5bUtYOVhBZkNrRW5KOHhuX3NfWW5fYU5vNGVQdW83clFPVEo2bERsaDRZYjBOZ3UxdTUzTTFyaF9sOUJLTU1GaHFfaWVpdFpPVDdDWXdjT3o2NUZWT2tZRjlrQnBrVlBia3RaVHpvNmlnUW9kVQ?oc=5",
-     "published": "2026-12-17T00:33:45.000Z"
-    },
-    {
-     "title": "Squash’s Brisbane hopes fade before Olympics debut",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSzAzWjduV011STdDWWhTdnZFNG1Sc2FRTjk4WGZON3k4MHkyam1FS2g3RWZmbFB2LUNSTnFOdU9IS2otSV82cm1FVXc0NDk1RG4xSzRyRjBoTFZjeVQ3Qi1sSUo4NTFnTTlJa21BY2Rrbjd6eENPVXAzbkZlQklzbDBKVWwtWm9XanhUbkVKTF81b0o0U2RWNDlJWjkteWNlYkE?oc=5",
-     "published": "2026-12-17T00:24:57.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMF9sVUhvdTRYbU9OcXEzSTJUWlQ5bi1ObDJHRHZHMlFLanlaNDNSQllvR2UzMGFmeE50dEFlc0RlUGxoX3ZpaWN0aVdwd2tSNGdRM185OHRCalp3aHdBaXZaZ0dUb3hER0JiOE9PbVozUy1YTEN2X2hjWGZIZm8ydWtFMWZLV1JnS2EwUkhNQVAzSUptVzY3eEpHYTZkbnZ2Y0FIY3JrYXdUWDBSN2ptLUlKZ0xPazFY?oc=5",
+     "published": "2026-12-17T02:16:00.000Z"
     },
     {
      "title": "Old ‘wolves’ refuse to retire",
      "brief": "",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNanU0S2NPRVRTalRkeVIyMnk4cElUeVRzLVJyMWh4Ri04cDdUVWo3THg5aTFib0JGUFVrd1AxZUlRSnRkVEpxVnhpX1NEaU15Q1VzTzBZN0xwT2RHNkJkNGFWZE5PQ2hVTzhQdXFPeXhqZUtLTy1aUmFMUTJhUHVOV0pB?oc=5",
-     "published": "2026-12-17T00:22:30.000Z"
+     "published": "2026-12-17T01:43:29.000Z"
+    },
+    {
+     "title": "Swimming: Xin Lin and Hoe Yean light up the pool with new records",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQXVUUU52cVpQQWxSUlQxOWFfRXo3aHk5SFVrUDB2dVk0Um9kTXJRUmdnNVhWa085cUR0Zk00ZGgzTW43T01QdklKQkk0OUVBRGY0MWNWNzBqaS1Nb21sWUxnbWdhZ3FGcHQ3aHB6aUF5S3BqY3Q2MjB6ZFM3bU9lNlFHNVdfRktZMWh1U3VZcjJac2hZMjZBNnRQMUU3c25GRVFDWExXTVozRHdG?oc=5",
+     "published": "2026-12-17T00:44:27.000Z"
     }
    ]
   }
