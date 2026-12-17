@@ -1,119 +1,71 @@
 {
- "updated": "2026-12-17T07:00:22.826Z",
+ "updated": "2026-12-17T14:06:07.421Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Former Marine accused of training Chinese military pilots has been extradited to the US",
-     "brief": "A former US Marine accused of training Chinese military pilots has been extradited to face charges in the United States, ending his family’s yearslong fight to keep him in Australia.",
-     "link": "https://www.cnn.com/2026/12/17/australia/daniel-duggan-us-marine-china-australia-extradited-intl-hnk",
-     "published": "2026-12-17T06:58:22.968Z"
+     "title": "Britain’s prime minister unveils plan to replace centuries-old House of Lords with elected senate",
+     "brief": "British Prime Minister Andy Burnham announced plans on Thursday to replace the House of Lords, the centuries-old upper chamber of the United Kingdom’s parliament, with an elected senate.",
+     "link": "https://www.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl",
+     "published": "2026-12-17T14:06:07.618Z"
+    },
+    {
+     "title": "Europe slaps TikTok with record $2 billion fine over addictive design",
+     "brief": "The social-media company TikTok has been fined €1.91 billion, or roughly $2 billion, by the European Union for failing to adequately protect users from its addictive design.",
+     "link": "https://www.cnn.com/2026/12/17/business/european-commission-fines-tiktok-intl",
+     "published": "2026-12-17T14:05:07.644Z"
     },
     {
      "title": "Following the Netanyahu era, Israel’s new government is hoping to reset its global image. Will it work?",
      "brief": "The letter from the Moroccan king to Israel’s new leader was bursting with praise.",
      "link": "https://www.cnn.com/2026/12/17/middleeast/israel-gadi-eisenkot-government-foreign-relations-intl",
-     "published": "2026-12-17T06:57:22.966Z"
+     "published": "2026-12-17T14:03:07.651Z"
     },
     {
-     "title": "Israeli artillery fire kills four UN peacekeepers in Syria",
-     "brief": "An Israeli artillery shell hit a United Nations facility in southern Syria, killing four peacekeepers, an Israeli military official said.",
-     "link": "https://www.cnn.com/2026/12/16/middleeast/israel-un-peacekeepers-syria-intl",
-     "published": "2026-12-16T12:00:00.000Z"
+     "title": "Philippine Vice President Sara Duterte is impeached and barred from running for president",
+     "brief": "",
+     "link": "https://www.cnn.com/2026/12/17/asia/philippines-sara-duterte-impeached-intl-hnk",
+     "published": "2026-12-17T14:02:07.625Z"
+    },
+    {
+     "title": "Women say estrogen patches remain hard to find. The ripple effect is hitting other menopause meds",
+     "brief": "Dr. Elizabeth Lapeyre’s office gets several calls daily from patients who can’t get the estrogen patches they’ve been prescribed to treat menopause symptoms.",
+     "link": "https://www.cnn.com/2026/12/17/health/estrogen-patch-shortage-menopause",
+     "published": "2026-12-17T14:01:07.666Z"
+    },
+    {
+     "title": "Anthrax-infected hippo meat kills 5 people in Kenya",
+     "brief": "Five people died and 23 others were hospitalized after consuming meat from a hippo contaminated with anthrax in Kenya’s coastal Kilifi County, according to health officials.",
+     "link": "https://www.cnn.com/2026/12/17/africa/hippo-anthrax-meat-kenya-scli-intl",
+     "published": "2026-12-17T14:00:07.669Z"
+    },
+    {
+     "title": "Authorities are working to bring federal agent charged in Alex Pretti’s killing into custody. Here’s how it could play out",
+     "brief": "Minnesota authorities are working to bring federal immigration agent Jesus Ochoa into custody on a nationwide arrest warrant after charging him with two counts of second-degree murder in the shooting death of…",
+     "link": "https://www.cnn.com/2026/12/17/us/jesus-ochoa-authorities-custody-efforts-hnk",
+     "published": "2026-12-17T13:59:07.663Z"
     },
     {
      "title": "Trump vetoes new Epstein files bill, setting up override vote Thursday",
      "brief": "President Donald Trump late Wednesday night vetoed bipartisan legislation aimed at forcing the Justice Department to release more records related to the investigation of Jeffrey Epstein just before it was set to…",
      "link": "https://www.cnn.com/2026/12/16/politics/new-epstein-files-bill-law-trump",
      "published": "2026-12-16T12:00:00.000Z"
-    },
-    {
-     "title": "Speaker Johnson strikes last-minute deal with Democrats on US spy powers — as conservatives revolt",
-     "brief": "In one of his final acts in power, Speaker Mike Johnson struck an eleventh-hour deal with Democrats to renew a controversial government spying program that has infuriated the GOP base, capping a week of chaos for…",
-     "link": "https://www.cnn.com/2026/12/16/politics/house-fisa-ndaa",
-     "published": "2026-12-16T12:00:00.000Z"
-    },
-    {
-     "title": "Judge grills DOJ on why it’s just now trying to deport alleged terrorist who’s lived in Kentucky for nearly two decades",
-     "brief": "Ali Hassan, an Iraqi man, had been living in Louisville, Kentucky, since 2009, where he ran a tire shop and raised his three children.",
-     "link": "https://www.cnn.com/2026/12/16/politics/judge-grills-doj-iraq-war-terrorist-deportation",
-     "published": "2026-12-16T12:00:00.000Z"
-    },
-    {
-     "title": "Little clarity on whether China and US will cooperate on AI ‘guardrails’ following Trump and Xi’s dinner",
-     "brief": "US President Donald Trump’s final meeting of the year with Chinese counterpart Xi Jinping has produced little clarity so far on whether the world’s top two powers will collaborate on AI guardrails — but both sides…",
-     "link": "https://www.cnn.com/2026/12/16/asia/china-xi-trump-ai-chips-intl",
-     "published": "2026-12-16T12:00:00.000Z"
-    },
-    {
-     "title": "National Park Service will now allow guns in visitor centers, other public building areas",
-     "brief": "America’s national parks will now allow people to carry firearms in public areas of buildings such as visitor centers, the National Park Service said Wednesday.",
-     "link": "https://www.cnn.com/2026/12/16/politics/national-park-service-allow-guns-visitor-centers",
-     "published": "2026-12-16T12:00:00.000Z"
     }
    ]
   },
   "thestar": {
    "name": "The Star",
-   "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
-   "items": [
-    {
-     "title": "Latest",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuNW1RZU40akVRWWtxVG40amd6WVIxNlNFeDFmNHEtSmVlNVR0bUFNNjV3Q3BKdVVpTV84SXNLNVBsWnZlcnpNTkVuYlR3SmtRanBvanEtVFRTRDlqNERiWjZzWG1WejA?oc=5",
-     "published": "2026-12-17T06:50:23.000Z"
-    },
-    {
-     "title": "GPS will back Anwar’s unity govt until Parliament is dissolved, says Abdul Karim",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTjVob2l2OFpTYnlZdjhGaGZydXRlTWNJV3JscnBOZmFwYlU0Mnh3ZTBwY1RCRDBXaEFGeGxIbnpNY0ZwRFgxTldRQW9Xc3pULVY2MzFmUHdWWG5CM3hWZWdlbnMwTEt4c193eWVOV3NwZmYySmF0SFRyNkN6M3AzbTBLNHVVOVk3U2JUeTUwU01xcVJVTzZRWmtwSzA3bHhSUUM1STJDT0swbkZTNkhqclczaHJGazJibmVCMFRfR0w3SDh2d0Zv?oc=5",
-     "published": "2026-12-17T05:45:00.000Z"
-    },
-    {
-     "title": "Umno supreme council discusses aligning Perak and Pahang state polls with GE16, says source",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQc0Ruc2o4Q1FEX1ZnVlo1TEdOQTVpM1QyelE5TEJNYlVWYUJLSldOa2E3bFI5QzN2Q1pMZmtITWtDYTVkY1Jkbkp5QlRaOG1wTFFzb1VKV1k4Vjk5MXJRN052UGZacFZsbjFtN28tcHZzaUZ5ZVpZYlhLQ0NwZC13TzJkMTFkQkFNUTVSNGhnZG1zWlhSUzVwTE9iVWlhMlBWcmx6RWdDRW9BSVJMNUZnVXF1dThyTkpId21zajQ3d0JPSm1fd0kxRHpPYUh5QXZpTjZSSHhqdw?oc=5",
-     "published": "2026-12-17T04:58:00.000Z"
-    },
-    {
-     "title": "QuickCheck: Did the MACC issue a notice asking for an upfront 'float security' payment?",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZEJKYWhQZ1pWcWthdjFRV3hkSWJDNGw2WTRvUUdDTmJxU1pVaWd3cVdvUjFXSnlBdEJodWU0elIzQV9Pem1Pb2JkcDd3ZHYzeFQwaWp1M2NRTF9LZk1yTHlkWlJQWG54d21YLXY4Q01WaVNBYTNGck92bUk4eWI0VDY3aGVrOTVQZUZwc1lILVdtaU9yZE9IUFZvUk56U0dHQXVNQkFxN0FNN01ZTzZ2MG5FRlJXQ0pnbkRJX3ZsWFlQYVZfX01OR0Jlc2N5VDZyOXhFNUs1MzUxeW1N?oc=5",
-     "published": "2026-12-17T03:48:00.000Z"
-    },
-    {
-     "title": "Consumers must not be affected by transaction fee",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOTFDUkQ2V0VVa2d6V2QxT2lmbTBzcEcwem01REhGeGtIWEtXVWpCZUZaMVYzdmhCUGVHR1RrWG1hdEtUamxyejltU2RZWWwtdGZsTFpqaUhQUDJoTkNkakdhbEp5d0NlMTE4dDNmRENxM0VtUkw2N0RWM3l6VFZZS3BnMkJmaFUwTWZ1SVF5WGdsSFpQZDEwSF9SRnk0ZUhMR0lmbjd3?oc=5",
-     "published": "2026-12-17T03:10:34.000Z"
-    },
-    {
-     "title": "Alleged drug syndicate mastermind Devid Udin lands in KLIA, say cops",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMF9sVUhvdTRYbU9OcXEzSTJUWlQ5bi1ObDJHRHZHMlFLanlaNDNSQllvR2UzMGFmeE50dEFlc0RlUGxoX3ZpaWN0aVdwd2tSNGdRM185OHRCalp3aHdBaXZaZ0dUb3hER0JiOE9PbVozUy1YTEN2X2hjWGZIZm8ydWtFMWZLV1JnS2EwUkhNQVAzSUptVzY3eEpHYTZkbnZ2Y0FIY3JrYXdUWDBSN2ptLUlKZ0xPazFY?oc=5",
-     "published": "2026-12-17T02:16:00.000Z"
-    },
-    {
-     "title": "Old ‘wolves’ refuse to retire",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNanU0S2NPRVRTalRkeVIyMnk4cElUeVRzLVJyMWh4Ri04cDdUVWo3THg5aTFib0JGUFVrd1AxZUlRSnRkVEpxVnhpX1NEaU15Q1VzTzBZN0xwT2RHNkJkNGFWZE5PQ2hVTzhQdXFPeXhqZUtLTy1aUmFMUTJhUHVOV0pB?oc=5",
-     "published": "2026-12-17T01:43:29.000Z"
-    },
-    {
-     "title": "Swimming: Xin Lin and Hoe Yean light up the pool with new records",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQXVUUU52cVpQQWxSUlQxOWFfRXo3aHk5SFVrUDB2dVk0Um9kTXJRUmdnNVhWa085cUR0Zk00ZGgzTW43T01QdklKQkk0OUVBRGY0MWNWNzBqaS1Nb21sWUxnbWdhZ3FGcHQ3aHB6aUF5S3BqY3Q2MjB6ZFM3bU9lNlFHNVdfRktZMWh1U3VZcjJac2hZMjZBNnRQMUU3c25GRVFDWExXTVozRHdG?oc=5",
-     "published": "2026-12-17T00:44:27.000Z"
-    }
-   ]
+   "feed": "",
+   "items": []
   }
  },
  "log": [
   "CNN: 8 items from https://lite.cnn.com/",
   "The Star: https://www.thestar.com.my/rss/News/Nation -> 404",
   "The Star: https://www.thestar.com.my/rss/News -> 404",
-  "The Star: 8 items from https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en"
+  "The Star: https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en -> 429",
+  "The Star: 0 items from nowhere"
  ]
 }
