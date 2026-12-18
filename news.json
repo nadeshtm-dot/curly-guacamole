@@ -1,57 +1,45 @@
 {
- "updated": "2026-12-18T02:01:15.234Z",
+ "updated": "2026-12-18T07:57:03.362Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
+     "title": "‘Cali weed’ is sold legally in the US, but illegally invading Europe",
+     "brief": "A huge influx of marijuana exported from the United States is causing chaos in Europe and beyond, putting millions into the coffers of organized crime, as gangs ship tons of high-quality cannabis grown and bought…",
+     "link": "https://www.cnn.com/2026/12/18/europe/american-marijuana-weed-europe-britain-intl",
+     "published": "2026-12-18T07:55:03.612Z"
+    },
+    {
+     "title": "Australian antisemitism inquiry finds no intelligence failures before Bondi massacre",
+     "brief": "A royal commission into antisemitism in Australia said in its final report there were no intelligence failures before the deadly 2025 shooting at a Hanukkah celebration, but that sweeping changes touching almost…",
+     "link": "https://www.cnn.com/2026/12/17/australia/australia-antisemitism-report-bondi-intl-hnk",
+     "published": "2026-12-17T12:00:00.000Z"
+    },
+    {
+     "title": "Philippine Vice President Sara Duterte is impeached and barred from running for president",
+     "brief": "",
+     "link": "https://www.cnn.com/2026/12/17/asia/philippines-sara-duterte-impeached-intl-hnk",
+     "published": "2026-12-17T12:00:00.000Z"
+    },
+    {
+     "title": "DC sues Trump admin to halt eleventh-hour push to approve president’s pet projects",
+     "brief": "The District of Columbia filed a lawsuit against the Trump administration Thursday evening to prevent an 11th hour vote by a federal commission on New Year’s Eve to “ram through” approval of the president’s pet…",
+     "link": "https://www.cnn.com/2026/12/17/politics/dc-sues-trump-construction-projects",
+     "published": "2026-12-17T12:00:00.000Z"
+    },
+    {
+     "title": "Court rules Texas Tech QB is eligible, clearing the path for him to start playoff game on Saturday",
+     "brief": "In a season that started in the courts about a quarterback, a court now has had the final say about a quarterback for Texas Tech.",
+     "link": "https://www.cnn.com/2026/12/17/sport/thomas-castellanos-ruled-eligible-cfp",
+     "published": "2026-12-17T12:00:00.000Z"
+    },
+    {
      "title": "Elizabeth Holmes says she should be released from prison, alleges prosecutors concealed evidence",
      "brief": "Imprisoned former Theranos CEO Elizabeth Holmes says she should be freed and her conviction vacated because prosecutors concealed evidence that would have helped her prove her innocence, according to newly filed…",
      "link": "https://www.cnn.com/2026/12/17/us/elizabeth-holmes-prosecutors-evidence-motion",
      "published": "2026-12-17T12:00:00.000Z"
-    },
-    {
-     "title": "FDA approves combination GLP-1 drug, offering a new option for weight loss",
-     "brief": "A first-of-its-kind GLP-1 drug for weight loss received approval from the US Food and Drug Administration on Thursday, a new addition to the class of blockbuster medications – and one that may carry lower prices for…",
-     "link": "https://www.cnn.com/2026/12/17/health/fda-approve-new-glp1-glemway",
-     "published": "2026-12-17T12:00:00.000Z"
-    },
-    {
-     "title": "Former Marine accused of training Chinese military pilots has been extradited to the US",
-     "brief": "A former US Marine accused of training Chinese military pilots has been extradited to face charges in the United States, ending his family’s yearslong fight to keep him in Australia.",
-     "link": "https://www.cnn.com/2026/12/17/australia/daniel-duggan-us-marine-china-australia-extradited-intl-hnk",
-     "published": "2026-12-17T12:00:00.000Z"
-    },
-    {
-     "title": "High-level military planning is underway for a potential US operation in Cuba, sources say",
-     "brief": "",
-     "link": "https://www.cnn.com/2026/12/17/politics/cuba-military-planning-potential-us-operation",
-     "published": "2026-12-17T12:00:00.000Z"
-    },
-    {
-     "title": "Ted Cruz blocks WNBA championship team resolution in unusual move to jab at Adam Schiff",
-     "brief": "Republican Sen. Ted Cruz stood up on the Senate floor on Thursday with an unusual objection — opposing a resolution to honor the 2026 WNBA Champions, the Golden State Valkyries.",
-     "link": "https://www.cnn.com/2026/12/17/politics/ted-cruz-blocks-golden-state-valkyries-resolution-adam-schiff",
-     "published": "2026-12-17T12:00:00.000Z"
-    },
-    {
-     "title": "For the first time ever, a Florida chimp got a lifesaving pacemaker",
-     "brief": "Roger, a 35-year-old chimp who lives at a sanctuary in Florida, has become the first chimpanzee to receive a pacemaker.",
-     "link": "https://www.cnn.com/2026/12/17/health/first-chimp-pacemaker-roger",
-     "published": "2026-12-17T12:00:00.000Z"
-    },
-    {
-     "title": "FedEx pilots tell investigators they couldn’t stop plane from ‘sliding’ off runway in Miami, snarling holiday travel",
-     "brief": "A FedEx jet that careened off a runway in Miami the night before Thanksgiving was landing on a wet surface that had not yet been grooved to help the plane stop and no notice to pilots had been issued, the National…",
-     "link": "https://www.cnn.com/2026/12/17/us/ntsb-miami-fedex-runway",
-     "published": "2026-12-17T12:00:00.000Z"
-    },
-    {
-     "title": "15-year-old suspect charged in connection with Jacky Liang attack can be released from custody, judge rules",
-     "brief": "The 15-year-old girl charged in connection with Jacky Liang’s fatal beating in the New York City subway will be released from custody and can go home with her mother while her case plays out in Family Court, a judge…",
-     "link": "https://www.cnn.com/2026/12/16/us/charges-three-suspects-jacky-liang-hnk",
-     "published": "2026-12-16T12:00:00.000Z"
     }
    ]
   },
@@ -62,56 +50,56 @@
     {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObmZfaEtQR2VtMWtTTFBYb0NnRU9aUUpFWmpGVFJlN3JfS1UxUTBRR2lJNl90ck1KRlB4Uy1BanByaEFqbzc5UVdzcVYxQ2N6Nk1ITm5wbG1yQ0FtZWtmNS1DQWNaOWJuY0tfOFZ2QjU3S0lCWkJCQU9TakNxSDNBQ2ItLWZMZlp2anNWMVA0UTRVbnFG?oc=5",
-     "published": "2026-12-18T00:54:01.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vb2lyY2N1ckhXb1hHZkxNXzdWdm1uRXA3QnhtMnBJYWI1QjlDNEllMmlSN2hobGxnRG42V3RqNmhySjFrNlZhOE1XdDI0WXVHSy1uakdtb0ZkSzdEbXdZTWh2ZTRkWGs?oc=5",
+     "published": "2026-12-18T06:10:35.000Z"
     },
     {
-     "title": "QuickCheck: Is it dangerous to shower during a thunderstorm?",
+     "title": "Justin Timberlake says it's unfair to blame his song for Britney Spears' mental health decline",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVUI1alFyUmMtc01tQmF1VjgxMzNzN0VGaE9kd1NhTkFMQVRNV1g4eV9PdXVnVGlIRk5PVVlCN0NxcVNoemRmUlp5dzNZUmJwcFRNTXJKcHV2M0VPYUM0UFJ0YnJ2UFIxTEY5dHozTWVXLVg1LUVtY1Q3b3RjSi1Edjd1Um4ya1NkSFYyTGt2ZU1CLUwxWndCeW1iUFBFSkNQNDNDWmRnaHlfOEhMSHdpa05Ldw?oc=5",
-     "published": "2026-12-18T00:00:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTFJnT05OUWFYcGNQUGNwQjI0TUZ0bnExVVE3cDcydmhDRXFQZHgxNG5QQ1UtSUtxd294SThHS1VCRW96MmQ0UkJ3b3Y0OGhmc3JkQ2g2cnpOd01KTTI5aUpLdWhHWGgtUTJubmJka2NQVGIxczZTNmVuc1RBek5hQnotdXhtN3dIbFZ0TkRub2xPZWhRQWtRdEdyQXc3Q1ViNVBDWm5NYkxFdFVLR0gxR2FSM0F6TTctazZTTk5ranNPQW41bWZCczFVaHNNcFBic3VuREF3NFVRWVg4cTQ5ZHlZcGtYNlVYb3AwOEpVbnc2UQ?oc=5",
+     "published": "2026-12-18T06:00:00.000Z"
     },
     {
-     "title": "Do you know ... about what to do when hit by an uninsured vehicle?",
+     "title": "Authors",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTDRlTm1nVk13SFZ4THlNeE00Qnc2eEJvdHZCbXpsd2t3VVFnVUkzWlNPYlAxYlpfYk0yUXYwRkkwUHdHX0ZkZ1poMF9TbHNuZWxTUTZheDBRRVU3ZjQzTk11TTJEeER4UEUyVmhKMzB6bEdOLWMwSUo4UVdMQU1Sbk1kZE9EcGZaOW5qd2JUc0hXbTZVYVBQLWwxYll4TGg4UGJWYnk0cERENDQ4dlBWRy1ibw?oc=5",
-     "published": "2026-12-17T23:56:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5INmI0SEF4NkdJakRNUW9JYVJXellBUW05YXhJTW5DY01JT3JJUTBBdE1UZFlfV2YxY01TeXBoS1dJV3pYVjJqUTVVV0FQRkRuZlhtRmJoZkE1UW5Mb2c?oc=5",
+     "published": "2026-12-18T04:38:25.000Z"
     },
     {
-     "title": "Learning to make room for urban wildlife at Elmina",
+     "title": "Israeli spyware firm used AI to hack WeChat users, report says",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONXY2UTJnbGNrQmJwSzljRzY3NnlYaU0xWEg3bVViRUMzUW1qNnBRdEhoZGlpVUFDekhDR0NTdUFEWF82Z0gxbFl2SXRFMV8xSHhnOS1QSjRqaEVPRjV4OG5KX0lXMXVNRE5pQVZIY05PZGV4Q1lsbUFRRWR2MjVDcm1PdDBaS2dNRG11WWNfcjNlWkhSUmpFRWZFYThMTjRvS1MzNUkyN3Y?oc=5",
-     "published": "2026-12-17T23:55:55.000Z"
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZE9qc2lBRHZ3ZVE1Q3pPbXM5QWk0RXFjR2ZHSzFCRDJCbW95ajlQRUo1b0Jid2xrOW1QZEJZZUsydHFOazRraWY1QWNXU0tLWUNsNUZnanREaU1FV1N4di0yZkNqMDBhV2JvOTNzQU1jajBxRU1WVk9QcUpCelNCLVd1eWhCd1VuT2FsM0t1Z2dXbXo4TWk2aUtkaDNmWmlTRHBBUlFxbE42azJCSjI5QkNxUnY?oc=5",
+     "published": "2026-12-18T04:30:00.000Z"
     },
     {
-     "title": "U.S. dollar ticks down",
+     "title": "Korean singer Rain to perform in Myanmar on New Year's Eve",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xWkV5MVZ0bXlnYVpjVHpSVHB2SGhYZ0REM2l6c2tSb3BCVFJJZEwyZl9XM0JROFllMmlMMUgxRDhpNU1MLWRHY2R0TzRwbFNmU1BLSnpvSVJQZ2lERWtUYUlSYjNyYXlaWVB2TTdsOTQwZm16Zkx3eQ?oc=5",
-     "published": "2026-12-17T20:05:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObjJ0cEdWY0RlU3ZpWW1NRElSWklQdFY4YkZBMUEyeWFRR1g3ZUFOUFExRENZOFNNd2tsa2UzWW9tWHlhNHBjVEMyUVc3LU1xUmdjMklwa1BTdUtGSWd5UEJtem5yTWVUa25HT0VqdnRjbmVDaDNlV2htclRINXdPeGlzMDRQaHBSZnVRcUVTd1o0RTEta1d5TmlNTVBqQnZzTGdzNGJ0eUI4ZmZtUV9scktGbEpwZWRjTTFfRnNoM2g?oc=5",
+     "published": "2026-12-18T04:02:00.000Z"
     },
     {
-     "title": "2027 SEA Games not just about winning medals, but also inspiring youth to take up sports, says Anwar",
+     "title": "Study: Gamers may have better skills for crossing roads and driving",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMW1FTTJNeTFqc2Qyakh6endnV0FwamJ3SnhXUEttb3FQb3ZkeS1HOXdpT2k5bURtc2ViVTZiQUpKaDFfRkdXNGRzcUpLUlZZZHVWVVBEcWd4eEdHX3V6dDFBUF9uZG53LVdLYWw4cjJ1V2FnYXowcGxjTlZ4QVF1UkVnTWQtb1hyVjBpNXBkU09oRWtpV2tVLTZFakpLS3Y4dUNCMTZ0ZjFUSUxXSEtpTllkMFFTc3NlbGQ3c1lpX3Joc3JWU3JSQTc0VjNPcmM4X0MxMmw4VU8xWE1NaVotOFBR?oc=5",
-     "published": "2026-12-17T15:00:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeW9tQWJ4cGRTdXowbURRRTF1ZUlfNkU4eURmbFM4STNQdURpa2tOZnhHMnBZODJfdUZsQmZETTE3QUxVY0hrMi1BM0Q3bDMtbXFzTTdZdkZvMjZsdlpueld3MVlnUHdUa0FOU1RXTjFBRUlGNTd2cko5Wkw1S0FNUGJ0S1hsQ0daMWlad0NPdHNkcjhfOThMZzZab0NTdGx6emNpWnFieFdVV1VjeVllYk0zRUdSWWRNVkE?oc=5",
+     "published": "2026-12-18T03:00:00.000Z"
     },
     {
-     "title": "No immediate threat to unity government’s stability, says Anwar",
+     "title": "Iconic 150-year-old cafe in Vienna reopens with a new look",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMUNicWRnTnBkc1FTMmFzRVdzR2J0U2RRV3EwbHlLZUItVGEtS3RUMmNyNnBtU25UQnM2aGF3cWlIWTFBWEdIZGd3UVhKajdHeGk1eWs1YlJ1S3Q4X3Zob2oxdF81dllDZjVEeTQ3V21xYmE3YlVkVVZibVp2SGJyS0ZXX2R6MUd2YjFGN2RXVjNDTmpGVG1MMUY4ZXZjX0t0bVJGbDZ4QzBrUjdfbDNqWQ?oc=5",
-     "published": "2026-12-17T14:24:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3M4b1JZcGhjbUxiTFg2dzhTSTIwOHlTaXpNYXpyN205QldBOXZSRjRjYnBReDZFVDQzMVVfWnBTVWZVRkk0NDNpclB5UlZ5dWRDZnlGR2luaG9sWDFxNEJNc25pcl9wVzk5LXo4RkhrUkROV1dyWHc2c0FmUzV4bDdPUHFXVWZCVVd0UElZeXNZWnZFN0ZubzItMWg4UUVSeEFuaElBMFY1RFVVd01ScE5Edw?oc=5",
+     "published": "2026-12-18T03:00:00.000Z"
     },
     {
-     "title": "Golan Heights shelling: MalBatt troops safe, ordered to raise alertness, says Chief of Defence Forces",
+     "title": "Malaysia stands in solidarity with Syria, Nepal after Israel's attack on Nepali peacekeepers",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWE90eUN3RklvNGdLU2hka2d3RHpqdkZqaE1MSDJMQk1zNjR4TDdWbU5UbTNHQnUyclpxdW1iQjJ4RE9Ic2ZtcnFzakJBMlRmUmRySjk0TENvM0VkZGJTOGNZOTE0MEJWeDgyN1RtWG5BQU5vUjA3eUdudGNVdkZ0dVFYcE9oSVl3R29yUm5sWms2SDlwdnQtamU4OElndWZ1RjVydWM1Q3RLa1loc3VxelZZSWp6QWtGUW50QTFVV0w5bEYtUDFHcWxTTjVUbUdRZzhOeDEzbFBNTzZJQkRNMUNR?oc=5",
-     "published": "2026-12-17T13:41:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYTdIUmRPWVNKSUpvU0lPX1hoWWIxck5DRi1pYm4zU3FZUUFoNmc0em8xVjVYdXdicU9iS3VtS0NYMkRySjhKU1NEU19EY2d3dUcwUFdTZkhMM0FwaW9WcS10N2R0ZHRUa1puNkpsTFJscFpFWFhnZFRQdTZBMFAzY1ZkTVZLNkJ6amRGOW9LMTZQbEVNcDRiNUc2dnpFbVowTnh4Rmk5Y3ltZ2JiczFjTlFBa01ib3R1TUoxbmZjaC1udjZKNjNNR0NGTWZFSmk1MnAtNDBBRDA1UWc?oc=5",
+     "published": "2026-12-18T02:04:00.000Z"
     }
    ]
   }
  },
  "log": [
-  "CNN: 8 items from https://lite.cnn.com/",
+  "CNN: 6 items from https://lite.cnn.com/",
   "The Star: https://www.thestar.com.my/rss/News/Nation -> 404",
   "The Star: https://www.thestar.com.my/rss/News -> 404",
   "The Star: 8 items from https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en"
