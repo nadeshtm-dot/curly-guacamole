@@ -1,44 +1,50 @@
 {
- "updated": "2026-12-18T07:57:03.362Z",
+ "updated": "2026-12-18T14:50:38.637Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "‘Cali weed’ is sold legally in the US, but illegally invading Europe",
+     "title": "Mourners hold funeral for Jacky Liang, dedicated father and hardworking Brooklyn chef killed in subway attack",
+     "brief": "Mourners are gathering Friday morning at a Brooklyn funeral home to honor the memory of Liang Jie Cai , known to loved ones as “Jacky,” two weeks after the 42-year-old father and Chinese chef died after a violent…",
+     "link": "https://www.cnn.com/2026/12/18/us/jacky-liang-new-york-funeral",
+     "published": "2026-12-18T14:50:38.916Z"
+    },
+    {
+     "title": "The Senate’s grueling Lutnick hearing missed a crucial truth about the AI market",
+     "brief": "Wielding a sledgehammer, Rep.",
+     "link": "https://www.cnn.com/2026/12/18/economy/lutnick-ai-chips-export-controls",
+     "published": "2026-12-18T14:49:38.960Z"
+    },
+    {
+     "title": "High-strength ‘Cali weed’ is flooding into Europe",
      "brief": "A huge influx of marijuana exported from the United States is causing chaos in Europe and beyond, putting millions into the coffers of organized crime, as gangs ship tons of high-quality cannabis grown and bought…",
      "link": "https://www.cnn.com/2026/12/18/europe/american-marijuana-weed-europe-britain-intl",
-     "published": "2026-12-18T07:55:03.612Z"
+     "published": "2026-12-18T14:48:38.943Z"
     },
     {
-     "title": "Australian antisemitism inquiry finds no intelligence failures before Bondi massacre",
-     "brief": "A royal commission into antisemitism in Australia said in its final report there were no intelligence failures before the deadly 2025 shooting at a Hanukkah celebration, but that sweeping changes touching almost…",
-     "link": "https://www.cnn.com/2026/12/17/australia/australia-antisemitism-report-bondi-intl-hnk",
-     "published": "2026-12-17T12:00:00.000Z"
+     "title": "Trump’s Gaza team employed a new talking point in the Oval Office: Hillary Clinton",
+     "brief": "Inside the Oval Office, President Donald Trump’s closest Middle East advisers were briefing him in recent weeks on their push to advance a peace process in Gaza when an unexpected name came up: Hillary Clinton.",
+     "link": "https://www.cnn.com/2026/12/18/politics/trump-gaza-team-oval-office-hillary-clinton",
+     "published": "2026-12-18T14:47:38.956Z"
     },
     {
-     "title": "Philippine Vice President Sara Duterte is impeached and barred from running for president",
-     "brief": "",
-     "link": "https://www.cnn.com/2026/12/17/asia/philippines-sara-duterte-impeached-intl-hnk",
-     "published": "2026-12-17T12:00:00.000Z"
+     "title": "A meteoric rise, a secretive supply chain and months of unanswered questions: What documents reveal about the Nvidia scandal",
+     "brief": "A trail of court filings, government records and sworn testimony reveals how an alleged multibillion-dollar scheme to divert Nvidia-powered servers to China unfolded, and how a little-known Singaporean company became…",
+     "link": "https://www.cnn.com/2026/12/18/politics/nvidia-investigations-documents-timeline",
+     "published": "2026-12-18T14:45:38.954Z"
     },
     {
-     "title": "DC sues Trump admin to halt eleventh-hour push to approve president’s pet projects",
-     "brief": "The District of Columbia filed a lawsuit against the Trump administration Thursday evening to prevent an 11th hour vote by a federal commission on New Year’s Eve to “ram through” approval of the president’s pet…",
-     "link": "https://www.cnn.com/2026/12/17/politics/dc-sues-trump-construction-projects",
-     "published": "2026-12-17T12:00:00.000Z"
+     "title": "Why white extremists are hung up on saying ‘Europa’",
+     "brief": "Before a 19-year-old shooter attacked a Milwaukee mosque last Friday, killing one person and injuring another, he published a racist screed about the threat that Muslims, Jews and others supposedly pose to white society.",
+     "link": "https://www.cnn.com/2026/12/18/us/word-of-week-europa-white-extremists-cec",
+     "published": "2026-12-18T14:44:38.951Z"
     },
     {
-     "title": "Court rules Texas Tech QB is eligible, clearing the path for him to start playoff game on Saturday",
-     "brief": "In a season that started in the courts about a quarterback, a court now has had the final say about a quarterback for Texas Tech.",
-     "link": "https://www.cnn.com/2026/12/17/sport/thomas-castellanos-ruled-eligible-cfp",
-     "published": "2026-12-17T12:00:00.000Z"
-    },
-    {
-     "title": "Elizabeth Holmes says she should be released from prison, alleges prosecutors concealed evidence",
-     "brief": "Imprisoned former Theranos CEO Elizabeth Holmes says she should be freed and her conviction vacated because prosecutors concealed evidence that would have helped her prove her innocence, according to newly filed…",
-     "link": "https://www.cnn.com/2026/12/17/us/elizabeth-holmes-prosecutors-evidence-motion",
+     "title": "Britain’s medieval House of Lords to be replaced with an elected senate – but King Charles has some questions",
+     "brief": "British Prime Minister Andy Burnham announced plans on Thursday to replace the House of Lords, the 700-year-old upper chamber of the United Kingdom’s parliament, with an elected senate.",
+     "link": "https://www.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl",
      "published": "2026-12-17T12:00:00.000Z"
     }
    ]
@@ -50,8 +56,38 @@
     {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vb2lyY2N1ckhXb1hHZkxNXzdWdm1uRXA3QnhtMnBJYWI1QjlDNEllMmlSN2hobGxnRG42V3RqNmhySjFrNlZhOE1XdDI0WXVHSy1uakdtb0ZkSzdEbXdZTWh2ZTRkWGs?oc=5",
-     "published": "2026-12-18T06:10:35.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNRkt6RzdGQW9tYTFjZmRxMG9zRTJ1aGlQV1ctVnpfalZmLWFSdEEtQlBSVjd0TGdCSUU4RmRlaVRVUGVFdTJhSHBDZmw5c1dpSUh6MnFqMWZGbkQ5a3NZQ1dNQ0RmaUU?oc=5",
+     "published": "2026-12-18T13:06:24.000Z"
+    },
+    {
+     "title": "Heart And Soul: The privilege of beauty",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWFNSMkRObGVJWXpXUF9FOUhuZldVWXVFekpzc0VSWXc1NFdpY3BTc240bTRaWjdvUTBQaThjS0NlaC0telFMUVNMaUEzTk1sZnJVT2JjMkcwTVBubWMycDA1UVhvTmcxVXRxeHYtQkhpa1hLcWFCeUhsb2dVN3FUYS1DU0lrUXdWYVcyRllvWWFFRTA4RklIOQ?oc=5",
+     "published": "2026-12-18T10:00:00.000Z"
+    },
+    {
+     "title": "SLVEST-C18 (021518), SLVEST-C18: CW SOLARVEST HOLDINGS BERHAD (RHB) - Market Watch",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxOE1GTnpzZjlJQmgxRmpnaGlNY2t0Yk9jS09JYXBZdUYxcVFIZEx3cmZQYWtHZGllUGpub0ZqNzZ2aEJfbUx5MjVhcnBPN0ZHLVhIZjJSekg2TWppeG9ZOGp0OTYwR1dzSG05NEpZd3h6dllFamhMa2xMVzlQOE0?oc=5",
+     "published": "2026-12-18T08:38:00.000Z"
+    },
+    {
+     "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUDRnci14bDhfYXo2bWdSaWlneEhfWlY3VXVmU2JPRWM4dWFMR1RBYjgwa1VuWE41Qk8yVlZTaVh4NW5hWlEyMWFUYVo3ZGxxem9zSFFqUnp1ek9PVTZIa2IyNk1JYWNpUERrQ2NILV9TWnJnVHZTZTR6My12VUJHRTcwZGN6NzdpenJjaGRxWlBDdXY4em1ISzdoa2RnWkdLWXFSTVlNbkthRTNaOV80?oc=5",
+     "published": "2026-12-18T07:47:00.000Z"
+    },
+    {
+     "title": "Squash: Malaysia led by Sivasangari roar into worlds final, face Egypt next",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbmcwck5VU195OV9UX1QwMFdacEs1UDFPTVZId1BpaWZvbkJraFJ4a0lyNnZEeWxlUUJuNjRQU1BERDQ4UkY0SThkbk8tWnpCb3h0UnM3c2U0VUxuX1BJT094T3V3cXV4VUF6VDMwMG1BSmVRYTVsTDEzTWIyQmFPbUR5YlNOcmJPaGlIaUFtNHk1WHM5ZXRsQ2JMYnphMXBrT1k4R1kwSFFCTi15bFZHbUFPVERZUGoyUXljdQ?oc=5",
+     "published": "2026-12-18T06:46:00.000Z"
+    },
+    {
+     "title": "One dead, 579 evacuated as floods hit Indonesia's West Sumatra",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT1pka09PMElvdHZBbk11WjlJbEx4MFgweW9pajNWeHd2TVNTbHo2TlZEVDhSRVo4RjFPOE04SGlraWpQazhKZGp2V2gtMkZMdUY3cTJnNmRNWThkSlh6U3NWOUZuREhqMDJORGVPZWdBTndhQlBObUFyU09ROHVqcFN2RG01T21sWUdkV0xQdWo1MThITUh0VlVNU1dVYjBFWWFEcTBBcW1TSWJBWXVQalQ0SlNNN0EwTGd4SVlzSS1yMVdY?oc=5",
+     "published": "2026-12-18T06:09:00.000Z"
     },
     {
      "title": "Justin Timberlake says it's unfair to blame his song for Britney Spears' mental health decline",
@@ -64,42 +100,12 @@
      "brief": "",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5INmI0SEF4NkdJakRNUW9JYVJXellBUW05YXhJTW5DY01JT3JJUTBBdE1UZFlfV2YxY01TeXBoS1dJV3pYVjJqUTVVV0FQRkRuZlhtRmJoZkE1UW5Mb2c?oc=5",
      "published": "2026-12-18T04:38:25.000Z"
-    },
-    {
-     "title": "Israeli spyware firm used AI to hack WeChat users, report says",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZE9qc2lBRHZ3ZVE1Q3pPbXM5QWk0RXFjR2ZHSzFCRDJCbW95ajlQRUo1b0Jid2xrOW1QZEJZZUsydHFOazRraWY1QWNXU0tLWUNsNUZnanREaU1FV1N4di0yZkNqMDBhV2JvOTNzQU1jajBxRU1WVk9QcUpCelNCLVd1eWhCd1VuT2FsM0t1Z2dXbXo4TWk2aUtkaDNmWmlTRHBBUlFxbE42azJCSjI5QkNxUnY?oc=5",
-     "published": "2026-12-18T04:30:00.000Z"
-    },
-    {
-     "title": "Korean singer Rain to perform in Myanmar on New Year's Eve",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObjJ0cEdWY0RlU3ZpWW1NRElSWklQdFY4YkZBMUEyeWFRR1g3ZUFOUFExRENZOFNNd2tsa2UzWW9tWHlhNHBjVEMyUVc3LU1xUmdjMklwa1BTdUtGSWd5UEJtem5yTWVUa25HT0VqdnRjbmVDaDNlV2htclRINXdPeGlzMDRQaHBSZnVRcUVTd1o0RTEta1d5TmlNTVBqQnZzTGdzNGJ0eUI4ZmZtUV9scktGbEpwZWRjTTFfRnNoM2g?oc=5",
-     "published": "2026-12-18T04:02:00.000Z"
-    },
-    {
-     "title": "Study: Gamers may have better skills for crossing roads and driving",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeW9tQWJ4cGRTdXowbURRRTF1ZUlfNkU4eURmbFM4STNQdURpa2tOZnhHMnBZODJfdUZsQmZETTE3QUxVY0hrMi1BM0Q3bDMtbXFzTTdZdkZvMjZsdlpueld3MVlnUHdUa0FOU1RXTjFBRUlGNTd2cko5Wkw1S0FNUGJ0S1hsQ0daMWlad0NPdHNkcjhfOThMZzZab0NTdGx6emNpWnFieFdVV1VjeVllYk0zRUdSWWRNVkE?oc=5",
-     "published": "2026-12-18T03:00:00.000Z"
-    },
-    {
-     "title": "Iconic 150-year-old cafe in Vienna reopens with a new look",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3M4b1JZcGhjbUxiTFg2dzhTSTIwOHlTaXpNYXpyN205QldBOXZSRjRjYnBReDZFVDQzMVVfWnBTVWZVRkk0NDNpclB5UlZ5dWRDZnlGR2luaG9sWDFxNEJNc25pcl9wVzk5LXo4RkhrUkROV1dyWHc2c0FmUzV4bDdPUHFXVWZCVVd0UElZeXNZWnZFN0ZubzItMWg4UUVSeEFuaElBMFY1RFVVd01ScE5Edw?oc=5",
-     "published": "2026-12-18T03:00:00.000Z"
-    },
-    {
-     "title": "Malaysia stands in solidarity with Syria, Nepal after Israel's attack on Nepali peacekeepers",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYTdIUmRPWVNKSUpvU0lPX1hoWWIxck5DRi1pYm4zU3FZUUFoNmc0em8xVjVYdXdicU9iS3VtS0NYMkRySjhKU1NEU19EY2d3dUcwUFdTZkhMM0FwaW9WcS10N2R0ZHRUa1puNkpsTFJscFpFWFhnZFRQdTZBMFAzY1ZkTVZLNkJ6amRGOW9LMTZQbEVNcDRiNUc2dnpFbVowTnh4Rmk5Y3ltZ2JiczFjTlFBa01ib3R1TUoxbmZjaC1udjZKNjNNR0NGTWZFSmk1MnAtNDBBRDA1UWc?oc=5",
-     "published": "2026-12-18T02:04:00.000Z"
     }
    ]
   }
  },
  "log": [
-  "CNN: 6 items from https://lite.cnn.com/",
+  "CNN: 7 items from https://lite.cnn.com/",
   "The Star: https://www.thestar.com.my/rss/News/Nation -> 404",
   "The Star: https://www.thestar.com.my/rss/News -> 404",
   "The Star: 8 items from https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en"
