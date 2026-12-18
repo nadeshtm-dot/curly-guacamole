@@ -1,50 +1,50 @@
 {
- "updated": "2026-12-18T14:50:38.637Z",
+ "updated": "2026-12-18T19:37:12.970Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Mourners hold funeral for Jacky Liang, dedicated father and hardworking Brooklyn chef killed in subway attack",
-     "brief": "Mourners are gathering Friday morning at a Brooklyn funeral home to honor the memory of Liang Jie Cai , known to loved ones as “Jacky,” two weeks after the 42-year-old father and Chinese chef died after a violent…",
+     "title": "UK PM’s plan to scrap the House of Lords faces unusual palace response. What comes next?",
+     "brief": "In the hours since British Prime Minister Andy Burnham announced plans to replace the 700-year-old House of Lords with an elected senate, questions have been swirling about what the decision would mean and whether…",
+     "link": "https://www.cnn.com/2026/12/18/uk/house-of-lords-andy-burnham-palace-king-charles-response-intl",
+     "published": "2026-12-18T19:37:13.209Z"
+    },
+    {
+     "title": "Indiana appeals court overturns Richard Allen’s 130-year sentence in Delphi teen murders",
+     "brief": "An appeals court has overturned the murder convictions and ordered a new trial for Richard Allen who was sentenced to 130 years in prison for killing two teenage girls in the small Indiana community of Delphi.",
+     "link": "https://www.cnn.com/2026/12/18/us/delphi-murder-convictions-overturned",
+     "published": "2026-12-18T19:35:13.213Z"
+    },
+    {
+     "title": "Mourners say goodbye to Jacky Liang, dedicated father and chef killed in New York City subway attack",
+     "brief": "One by one, mourners at a Brooklyn funeral home bowed from the waist three times before the open casket of Liang Jie Cai , known to loved ones as “Jacky,” in a final farewell Friday.",
      "link": "https://www.cnn.com/2026/12/18/us/jacky-liang-new-york-funeral",
-     "published": "2026-12-18T14:50:38.916Z"
+     "published": "2026-12-18T19:33:13.226Z"
     },
     {
-     "title": "The Senate’s grueling Lutnick hearing missed a crucial truth about the AI market",
-     "brief": "Wielding a sledgehammer, Rep.",
-     "link": "https://www.cnn.com/2026/12/18/economy/lutnick-ai-chips-export-controls",
-     "published": "2026-12-18T14:49:38.960Z"
+     "title": "Judge strikes down Trump policy to hold ICE detainees in Guantanamo",
+     "brief": "A federal judge on Friday said the Trump administration could not use Naval Station Guantanamo Bay in Cuba to hold ICE detainees.",
+     "link": "https://www.cnn.com/2026/12/18/politics/judge-trump-cant-use-gitmo-detention-migrants-removal",
+     "published": "2026-12-18T19:32:13.221Z"
     },
     {
-     "title": "High-strength ‘Cali weed’ is flooding into Europe",
-     "brief": "A huge influx of marijuana exported from the United States is causing chaos in Europe and beyond, putting millions into the coffers of organized crime, as gangs ship tons of high-quality cannabis grown and bought…",
-     "link": "https://www.cnn.com/2026/12/18/europe/american-marijuana-weed-europe-britain-intl",
-     "published": "2026-12-18T14:48:38.943Z"
+     "title": "DC sues Trump admin to halt eleventh-hour push to approve president’s pet projects",
+     "brief": "The District of Columbia filed a lawsuit against the Trump administration Thursday evening to prevent an 11th hour vote by a federal commission on New Year’s Eve to “ram through” approval of the president’s pet…",
+     "link": "https://www.cnn.com/2026/12/17/politics/dc-sues-trump-construction-projects",
+     "published": "2026-12-17T12:00:00.000Z"
     },
     {
-     "title": "Trump’s Gaza team employed a new talking point in the Oval Office: Hillary Clinton",
-     "brief": "Inside the Oval Office, President Donald Trump’s closest Middle East advisers were briefing him in recent weeks on their push to advance a peace process in Gaza when an unexpected name came up: Hillary Clinton.",
-     "link": "https://www.cnn.com/2026/12/18/politics/trump-gaza-team-oval-office-hillary-clinton",
-     "published": "2026-12-18T14:47:38.956Z"
+     "title": "Before the superhero movie boom, Patrick Stewart made Professor X one of a kind",
+     "brief": "Already beleaguered by a swath of negative reviews , the superhero-filled “Avengers: Doomsday,” out this week, is also for better or worse the swansong for one of Hollywood’s preeminent superheroes: Sir Patrick…",
+     "link": "https://www.cnn.com/2026/12/17/entertainment/patrick-stewart-professor-x-avengers-doomsday",
+     "published": "2026-12-17T12:00:00.000Z"
     },
     {
-     "title": "A meteoric rise, a secretive supply chain and months of unanswered questions: What documents reveal about the Nvidia scandal",
-     "brief": "A trail of court filings, government records and sworn testimony reveals how an alleged multibillion-dollar scheme to divert Nvidia-powered servers to China unfolded, and how a little-known Singaporean company became…",
-     "link": "https://www.cnn.com/2026/12/18/politics/nvidia-investigations-documents-timeline",
-     "published": "2026-12-18T14:45:38.954Z"
-    },
-    {
-     "title": "Why white extremists are hung up on saying ‘Europa’",
-     "brief": "Before a 19-year-old shooter attacked a Milwaukee mosque last Friday, killing one person and injuring another, he published a racist screed about the threat that Muslims, Jews and others supposedly pose to white society.",
-     "link": "https://www.cnn.com/2026/12/18/us/word-of-week-europa-white-extremists-cec",
-     "published": "2026-12-18T14:44:38.951Z"
-    },
-    {
-     "title": "Britain’s medieval House of Lords to be replaced with an elected senate – but King Charles has some questions",
-     "brief": "British Prime Minister Andy Burnham announced plans on Thursday to replace the House of Lords, the 700-year-old upper chamber of the United Kingdom’s parliament, with an elected senate.",
-     "link": "https://www.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl",
+     "title": "High-level military planning is underway for a potential US operation in Cuba, sources say",
+     "brief": "",
+     "link": "https://www.cnn.com/2026/12/17/politics/cuba-military-planning-potential-us-operation",
      "published": "2026-12-17T12:00:00.000Z"
     }
    ]
@@ -56,8 +56,38 @@
     {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNRkt6RzdGQW9tYTFjZmRxMG9zRTJ1aGlQV1ctVnpfalZmLWFSdEEtQlBSVjd0TGdCSUU4RmRlaVRVUGVFdTJhSHBDZmw5c1dpSUh6MnFqMWZGbkQ5a3NZQ1dNQ0RmaUU?oc=5",
-     "published": "2026-12-18T13:06:24.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQRUlxa09jRUNISHBLbWdnMzVRSXFha1Rxa1h4SVlwX3dudnNRMVVTc1A0VHRFUkxnVzZmeVVmcEptT1k0SWJDaldkZ0U2andqcklyVzBjMnBiNjFZczZ2VjFJbW9RZE0?oc=5",
+     "published": "2026-12-18T17:06:55.000Z"
+    },
+    {
+     "title": "Floods expected to hit Kuantan, Pekan, Rompin Dec 19-21",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjVXUXZsN0xLN0Q5N0xuZTVWa3dldFh2eWpfTmlwZzM0TXQ1c2l2eW9zdFRfUFpTdUtXOUJHVHJYRU1uWTB0elN2bS0wdDZ3ekFBR3RZZUVNamhYYWY4cmdEV05GSzZBMXRjbnNjdm1Xb1FnTkxaTFVjZ2pjQ0NqLUVBeUl2NUN2Q3NBUDktRlN4NlFMaWViSUw1MnlJTGowNFFMdDZYTWI?oc=5",
+     "published": "2026-12-18T12:02:00.000Z"
+    },
+    {
+     "title": "After dropping Megaspeed, data centre in Malaysia cuts another tenant",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVTZBSkJJV3phY0NDU2ItbzJib1Y4SkVEZVVGVE1oUTl3Q0dLZTU4S013cWdISkNXVS1Qc1g2clVxd05ZRjRPMHZSd21QUEdxX0hrV1NnSlZzay1EYUplTVhPcnVEQ2pPVUJFd3RjODJFQi1UdHN0em1XeENNZGhuVEo2UllET2ZyYTRkbV82Qk9acFZVM3g0cVFQYUNsMlhKbnp4TlVMaUJtb1BrRTR2TVNPMDJBd25aRnc?oc=5",
+     "published": "2026-12-18T11:45:00.000Z"
+    },
+    {
+     "title": "Authors",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9memplam1MS3I1QzJ0Zjl3OWpKTGRCWi1jZnRoeTBhVnBzbXBSSjJDdlFDbFNVN0RaSmNjVVRoWVdvNTZxUUFobWZvclgzY3ZqTXhvR2s0bHFsTmVTeEpzVkRaams?oc=5",
+     "published": "2026-12-18T11:45:00.000Z"
+    },
+    {
+     "title": "Bursa Malaysia snaps 13-day losing streak as late buying lifts FBM KLCI",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeXlGOV9uelpaSmxvOEJaRG1sNzMzRHd5cUtkNlF3amxrbEJMX1Q4QW5HY0U1V2gxb1dGOHZ0YmtuM2NXVzlfS1pOdnZyd0Vhb1JfWkhiejdFZ1p5bHh2bndwa3dheHMwcWY3eFFtbVhDaE5tQ1diZVluZUxLeVVOa2VsdEhyQTdMUlB2RVFCcDNVbURYLVp2LVNQMDdGZXRWbUV3M19uT0JoVEpUYWtFUkFlcnNaZkZPeFE?oc=5",
+     "published": "2026-12-18T10:50:00.000Z"
+    },
+    {
+     "title": "Kayu Madang landfill fire: Unhealthy API recorded in surrounding areas, says DOE",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVDc4TUlHZ184Mk1VcmR6NTV0Y1FmR1I3SDM1SXRyVWxSaGY0clhPZTBYTGh5aWNHZlpoVk5STWlPcERSQTl2c0pzeUZnSW84bXh6NHprVGpkZnJJQ2RpcnhFRzJydnkzRkJKUzgtZXVwU3dWZVBERy1YdDVuUzRVa1J2M2VSOE1XZ21yUWVXdTRXVHd2b1JPMm1BOUJWTlRDX21Ba2E2dk5WbFBYc2Q2cnlydTNLSkM0QXd3aHpmRzlDRmRNeDVF?oc=5",
+     "published": "2026-12-18T10:13:00.000Z"
     },
     {
      "title": "Heart And Soul: The privilege of beauty",
@@ -66,40 +96,10 @@
      "published": "2026-12-18T10:00:00.000Z"
     },
     {
-     "title": "SLVEST-C18 (021518), SLVEST-C18: CW SOLARVEST HOLDINGS BERHAD (RHB) - Market Watch",
+     "title": "Tanjong Malim is gearing up for a MASSIVE transformation!",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxOE1GTnpzZjlJQmgxRmpnaGlNY2t0Yk9jS09JYXBZdUYxcVFIZEx3cmZQYWtHZGllUGpub0ZqNzZ2aEJfbUx5MjVhcnBPN0ZHLVhIZjJSekg2TWppeG9ZOGp0OTYwR1dzSG05NEpZd3h6dllFamhMa2xMVzlQOE0?oc=5",
-     "published": "2026-12-18T08:38:00.000Z"
-    },
-    {
-     "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUDRnci14bDhfYXo2bWdSaWlneEhfWlY3VXVmU2JPRWM4dWFMR1RBYjgwa1VuWE41Qk8yVlZTaVh4NW5hWlEyMWFUYVo3ZGxxem9zSFFqUnp1ek9PVTZIa2IyNk1JYWNpUERrQ2NILV9TWnJnVHZTZTR6My12VUJHRTcwZGN6NzdpenJjaGRxWlBDdXY4em1ISzdoa2RnWkdLWXFSTVlNbkthRTNaOV80?oc=5",
-     "published": "2026-12-18T07:47:00.000Z"
-    },
-    {
-     "title": "Squash: Malaysia led by Sivasangari roar into worlds final, face Egypt next",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbmcwck5VU195OV9UX1QwMFdacEs1UDFPTVZId1BpaWZvbkJraFJ4a0lyNnZEeWxlUUJuNjRQU1BERDQ4UkY0SThkbk8tWnpCb3h0UnM3c2U0VUxuX1BJT094T3V3cXV4VUF6VDMwMG1BSmVRYTVsTDEzTWIyQmFPbUR5YlNOcmJPaGlIaUFtNHk1WHM5ZXRsQ2JMYnphMXBrT1k4R1kwSFFCTi15bFZHbUFPVERZUGoyUXljdQ?oc=5",
-     "published": "2026-12-18T06:46:00.000Z"
-    },
-    {
-     "title": "One dead, 579 evacuated as floods hit Indonesia's West Sumatra",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT1pka09PMElvdHZBbk11WjlJbEx4MFgweW9pajNWeHd2TVNTbHo2TlZEVDhSRVo4RjFPOE04SGlraWpQazhKZGp2V2gtMkZMdUY3cTJnNmRNWThkSlh6U3NWOUZuREhqMDJORGVPZWdBTndhQlBObUFyU09ROHVqcFN2RG01T21sWUdkV0xQdWo1MThITUh0VlVNU1dVYjBFWWFEcTBBcW1TSWJBWXVQalQ0SlNNN0EwTGd4SVlzSS1yMVdY?oc=5",
-     "published": "2026-12-18T06:09:00.000Z"
-    },
-    {
-     "title": "Justin Timberlake says it's unfair to blame his song for Britney Spears' mental health decline",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTFJnT05OUWFYcGNQUGNwQjI0TUZ0bnExVVE3cDcydmhDRXFQZHgxNG5QQ1UtSUtxd294SThHS1VCRW96MmQ0UkJ3b3Y0OGhmc3JkQ2g2cnpOd01KTTI5aUpLdWhHWGgtUTJubmJka2NQVGIxczZTNmVuc1RBek5hQnotdXhtN3dIbFZ0TkRub2xPZWhRQWtRdEdyQXc3Q1ViNVBDWm5NYkxFdFVLR0gxR2FSM0F6TTctazZTTk5ranNPQW41bWZCczFVaHNNcFBic3VuREF3NFVRWVg4cTQ5ZHlZcGtYNlVYb3AwOEpVbnc2UQ?oc=5",
-     "published": "2026-12-18T06:00:00.000Z"
-    },
-    {
-     "title": "Authors",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5INmI0SEF4NkdJakRNUW9JYVJXellBUW05YXhJTW5DY01JT3JJUTBBdE1UZFlfV2YxY01TeXBoS1dJV3pYVjJqUTVVV0FQRkRuZlhtRmJoZkE1UW5Mb2c?oc=5",
-     "published": "2026-12-18T04:38:25.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONl9BLXNYaFFpVThGclhGUWY2VnRBZmRiSVhZS1YxRmlCWVZJSTNUREo2NHNLZTRCbHIwcUFyR2wzenZUNUh2WllDTk1nZExMbWtmQnFJYnl2VnpwUHFvMW5YWFFfZGVvdjh4RFpWYmVHdzNGNDJNeEZhVEFSVGo4UnZaWnMybjdPMllaa1VKSXE4R0NtbFdXcDFtTHFVcVpBRkx4V0cycDR6ZWJHUkstZmE2LVlzU3dW?oc=5",
+     "published": "2026-12-18T09:33:00.000Z"
     }
    ]
   }
