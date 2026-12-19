@@ -1,56 +1,50 @@
 {
- "updated": "2026-12-19T10:34:22.244Z",
+ "updated": "2026-12-19T15:45:38.609Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "They didn’t even hear the gunfire. It changed them anyway",
-     "brief": "Around the church’s bell tower, past the sandwich-board photos of the two children killed last year inside its soaring sanctuary, a rock ’n’ roll band warmed up under a huge tent in the parking lot.",
-     "link": "https://www.cnn.com/2026/12/19/us/annunciation-catholic-school-shooting-community-aftermath",
-     "published": "2026-12-19T10:34:22.549Z"
+     "title": "Bans and heavy police presence appear to stifle turnout in latest wave of French protests",
+     "brief": "Protests in France on Saturday began with low turnout amid a heavy police presence and widespread restrictions on demonstrations in city centers.",
+     "link": "https://www.cnn.com/2026/12/19/europe/france-protests-holiday-intl",
+     "published": "2026-12-19T15:44:39.485Z"
     },
     {
-     "title": "How Walmart became America’s trusted neighborhood store",
+     "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
+     "brief": "Syria and Nepal on Saturday called for an independent, United Nations-led probe into the killing of four Nepalese peacekeepers in Israeli artillery fire on Wednesday in the buffer zone between Syria and the…",
+     "link": "https://www.cnn.com/2026/12/19/middleeast/syria-nepal-israel-investigation-intl",
+     "published": "2026-12-19T15:43:39.482Z"
+    },
+    {
+     "title": "How Walmart’s image makeover won over shoppers",
      "brief": "Wal-Mart’s camping section is where Novalee Nation, a penniless, pregnant 17-year-old played by Natalie Portman, sleeps for months in the melodrama “Where the Heart Is.” Aisle five near the kitchenware is where she…",
      "link": "https://www.cnn.com/2026/12/19/business/walmart-reputation-affordability-ai",
-     "published": "2026-12-19T10:33:22.591Z"
+     "published": "2026-12-19T15:42:39.501Z"
     },
     {
-     "title": "23 memes and viral moments that set the internet on fire this year",
-     "brief": "Even as tech outages and too-smart-for-their-own-good AI hacking tools threatened the very foundations and future of the internet this year, the memes and viral events kept coming.",
-     "link": "https://www.cnn.com/2026/12/19/entertainment/2026-best-memes-internet-cec",
-     "published": "2026-12-19T10:32:22.594Z"
+     "title": "Ohio woman accused in fatal shootings of 2 girls fired at 1 victim who was fleeing, prosecutor says",
+     "brief": "An Ohio woman charged in the fatal shootings of two girls fighting with her daughter shot one of the victims as she tried to flee, a prosecutor said in court Friday.",
+     "link": "https://www.cnn.com/2026/12/19/us/ohio-girls-fatal-shooting",
+     "published": "2026-12-19T15:39:39.551Z"
     },
     {
-     "title": "Epstein veto splits White House officials, as some worry Trump wasn’t prepared for political fallout",
-     "brief": "President Donald Trump expressed to close allies that he was leaning toward vetoing the new Epstein files bill several days before he sent his veto statement to Congress, according to a source familiar with the matter.",
-     "link": "https://www.cnn.com/2026/12/19/politics/epstein-bill-veto-trump-fallout",
-     "published": "2026-12-19T10:31:22.581Z"
+     "title": "Exclusive: Trump, in heated call with AG Blanche and others, demanded answers for flailing probes in ‘retribution campaign’",
+     "brief": "President Donald Trump vented during a fiery telephone call with Attorney General Todd Blanche and others last week about the collapse of a promised prosecution of former top government officials who investigated him.",
+     "link": "https://www.cnn.com/2026/12/18/politics/trump-call-blanche-florida-investigation-foes",
+     "published": "2026-12-18T12:00:00.000Z"
     },
     {
-     "title": "Luigi Mangione was sentenced to just over 35 years. Here’s what that may mean for his state murder case",
-     "brief": "On Friday, before a federal judge handed down a 35-year-sentence , Luigi Mangione explained the mindset that he says led him to kill UnitedHealthcare CEO Brian Thompson in December 2024.",
-     "link": "https://www.cnn.com/2026/12/19/us/luigi-mangione-federal-sentencing-state-case",
-     "published": "2026-12-19T10:30:22.592Z"
+     "title": "Girl wearing ‘Hope’ t-shirt among 19 killed after dinghy hits rocks near migrant hub Lampedusa",
+     "brief": "A total of 19 migrants, including a young child wearing a t-shirt with the word “Hope” written on it, died after their rubber dinghy hit rocks off the Sicilian island of Lampedusa on Friday, officials said.",
+     "link": "https://www.cnn.com/2026/12/18/europe/lampedusa-migrants-children-dead-intl",
+     "published": "2026-12-18T12:00:00.000Z"
     },
     {
-     "title": "Look of the Week: Would Jane Birkin approve of Jason Momoa’s man bag?",
-     "brief": "You’ve heard of the Boatkin .",
-     "link": "https://www.cnn.com/2026/12/19/style/look-of-the-week-jason-momoa-birkin-style-carhartt-bag",
-     "published": "2026-12-19T10:29:22.668Z"
-    },
-    {
-     "title": "‘Dune 3’ screenings are being canceled in China. Is it because of the costume designer’s Dalai Lama remark?",
-     "brief": "‘Dune: Part Three’ is making waves in China even before its official release – but probably not for the reasons filmmakers had hoped.",
-     "link": "https://www.cnn.com/2026/12/19/style/dune-three-china-cancelations-dalai-lama-intl-hnk",
-     "published": "2026-12-19T10:27:22.578Z"
-    },
-    {
-     "title": "Who are the key figures implicated in the Nvidia scandal?",
-     "brief": "The congressional probes into the ballooning Nvidia scandal – beginning with CEO Jensen Huang’s closed-door testimony last week and continuing with Commerce Secretary Howard Lutnick’s hearing on Thursday – have…",
-     "link": "https://www.cnn.com/2026/12/18/business/key-players-nvidia-scandal-intl-hnk",
+     "title": "UK PM’s plan to scrap the House of Lords faces unusual palace response. What comes next?",
+     "brief": "In the hours since British Prime Minister Andy Burnham announced plans to replace the 700-year-old House of Lords with an elected senate, questions have been swirling about what the decision would mean and whether…",
+     "link": "https://www.cnn.com/2026/12/18/uk/house-of-lords-andy-burnham-palace-king-charles-response-intl",
      "published": "2026-12-18T12:00:00.000Z"
     }
    ]
@@ -60,58 +54,58 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
+     "title": "Latest",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSERoYUx3WEV4SDdvc2FhMHNCWUQwS25VSV9CdE9lLWg0VUJsM2lfbWtrZWk5cVJNX1BwOVhITTlmUnlUdHdfS1JmSUE2Um12Sl9FOXVxcEUxNEhSLVlGZWRKNFJiN1Y4WWhnQmg2UkJtNFg4NXFDMzM3cTNsa2x0aTBwYldFYlMxdWdlTC1kZjVULXBjWFNaN1pDY05xX0hQMTFueGJHTQ?oc=5",
+     "published": "2026-12-19T14:56:40.000Z"
+    },
+    {
+     "title": "GOLD to glitter next year",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVGhyMFdKMmljQmM1UnBpbnB0YUJBcUFTRWFIZEIzZFlucklDaXFRR1BoSDFrTTEzcmtrd1VqTFJhcTJqUmZoTm5pMUlYX0U3VDQ1MmVoM1RRRE5vMVlzQ0MwTlNyeXJiS19EUXFMU2gzZkFHRXlGaHJtMHBqcU9OQ2NuSkxjVWtIbHp6UFI3SQ?oc=5",
+     "published": "2026-12-19T13:20:46.000Z"
+    },
+    {
+     "title": "The green talent race",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ialdZQWQ5anhxc3NtUmwzLXJ6OHlrQXJsNnRyRXNmTGxKaVVsMXk4QjhoZlBQdUUwMHBkOWVDWV85aHdjVGpPQk5pZ3B5ZDRDeGpYazI5WFJHaHRwWWRYTFVn?oc=5",
+     "published": "2026-12-19T13:05:21.000Z"
+    },
+    {
+     "title": "Stocks",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5RGEyUXNQTDhPRXFQZ2JyU0pXbl96RDhsYmtTUGRiMjY0MndTX09LNkIwRElWNTFQYVZvNkUtR1VSNF9fMUR6TDFRdGQzRF9ZZW1Bemo2c19adG4xSDhOV2Z5NG1Ic1JXNmlOTE93?oc=5",
+     "published": "2026-12-19T12:35:19.000Z"
+    },
+    {
+     "title": "Does the data for medical tests include us?",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORzg5ZTAzWTFhTXU4TlJvbnpjallISG9Qc05IbF9tdlBWZTJUb1JLNVhFTXlaMmd6TVNkS19SbU1VdFFwZnNkYmxmMXBOOWJYVGdrN3NWbWZULVFpNHBLUEN4VFJ4SXZnOVJLMkQtVm1BeVBIRnJ3OVZ2cHFHcDNkU01qS2JZd0t0SWxYRnZXeHpzNnc3X21fMjF5SkpLUQ?oc=5",
+     "published": "2026-12-19T12:00:00.000Z"
+    },
+    {
+     "title": "Gerard elected vice president of World Squash Federation",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkhIdndRUjlhV0h4ZWdxZldEZ25qY1ZtdDJCenBYTWV2Z05QVEJodlV4YlhkOTZQRUFWQmtya3BhMjdrN2RfeUNobDVCRWE2bGlRaFB4NTdURFRDZm1FY0Q2enhpVmxZNUl3bDhpN1plandUUXd1VkswS3FzX2lreTJXSWEzRnhUUzlMM1JaV1NYd1BtNTNySFg4UXVvbEtZVlJKNmhIUnBQMzQ?oc=5",
+     "published": "2026-12-19T10:24:00.000Z"
+    },
+    {
      "title": "Heart And Soul: The pleasures and challenges of growing older",
      "brief": "",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTWhxdEJFQmQxdnFsUVV4dnl1eDlFampJaGItMzNtaTVOQmYwZTdtNk9jRjFvc3FqVkl3Y1JSNHNrUF91RWFEZDRhX2xlSkJEdlNYOVZmS0NsZkpZQncxMmFjX25uR2R5YllzNVljSDZsSTY0aVFrSFpzbDg1aVpub2dhR1E0XzJfRHdvNFFyMDBwcXFtZmFRYjF2cG9tWks1dzhwdXlCNTBDeE91MTZ1MUVhU3A4Zw?oc=5",
      "published": "2026-12-19T10:00:00.000Z"
     },
     {
-     "title": "Latest",
+     "title": "True Or Not",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TME8xc1VEZkRDSHhOWnY3MDdhaVBZWWlXOXdzSDZoWUNkLWtjTWRrOWMyU3p3MU5xTTRnaktCMmdVOVJ4SloyS3VGOVJYa1RNcDBnRXFzYzJfUkRPUC1OUVBmRWtLR3dwa052Z1UtNlFNeldXWXc?oc=5",
-     "published": "2026-12-19T09:57:48.000Z"
-    },
-    {
-     "title": "Cycling: Azizul achieves career goal of winning keirin gold at world's oldest cycling event",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYlRhbDJ1VUJNSFloRVowQjFTNzNDRlpyU2toZGNOaklVX0V3ZE5Gam55eEc1RDk1eUhiSVR2UVBMMWxUOXFoaVJ0Ymk4cVlFVUtEbUJLekhCcGlfU3FaWDlYdnpIVVUtcVV2OTRKYTRfN1M5c1JzdFRkaUVJYW16MmtzOG9lenJXX0tjYmlxUXl0bEdjMnl3V2kyU0NCQjRrSWxwalpYSXFFU3hyUm1xUEI4UThJbGg3Y2xkcmlGSE9INC1tVllvZTVfWGJHMjBkWGc?oc=5",
-     "published": "2026-12-19T09:00:00.000Z"
-    },
-    {
-     "title": "Cycling: Shah Firdaus and Izzah ride to rare double feats at Track Asia Cup",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd1pidlYzNjJkem5TSGdjSGs4ZkJGelp6dDZsNVNldXZNNnh6dV9xYXRubEJJS2ZnWkllMk50RU1aMzdyeHU0d3UtRmw5UkFMRGliaHhXejhpZjc1Y1lDTEpIVGY4WUtvVmY2TEtBOVBMdWJqTjlFczg0MzZXY0NkSVIxeS0ybGJ0bXZxbFBGV09xYkNFTl9HU3lPYnVMZE9EX1dnU3JLdWtEZ1JaYWhLaTJjcUp6Wk1sMHc?oc=5",
-     "published": "2026-12-19T08:15:00.000Z"
-    },
-    {
-     "title": "Authors",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zWTJsQ1YteGpKM0JJYzJMX2VhbEdFNFJ3WmZiY0J3YUxQYU1CcUFtT0ZabGl4NnRtQ04yVldEZ0otRU5hTC1Fb3BDTkJKcG03cThtNVd0U0NST2JYTktfVEREWlhkdw?oc=5",
-     "published": "2026-12-19T06:19:23.000Z"
-    },
-    {
-     "title": "US adds 47 names to export blacklist, including Malaysian entities",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUxLczQ0ak43RExuZVA2ZkptYzNSTlRSRTlUdHpzYmVkRnVCbnduV1ZpMkRrQVNHdTk4UlVsejZxWkllTktEU0g1QXVvR3VYTktrQmtiQ2tqYWVXWG0zUG9GTzRFX21kRUw3QWVlYUZaR3gtUFBQa1dXVTNpWTdMcW1wUU0tQWVicXcydXh4RDBXeUZMYVVybjBhTHd3Z0lSZXBDUXBXWnExV2FrbXpfdVdpaGwwdw?oc=5",
-     "published": "2026-12-19T00:42:00.000Z"
-    },
-    {
-     "title": "Cheah donates RM12mil to Dong Zong",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZkN3ZzJ6eVZIZ2RvV21fSlI0TnNRQzc2VlBTY001WF9QSi1PMlRQVGYwc0s5c2dXdlFraXA4REpkTk1kTUVlbzM2Ym9XODdPS1pHRmJIT0ZfdWRLYm0zUUprOHhqcFZPSVY0TGN0eXM4QTFMZEJrekd0XzN4MVZ4RlJkNjhic0NIRndUOQ?oc=5",
-     "published": "2026-12-19T00:23:04.000Z"
-    },
-    {
-     "title": "Three Black Sea ships struck by drones, Romania says",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM0RxYzVFNE1WalpLTjRrWlB4RVFBRTFhY0dyT3RPU2tRdXhiaEpZc3lOSFlrOXYtQ1ZQMWdBZFNVYWF6SF9qSXNMdjhkWE9JMmVyWHAyUXZSV19HUTlXRFFPMldPTjZ3VEpCbEk3ZnJ3Vk12ejRWNHNMWnpFdlc3T25NLXEyT3RvSlVKUXN0X1cxZ3BzVmR4Y3dwWlRrcEQ0Vmc?oc=5",
-     "published": "2026-12-18T20:39:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaE44VWlRZ3dOWmtUMFpqbnRTYm01cWhOaW9BcUVtRnFYQVNhVFBmWUFNcmdtMHBiZ0tkUjE1bWU1X1NINEExVGpnVEJ3aHVVRGJpaVNxdGx1WGtQdDdyckZMNXNfTEtzcElqamZQZms4Rk80d3p4UWtESjcxQTFVWDBCZm1pMm9zNEZJbHNVdUVwVXh2YmpRZk55QnpjRjk4RjF2Vk5qa2VDWkw5eHM2bFZHeEhkUEhQUFpPaw?oc=5",
+     "published": "2026-12-19T09:27:57.000Z"
     }
    ]
   }
  },
  "log": [
-  "CNN: 8 items from https://lite.cnn.com/",
+  "CNN: 7 items from https://lite.cnn.com/",
   "The Star: https://www.thestar.com.my/rss/News/Nation -> 404",
   "The Star: https://www.thestar.com.my/rss/News -> 404",
   "The Star: 8 items from https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en"
