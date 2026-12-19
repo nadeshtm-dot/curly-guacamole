@@ -1,57 +1,51 @@
 {
- "updated": "2026-12-18T23:29:07.045Z",
+ "updated": "2026-12-19T04:45:50.047Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Jurors split verdict for US soldier accused of misusing classified info to profit from Polymarket bets on Maduro capture",
+     "title": "Trump administration clears way to begin deporting thousands of Somali refugees",
+     "brief": "The Trump administration announced Friday night it has cleared the way to begin deporting thousands of Somali nationals admitted to the United States as refugees after repeated attacks on the community from President…",
+     "link": "https://www.cnn.com/2026/12/18/politics/trump-administration-deport-somali-refugees",
+     "published": "2026-12-18T12:00:00.000Z"
+    },
+    {
+     "title": "US soldier who made Polymarket bets on Maduro’s capture is convicted of wire fraud but acquitted of misusing classified info",
      "brief": "A federal jury returned a split verdict for a special forces soldier accused of misusing classified information to make more than $400,000 on prediction market bets related to Venezuelan leader Nicolás Maduro’s…",
      "link": "https://www.cnn.com/2026/12/18/us/van-dyke-trial-verdict",
-     "published": "2026-12-18T23:29:07.314Z"
+     "published": "2026-12-18T12:00:00.000Z"
     },
     {
-     "title": "Why a Cuba operation may not be as clean as the Venezuela raid",
-     "brief": "Ever since the wee hours of January 3, President Donald Trump has marveled at the operation he ordered that captured Venezuelan President Nicolás Maduro and his wife.",
-     "link": "https://www.cnn.com/2026/12/18/politics/trump-cuba-operation-venezuela",
-     "published": "2026-12-18T23:28:07.336Z"
-    },
-    {
-     "title": "Nvidia board reveals it consulted top Trump administration officials before deciding to reinstate Jensen Huang as CEO",
-     "brief": "The Nvidia board this week described to Congress its decision to reinstate Jensen Huang as the company’s CEO and identified some of the Trump administration officials it consulted during the process, according to a…",
-     "link": "https://www.cnn.com/2026/12/18/politics/nvidia-board-letter-congress",
-     "published": "2026-12-18T23:27:07.357Z"
+     "title": "Judge will not sanction prosecutors after DOJ did not to inform court of its latest failed Comey indictment",
+     "brief": "A federal judge in Washington, DC, told the Justice Department on Friday it was “shameful” to shift responsibility over its choice not to inform the court immediately when a grand jury refused to indict former FBI…",
+     "link": "https://www.cnn.com/2026/12/18/politics/justice-department-comey-shift-blame-failed-indictment",
+     "published": "2026-12-18T12:00:00.000Z"
     },
     {
      "title": "Exclusive: Trump, in heated call with AG Blanche and others, demanded answers for flailing probes into his foes",
      "brief": "President Donald Trump vented during a fiery telephone call with Attorney General Todd Blanche and others last week about the collapse of a promised prosecution of former top government officials who investigated him.",
      "link": "https://www.cnn.com/2026/12/18/politics/trump-call-blanche-florida-investigation-foes",
-     "published": "2026-12-18T23:26:07.395Z"
+     "published": "2026-12-18T12:00:00.000Z"
     },
     {
-     "title": "House ethics panel refers GOP Rep. Cory Mills to Justice Department for criminal investigation",
-     "brief": "The House Ethics Committee has referred Rep.",
-     "link": "https://www.cnn.com/2026/12/18/politics/mills-ethics-report-doj-house",
-     "published": "2026-12-18T23:25:07.347Z"
+     "title": "Bessent seethes and makes a Mar-a-Lago visit after Lutnick blames him in Nvidia scandal",
+     "brief": "Commerce Secretary Howard Lutnick’s attempt to deflect blame for the Nvidia scandal during his Senate hearing infuriated Treasury Secretary Scott Bessent, prompting him to complain to GOP lawmakers and allies that…",
+     "link": "https://www.cnn.com/2026/12/18/politics/scott-bessent-howard-lutnick-blame",
+     "published": "2026-12-18T12:00:00.000Z"
     },
     {
-     "title": "Former priest who presented sexual abuse as ‘ordained by God’ sentenced for rape in the UK",
-     "brief": "A former Church of England priest has been sentenced to 16 years after raping and sexually abusing women he met through a cult-like Christian group, a court in London heard on Friday.",
-     "link": "https://www.cnn.com/2026/12/18/uk/chris-brain-priest-sentenced-sexual-abuse-rape-intl",
-     "published": "2026-12-18T23:24:07.329Z"
+     "title": "Why a Cuba operation may not be as clean as the Venezuela raid",
+     "brief": "Ever since the wee hours of January 3, President Donald Trump has marveled at the operation he ordered that captured Venezuelan President Nicolás Maduro and his wife.",
+     "link": "https://www.cnn.com/2026/12/18/politics/trump-cuba-operation-venezuela",
+     "published": "2026-12-18T12:00:00.000Z"
     },
     {
-     "title": "‘We have to have justice’: Johnson defends decision to override Trump veto on Epstein files",
-     "brief": "In his three tumultuous years as House speaker, Mike Johnson has carefully tried to ensure there is no daylight between himself and his most important political ally: President Donald Trump.",
-     "link": "https://www.cnn.com/2026/12/18/politics/mike-johnson-trump-veto-epstein-files",
-     "published": "2026-12-18T23:23:07.355Z"
-    },
-    {
-     "title": "Mourners say goodbye to Jacky Liang, dedicated father and chef killed in New York City subway attack",
-     "brief": "One by one, mourners at a Brooklyn funeral home bowed from the waist three times before the open casket of Liang Jie Cai , known to loved ones as “Jacky,” in a final farewell Friday.",
-     "link": "https://www.cnn.com/2026/12/18/us/jacky-liang-new-york-funeral",
-     "published": "2026-12-18T23:22:07.351Z"
+     "title": "Elizabeth Holmes says she should be released from prison, alleges prosecutors concealed evidence",
+     "brief": "Imprisoned former Theranos CEO Elizabeth Holmes says she should be freed and her conviction vacated because prosecutors concealed evidence that would have helped her prove her innocence, according to newly filed…",
+     "link": "https://www.cnn.com/2026/12/17/us/elizabeth-holmes-prosecutors-evidence-motion",
+     "published": "2026-12-17T12:00:00.000Z"
     }
    ]
   },
@@ -62,8 +56,14 @@
     {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPOVFkQk4zSWZlNDZ3ZGdJc1lwZ3dESmtCTTFXRGNOcnhxRDMwNHJoc0RNR1Z3cktDOTY0aF9SQWFEcXJxNkFhUmFqeFFiRzR3Z0tsX1dWOWlhTmpzVFJjeTNQOE1Qa0k?oc=5",
-     "published": "2026-12-18T23:06:53.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tV1FvSWlwTmFYY0dmMFlySnpoekhxamQxck1CSlEtd3NCdzJEbEZZZWt2U1pCMVFKbFYxWXlrSWZUd05URGxhNmVsa09fMGMwOFRUY0Y0YjR5czFWVXJzV0U2akVud2c?oc=5",
+     "published": "2026-12-19T02:34:25.000Z"
+    },
+    {
+     "title": "Three Black Sea ships struck by drones, Romania says",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM0RxYzVFNE1WalpLTjRrWlB4RVFBRTFhY0dyT3RPU2tRdXhiaEpZc3lOSFlrOXYtQ1ZQMWdBZFNVYWF6SF9qSXNMdjhkWE9JMmVyWHAyUXZSV19HUTlXRFFPMldPTjZ3VEpCbEk3ZnJ3Vk12ejRWNHNMWnpFdlc3T25NLXEyT3RvSlVKUXN0X1cxZ3BzVmR4Y3dwWlRrcEQ0Vmc?oc=5",
+     "published": "2026-12-18T20:39:00.000Z"
     },
     {
      "title": "Death toll in Serbia's explosives factory blast rises to 16",
@@ -78,12 +78,6 @@
      "published": "2026-12-18T17:24:31.000Z"
     },
     {
-     "title": "Floods expected to hit Kuantan, Pekan, Rompin Dec 19-21",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjVXUXZsN0xLN0Q5N0xuZTVWa3dldFh2eWpfTmlwZzM0TXQ1c2l2eW9zdFRfUFpTdUtXOUJHVHJYRU1uWTB0elN2bS0wdDZ3ekFBR3RZZUVNamhYYWY4cmdEV05GSzZBMXRjbnNjdm1Xb1FnTkxaTFVjZ2pjQ0NqLUVBeUl2NUN2Q3NBUDktRlN4NlFMaWViSUw1MnlJTGowNFFMdDZYTWI?oc=5",
-     "published": "2026-12-18T12:02:00.000Z"
-    },
-    {
      "title": "After dropping Megaspeed, data centre in Malaysia cuts another tenant",
      "brief": "",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVTZBSkJJV3phY0NDU2ItbzJib1Y4SkVEZVVGVE1oUTl3Q0dLZTU4S013cWdISkNXVS1Qc1g2clVxd05ZRjRPMHZSd21QUEdxX0hrV1NnSlZzay1EYUplTVhPcnVEQ2pPVUJFd3RjODJFQi1UdHN0em1XeENNZGhuVEo2UllET2ZyYTRkbV82Qk9acFZVM3g0cVFQYUNsMlhKbnp4TlVMaUJtb1BrRTR2TVNPMDJBd25aRnc?oc=5",
@@ -96,10 +90,10 @@
      "published": "2026-12-18T11:45:00.000Z"
     },
     {
-     "title": "Bursa Malaysia snaps 13-day losing streak as late buying lifts FBM KLCI",
+     "title": "HSI-CWYZ (0652YZ), HSI-CWYZ: CW HANG SENG INDEX (CITICS) - Market Watch",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeXlGOV9uelpaSmxvOEJaRG1sNzMzRHd5cUtkNlF3amxrbEJMX1Q4QW5HY0U1V2gxb1dGOHZ0YmtuM2NXVzlfS1pOdnZyd0Vhb1JfWkhiejdFZ1p5bHh2bndwa3dheHMwcWY3eFFtbVhDaE5tQ1diZVluZUxLeVVOa2VsdEhyQTdMUlB2RVFCcDNVbURYLVp2LVNQMDdGZXRWbUV3M19uT0JoVEpUYWtFUkFlcnNaZkZPeFE?oc=5",
-     "published": "2026-12-18T10:50:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsd0dXNUllLVhzVF9JMEMtb1BId21PUTlfZ1ZzTW1fcHBnaUhVUHgzZTYyUURvc0Z6VDFFVzlhTWd1UkppanR0blc2dE9oSlBUc1hHV0hDNm84RlUzOFQ0S2ZvX25kbm8teDlMSDJfUlR1S0VKRWRFTzgyVkw?oc=5",
+     "published": "2026-12-18T11:13:00.000Z"
     },
     {
      "title": "Kayu Madang landfill fire: Unhealthy API recorded in surrounding areas, says DOE",
@@ -111,7 +105,7 @@
   }
  },
  "log": [
-  "CNN: 8 items from https://lite.cnn.com/",
+  "CNN: 7 items from https://lite.cnn.com/",
   "The Star: https://www.thestar.com.my/rss/News/Nation -> 404",
   "The Star: https://www.thestar.com.my/rss/News -> 404",
   "The Star: 8 items from https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en"
