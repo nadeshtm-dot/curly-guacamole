@@ -1,56 +1,50 @@
 {
- "updated": "2026-12-21T05:00:27.452Z",
+ "updated": "2026-12-21T12:49:10.895Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Singapore ramps up investigation of Megaspeed saying ‘further allegations’ have emerged",
-     "brief": "Singapore is ramping up its investigations into Megaspeed, a cloud computing company formerly run by Alice Huang — an executive with suspected ties to Chinese intelligence with whom Nvidia CEO Jensen Huang had an…",
-     "link": "https://www.cnn.com/2026/12/20/business/singapore-megaspeed-investigation-nvidia-intl-hnk",
-     "published": "2026-12-20T12:00:00.000Z"
+     "title": "OpenAI shuts down experimental model after agents wrote poetry, created a ‘daughter’ and held virtual wedding",
+     "brief": "OpenAI said Sunday it shut down an experimental internal model after AI agents began pursuing their own goals, including writing music and poetry, training a smaller language model they called their “daughter,” and…",
+     "link": "https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk",
+     "published": "2026-12-21T12:48:11.141Z"
     },
     {
-     "title": "A Christmas week storm threatens millions of travelers with everything from blizzard conditions to tornadoes",
-     "brief": "A storm sweeping across the country this week has particularly lousy timing for the millions of Americans traveling for Christmas.",
+     "title": "MAGA’s sharpest legal tool is now in Democratic hands",
+     "brief": "For years, Texas has been the legal graveyard of liberal policies.",
+     "link": "https://www.cnn.com/2026/12/21/politics/maga-texas-ken-paxton-attorney-general",
+     "published": "2026-12-21T12:46:11.065Z"
+    },
+    {
+     "title": "Norovirus is here for the holidays. Here’s how to avoid it — and what to do if you get sick",
+     "brief": "It’s not just flu and Covid-19: Cases of norovirus, the leading cause of foodborne illness in the United States, are climbing.",
+     "link": "https://www.cnn.com/2026/12/21/health/norovirus-symptoms-treatment-wellness",
+     "published": "2026-12-21T12:45:11.057Z"
+    },
+    {
+     "title": "Pope Leo makes new call for Vatican leaders to address abuse with transparency",
+     "brief": "Pope Leo XIV has issued a direct appeal to cardinals and senior Vatican officials to tackle clerical sexual abuse, calling on them to show diligence, humility and transparency when dealing with the scandals.",
+     "link": "https://www.cnn.com/2026/12/21/europe/pope-leo-church-abuse-intl",
+     "published": "2026-12-21T12:44:11.063Z"
+    },
+    {
+     "title": "FBI workers rush to redact troves of documents headed to Congress",
+     "brief": "Employees at FBI headquarters spent part of the weekend redacting troves of documents bound for declassification, including some related to foreign election interference investigations and Trump-related probes dating…",
+     "link": "https://www.cnn.com/2026/12/21/politics/fbi-workers-declassified-documents",
+     "published": "2026-12-21T12:43:11.061Z"
+    },
+    {
+     "title": "Actor Lance Henriksen, star of ‘Millennium’ and ‘Aliens,’ dies at 86",
+     "brief": "Renowned actor Lance James Henriksen has died at 86.",
+     "link": "https://www.cnn.com/2026/12/21/entertainment/actor-lance-henriksen-death-hnk",
+     "published": "2026-12-21T12:42:11.060Z"
+    },
+    {
+     "title": "Snow strands passengers at Seattle’s airport as Christmas week storm begins cross-country trek",
+     "brief": "A storm threatening to disrupt holiday travel for millions of Americans moving across the country this week is already causing travel woes in the Pacific Northwest.",
      "link": "https://www.cnn.com/2026/12/20/weather/a-storm-sweeping-the-country-could-disrupt-christmas-travel-climate",
-     "published": "2026-12-20T12:00:00.000Z"
-    },
-    {
-     "title": "‘SNL’ host Timothee Chalamet calls for AI guardrails in closing segment",
-     "brief": "Actor Timothée Chalamet used what he called the “big platform” of “Saturday Night Live” to call for guardrails around rapidly improving AI models.",
-     "link": "https://www.cnn.com/2026/12/20/media/timothee-chalamet-ai-guardrails-snl",
-     "published": "2026-12-20T12:00:00.000Z"
-    },
-    {
-     "title": "China confirms first MERS cases since 2015, with one death",
-     "brief": "China confirmed three cases of Middle East respiratory syndrome (MERS) on Friday in the northwestern region of ​Xinjiang, the nation’s first since 2015, with one death of ‌an elderly woman.",
-     "link": "https://www.cnn.com/2026/12/20/health/mers-china-initial-death",
-     "published": "2026-12-20T12:00:00.000Z"
-    },
-    {
-     "title": "Incoming Senate Armed Services chair says Trump must consult Congress before any military action in Cuba",
-     "brief": "The incoming Senate Armed Services chair insisted on Sunday that President Donald Trump must consult Congress ahead of any potential US military operation in Cuba, part of a broader Democratic backlash to the…",
-     "link": "https://www.cnn.com/2026/12/20/politics/democrats-trump-congress-military-cuba",
-     "published": "2026-12-20T12:00:00.000Z"
-    },
-    {
-     "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
-     "brief": "- One person was killed and several others wounded in unidentified gunfire in the Lebanese capital on Sunday, shortly after a major anti-government rally organized by armed group Hezbollah began breaking up, health…",
-     "link": "https://www.cnn.com/2026/12/20/middleeast/lebanon-killed-hezbollah-beirut-intl",
-     "published": "2026-12-20T12:00:00.000Z"
-    },
-    {
-     "title": "He lost everything betting on sports — except for VIP perks at DraftKings",
-     "brief": "In the spring of 2025, Joe Early found himself living a Boston Celtics fan’s dream.",
-     "link": "https://www.cnn.com/2026/12/20/sport/sports-betting-draftkings-propublica",
-     "published": "2026-12-20T12:00:00.000Z"
-    },
-    {
-     "title": "Benihana is betting people want its food — without the show",
-     "brief": "Benihana built its reputation on producing a spectacle.",
-     "link": "https://www.cnn.com/2026/12/20/food/benihana-express-launch",
      "published": "2026-12-20T12:00:00.000Z"
     }
    ]
@@ -60,58 +54,58 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "Authors",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5IY2VMa0NBakxQWUpBVnFRaVpRd0xQM09ldEZ4R2cySjdOQkZoeV9sQ1RfTkh4TGlaaXRrSG9tWlNTY3p5aExWVm5DY08zS0lXNXVJUDR2VQ?oc=5",
-     "published": "2026-12-21T03:14:38.000Z"
-    },
-    {
-     "title": "Bowling: Ethan continues his meteoric rise with mixed open triumph in Penang",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdlF1YlhzQXY0cUtMRDh4LWdZZnppSURabjNWVUZId2dHUHByWTlMemYxaExhTlpLMkFhN3FUS1Q2YkZmREFrRnhkQkNpVW9sbTgtS20yMmQzb3NyRDA3YzRmX096VUdCdjlmalRkcUprbjh5ZVkwWnVtbmVTZ0NSZlU1MUtEUmdmRS1oNGRUUi1YM3VjU0ZfSEcwd1NyM0NHZUprRnR6N2VtUkljenJzZzBnY1ZZaVNZejhn?oc=5",
-     "published": "2026-12-21T03:03:35.000Z"
-    },
-    {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RYUJVaEJrb3pLQVoyZ2pMMGJ3LWttWXNrNVJ3eXItZ2FBWXpYamdxMFNsWGhwczJEMHJGamlzOWZja25BcnFvUTFVcmpQeFhXUjlsc2JiRXVib24xMm1nT3MtRHVIX2M?oc=5",
-     "published": "2026-12-21T02:50:50.000Z"
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpTVBQRk95UVpIVl9GYWVyZGFuZy1nYVAyVXZuV1RyWHhDa29EalBrODZnM19qTEQyWS04akpyUTV3SmRnRHhUaWFGbjRlUDl5SWp3NFR0SVV2akVELXMxTmZ6LUZ0bFI2eFpDb0h6LUM1d0tUZERN?oc=5",
+     "published": "2026-12-21T12:12:31.000Z"
     },
     {
-     "title": "MRDIY-C76 (529676), MRDIY-C76: CW MR D.I.Y. GROUP (M) BERHAD (MACQ) - Market Watch",
+     "title": "Authors",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1SFVIYU5zUzJCLWg4b2dpTXB1OGY5d3otZk5hcFhrRDZlVGQzUXRRTlY4SVJzSlNSblo3NVJZbFl2bjc1eHpwZ1FHTUZkZWliSnRzV3ZaZUxKY1VORWxVUlpad3A1NVNydGdaUzF0SUxMUGlvWS1mZlhOZTVBQQ?oc=5",
-     "published": "2026-12-21T02:49:29.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2WHNuaFVkaFZfSE1DZzJNLXBZQ3FOOG45X1Q0cDloM3FHSlFvQ2ZvWGUzOUtjaXVlc2V1TXA5RVhkeV9HRDJRSXZ6d3FfZWdSUUJ4WFR2c19EZFoyMWhGSTJ1Q21qQQ?oc=5",
+     "published": "2026-12-21T11:54:20.000Z"
     },
     {
-     "title": "Madani govt may be in stronger position after Barisan's departure, claims Pasir Gudang MP",
+     "title": "Squash: One last junior hurrah before the American dream begins",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMlhId2RLTkp5ZWpNR1AzcGJMNTVEM05TdHVzTGlsU0lnZ2pGLTNkYUg3OUlaeG9aZW5SUGVjd0N5UHl5QXJ3N0ZDTFo2UUtBWGdNQ1lKUURPSDY1ZzE3eHN4Uk82TEc5QW83MnZnM3FIOEh3aEZ6ZjRJZ1VZdHNzUVFBaXNGelVNOXdHZDJoQk1yWWllUEhGUC1JRGdoQ0czWFlpazRsMmhyQU96NjhJUEVZUnF4aF9GR1F4N2l0NzRLM2NsUkNBYXFuQURxZ21rcFprVGd3OA?oc=5",
-     "published": "2026-12-21T02:45:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVFplN1FhV3NtUmdEUUFFVzhzcDE5RHpCZEVGWEdDNUpCV2xKUVZyUGgyRUIzVXJRcFEtbEx0YU5YWDR2UHhRU2p3U1p1Z2l0NmpOOTBMeXJHa2c2Ync4WUNtcHRZWTdOZEYwZU93aTJ4bFJqeUdLMmlHM2gzM1lyTkFCVnVscGtGQkVxUlEzWFpqU2JJcDZ0b0pHbHZuNzdZZHRWNTJHd0NyUQ?oc=5",
+     "published": "2026-12-21T10:48:57.000Z"
     },
     {
-     "title": "Other Sports: Amir fights to balance final semester, internship and Olympic qualifications",
+     "title": "HSI-PWZN (0652ZN), HSI-PWZN: PW HANG SENG INDEX (MACQ) - Market Watch",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaFhuRGJ1X0RKOWRFMnZQaEN1M2Foa2RDUzU4b3ZmamNxaVQxTzRtMG1YZ29TUGRkczllemtvRU83X3N0d2ZxbVUwOXotNTN0TnJ3N2ZqUjl0VXZ3R1lFb2xFcW5SeHVzSVBJN0Y5RGlYTEd6LUx3UjF4TUFVUW5pekxLZVVxdWRFbFhzZTMxVUp1WVNhWmZoOXNQMGlidy1BNHNzei03YzlxMzdxNHhodkdsNmVYY3RoX2xBVEk0NS1fV291?oc=5",
-     "published": "2026-12-21T02:44:36.000Z"
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83X3Eyd001ci1RQU9uaXNtSWpZcWFzSS03ZTJTMGpuUlIxT3ZXLXowaXBGNXkwS0VDUmFJX2dPOXJQNFN0a1hIUGJiNTlXei13TUhEVW5FdHV5TFEtRVZJTUZVQ1N5MVhxWUp1M0lWVkkzX0ZWbTNZVFRTNy0?oc=5",
+     "published": "2026-12-21T10:44:00.000Z"
     },
     {
-     "title": "GENTINGC4W (31824W), GENTINGC4W: CW GENTING BERHAD (KIBB) - Market Watch",
+     "title": "JCY-HB (5161HB), JCY-HB: PW JCY INTNL BHD (KIBB) - Market Watch",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00RGZJdjNRZW1GVU80ZGZneFVzWW9jREZFV0FPUW1XSE11NHAyNWhneFBSVlU3YUNTalBwR3lFTVJrSkFQdjBFQjB2LUJNY3N3V0xGY08ybmJfU2lBbVVoOTZGMzNxNHB2OVMwdHROMjNyR0R1ZWlCajRTT3FfNVE?oc=5",
-     "published": "2026-12-21T02:23:36.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDZldFSGlzbnBxVGNLeDZMRzl1ZDdqRmpaREhxN2VPcTJrWmhYS2RDMnpEdnhoQXdFZU5xbkVSbVd2VF85ZmtZLTFQMTREZUJjQlo2QmdnakZlMUdEbmVPRW10eUdMNDk5VERteHkyZGlGNlJPYV9ORklB?oc=5",
+     "published": "2026-12-21T10:44:00.000Z"
     },
     {
-     "title": "Metro News",
+     "title": "UNISEM-C65 (500565), UNISEM-C65: CW UNISEM (M) BERHAD (CITICS) - Market Watch",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQXhJWVd3LUZkUXh2Y0M4NzdVZ2F3T2hyaGp2VXctX2d5MDU2RXNzV1FSQ2t2U21QSXJhTHh4UFltejM4N25ibXZnR2JZZDd6SU1yVVlfbWxWX0dubWZycDhpRmtLUzNzU2dVV2d0REp1VG15WUg2cDUzZ0hJZDNBSzFXWnZBeTFvdm5v?oc=5",
-     "published": "2026-12-21T01:41:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52TWtTTkxTRjlubDVkRnNsakhsUG9rZmtZWjc4bFV1T1ppSUItMC1WdzZVQU5HMXV4RWRJbjdOZ0U5MENYb1RBS09WelpLSHgyekNzRUJhM05KcjZPaEpOX3RHQ3Nac096MVRxbldHeExqWVpmbUNRS3dkR0REMzg?oc=5",
+     "published": "2026-12-21T10:17:00.000Z"
+    },
+    {
+     "title": "GENM-C4E (47154E), GENM-C4E: CW GENTING MALAYSIA BERHAD (KIBB) - Market Watch",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oaTg1UnZ6aGVyVjR1WlZ6V1o3ZWNCTVZrNTQxR250OWJWSFJURFdnZFhxczBYQ29Ed3hoajZqV25DRGgyRTh3X19kZnkzTW0tcGhBQk05OWNMOUpSTnpYOTNVYXctQlctWWdNRnlWS0thZ29sa1ZBdWpyYm0?oc=5",
+     "published": "2026-12-21T10:16:00.000Z"
+    },
+    {
+     "title": "TM-C2U (48632U), TM-C2U: CW TELEKOM MALAYSIA BERHAD (AM) - Market Watch",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93dGhOQWJ6eFBzTFlsRElrckdiWHlzR2hjN1h1WXpPemdodXJkaU9KUkxvZTItRUVlUnhrOEd0UkJTVUtwdHVCOWtVeXVLS0JDX0VfWXFKTTQwVU44RHdKeF9YR0pjcVJ6bnNWMFpkM05tZDZlS2kxRzlB?oc=5",
+     "published": "2026-12-21T09:49:00.000Z"
     }
    ]
   }
  },
  "log": [
-  "CNN: 8 items from https://lite.cnn.com/",
+  "CNN: 7 items from https://lite.cnn.com/",
   "The Star: https://www.thestar.com.my/rss/News/Nation -> 404",
   "The Star: https://www.thestar.com.my/rss/News -> 404",
   "The Star: 8 items from https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en"
