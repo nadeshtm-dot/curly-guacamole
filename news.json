@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-20T23:17:31.011Z",
+ "updated": "2026-12-21T05:00:27.452Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "China confirms first MERS cases since 2015, with one death",
-     "brief": "China confirmed three cases of Middle East respiratory syndrome (MERS) on Friday in the northwestern region of ​Xinjiang, the nation’s first since 2015, with one death of ‌an elderly woman.",
-     "link": "https://www.cnn.com/2026/12/20/health/mers-china-initial-death",
-     "published": "2026-12-20T23:17:31.184Z"
+     "title": "Singapore ramps up investigation of Megaspeed saying ‘further allegations’ have emerged",
+     "brief": "Singapore is ramping up its investigations into Megaspeed, a cloud computing company formerly run by Alice Huang — an executive with suspected ties to Chinese intelligence with whom Nvidia CEO Jensen Huang had an…",
+     "link": "https://www.cnn.com/2026/12/20/business/singapore-megaspeed-investigation-nvidia-intl-hnk",
+     "published": "2026-12-20T12:00:00.000Z"
     },
     {
-     "title": "Incoming Senate Armed Services chair says Trump must consult Congress before any military action in Cuba",
-     "brief": "The incoming Senate Armed Services chair insisted on Sunday that President Donald Trump must consult Congress ahead of any potential US military operation in Cuba, part of a broader Democratic backlash to the…",
-     "link": "https://www.cnn.com/2026/12/20/politics/democrats-trump-congress-military-cuba",
-     "published": "2026-12-20T23:16:31.195Z"
-    },
-    {
-     "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
-     "brief": "- One person was killed and several others wounded in unidentified gunfire in the Lebanese capital on Sunday, shortly after a major anti-government rally organized by armed group Hezbollah began breaking up, health…",
-     "link": "https://www.cnn.com/2026/12/20/middleeast/lebanon-killed-hezbollah-beirut-intl",
-     "published": "2026-12-20T23:15:31.206Z"
-    },
-    {
-     "title": "A storm sweeping the country could disrupt Christmas travel",
-     "brief": "Millions of people traveling for the holidays could run into trouble as a storm sweeps across the central and eastern US early next week, bringing a mix of severe thunderstorms, heavy snow and rain just as the…",
+     "title": "A Christmas week storm threatens millions of travelers with everything from blizzard conditions to tornadoes",
+     "brief": "A storm sweeping across the country this week has particularly lousy timing for the millions of Americans traveling for Christmas.",
      "link": "https://www.cnn.com/2026/12/20/weather/a-storm-sweeping-the-country-could-disrupt-christmas-travel-climate",
-     "published": "2026-12-20T23:14:31.209Z"
+     "published": "2026-12-20T12:00:00.000Z"
     },
     {
      "title": "‘SNL’ host Timothee Chalamet calls for AI guardrails in closing segment",
      "brief": "Actor Timothée Chalamet used what he called the “big platform” of “Saturday Night Live” to call for guardrails around rapidly improving AI models.",
      "link": "https://www.cnn.com/2026/12/20/media/timothee-chalamet-ai-guardrails-snl",
-     "published": "2026-12-20T23:13:31.212Z"
+     "published": "2026-12-20T12:00:00.000Z"
+    },
+    {
+     "title": "China confirms first MERS cases since 2015, with one death",
+     "brief": "China confirmed three cases of Middle East respiratory syndrome (MERS) on Friday in the northwestern region of ​Xinjiang, the nation’s first since 2015, with one death of ‌an elderly woman.",
+     "link": "https://www.cnn.com/2026/12/20/health/mers-china-initial-death",
+     "published": "2026-12-20T12:00:00.000Z"
+    },
+    {
+     "title": "Incoming Senate Armed Services chair says Trump must consult Congress before any military action in Cuba",
+     "brief": "The incoming Senate Armed Services chair insisted on Sunday that President Donald Trump must consult Congress ahead of any potential US military operation in Cuba, part of a broader Democratic backlash to the…",
+     "link": "https://www.cnn.com/2026/12/20/politics/democrats-trump-congress-military-cuba",
+     "published": "2026-12-20T12:00:00.000Z"
+    },
+    {
+     "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+     "brief": "- One person was killed and several others wounded in unidentified gunfire in the Lebanese capital on Sunday, shortly after a major anti-government rally organized by armed group Hezbollah began breaking up, health…",
+     "link": "https://www.cnn.com/2026/12/20/middleeast/lebanon-killed-hezbollah-beirut-intl",
+     "published": "2026-12-20T12:00:00.000Z"
     },
     {
      "title": "He lost everything betting on sports — except for VIP perks at DraftKings",
      "brief": "In the spring of 2025, Joe Early found himself living a Boston Celtics fan’s dream.",
      "link": "https://www.cnn.com/2026/12/20/sport/sports-betting-draftkings-propublica",
-     "published": "2026-12-20T23:12:31.201Z"
+     "published": "2026-12-20T12:00:00.000Z"
     },
     {
      "title": "Benihana is betting people want its food — without the show",
      "brief": "Benihana built its reputation on producing a spectacle.",
      "link": "https://www.cnn.com/2026/12/20/food/benihana-express-launch",
-     "published": "2026-12-20T23:11:31.232Z"
-    },
-    {
-     "title": "‘This is a house of cards’: Experts say the US health care system is not prepared for a major calamity",
-     "brief": "Military and civilian officials were trying to figure out how to care for waves of injured American service members being rushed back to the US as part of a simulated large-scale war halfway around the globe.",
-     "link": "https://www.cnn.com/2026/12/20/politics/war-simulation-medical-readiness",
-     "published": "2026-12-20T23:10:31.215Z"
+     "published": "2026-12-20T12:00:00.000Z"
     }
    ]
   },
@@ -62,50 +62,50 @@
     {
      "title": "Authors",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YS05wTm8xSF9hYmpHWm9CYkQ4WU9HdTNpRzZMS1dxVkg1aHdYSGhZeHl4elp2Slg2WC1SNnVnaFB3MWFVNW9iSXU5bEt3Y3BLQXhqRkZQVGlrV2dfcUk5ZUNNSWx0SGc?oc=5",
-     "published": "2026-12-20T17:44:43.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5IY2VMa0NBakxQWUpBVnFRaVpRd0xQM09ldEZ4R2cySjdOQkZoeV9sQ1RfTkh4TGlaaXRrSG9tWlNTY3p5aExWVm5DY08zS0lXNXVJUDR2VQ?oc=5",
+     "published": "2026-12-21T03:14:38.000Z"
+    },
+    {
+     "title": "Bowling: Ethan continues his meteoric rise with mixed open triumph in Penang",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdlF1YlhzQXY0cUtMRDh4LWdZZnppSURabjNWVUZId2dHUHByWTlMemYxaExhTlpLMkFhN3FUS1Q2YkZmREFrRnhkQkNpVW9sbTgtS20yMmQzb3NyRDA3YzRmX096VUdCdjlmalRkcUprbjh5ZVkwWnVtbmVTZ0NSZlU1MUtEUmdmRS1oNGRUUi1YM3VjU0ZfSEcwd1NyM0NHZUprRnR6N2VtUkljenJzZzBnY1ZZaVNZejhn?oc=5",
+     "published": "2026-12-21T03:03:35.000Z"
     },
     {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa1RkQXpndVZnQ2VzOS1RcW8teUxiNnM0RE1XVkxtMXloT01LVEpzUGpFVWxfMHJQZlljS2xBN3BnRG9FTEM5ajB6VlZnV2ZYbkpyWWcxbW90QktCYzRuRndVNUFHRHNxSHZ5Q3RhZUlIUjhnSVB1bmFPUG1yTllHZEpB?oc=5",
-     "published": "2026-12-20T17:02:03.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RYUJVaEJrb3pLQVoyZ2pMMGJ3LWttWXNrNVJ3eXItZ2FBWXpYamdxMFNsWGhwczJEMHJGamlzOWZja25BcnFvUTFVcmpQeFhXUjlsc2JiRXVib24xMm1nT3MtRHVIX2M?oc=5",
+     "published": "2026-12-21T02:50:50.000Z"
     },
     {
-     "title": "Other Sports",
+     "title": "MRDIY-C76 (529676), MRDIY-C76: CW MR D.I.Y. GROUP (M) BERHAD (MACQ) - Market Watch",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03TlBlNDdTZXFBV1lyekxRaEJ3X25uV0tMOWhqX2c1amItbkNCTnVRc200Nk9KbWE5QWJ1a0hma0xpOE9LS010blJzTzJ1NkhCT3RxV09WcXVNZzN1S0xyd3IwTnNhZHl0RkNiMEZZN1VrRTA?oc=5",
-     "published": "2026-12-20T15:42:28.000Z"
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1SFVIYU5zUzJCLWg4b2dpTXB1OGY5d3otZk5hcFhrRDZlVGQzUXRRTlY4SVJzSlNSblo3NVJZbFl2bjc1eHpwZ1FHTUZkZWliSnRzV3ZaZUxKY1VORWxVUlpad3A1NVNydGdaUzF0SUxMUGlvWS1mZlhOZTVBQQ?oc=5",
+     "published": "2026-12-21T02:49:29.000Z"
     },
     {
-     "title": "Two oil tankers struck by drone at Iraq's Basra ports, say sources",
+     "title": "Madani govt may be in stronger position after Barisan's departure, claims Pasir Gudang MP",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNEJDWVRaQlZHUXNyWG5meElCNUZseUg0WFA0Q3dmOWRIcThOajJEalo0N3AxOEJENi1jdU82WXBNdGktUGZScTdaM1Z4NENULWtfTVhNOTQwWThHM3hiLTVWX0IwQmZFM0otc2JYYjIzaWNyMHo1eWJSY0dnc3FhaXU4Tk1EeGU1Zk9ESEZzNmRYaElGUUZGaUVHYmdjR01oLTJvZ21heUFvdTdNNG9TM255YVZJdms?oc=5",
-     "published": "2026-12-20T15:08:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMlhId2RLTkp5ZWpNR1AzcGJMNTVEM05TdHVzTGlsU0lnZ2pGLTNkYUg3OUlaeG9aZW5SUGVjd0N5UHl5QXJ3N0ZDTFo2UUtBWGdNQ1lKUURPSDY1ZzE3eHN4Uk82TEc5QW83MnZnM3FIOEh3aEZ6ZjRJZ1VZdHNzUVFBaXNGelVNOXdHZDJoQk1yWWllUEhGUC1JRGdoQ0czWFlpazRsMmhyQU96NjhJUEVZUnF4aF9GR1F4N2l0NzRLM2NsUkNBYXFuQURxZ21rcFprVGd3OA?oc=5",
+     "published": "2026-12-21T02:45:00.000Z"
     },
     {
-     "title": "Confidence and supply agreement with Federal govt not on Perikatan's agenda, says Ahmad Samsuri",
+     "title": "Other Sports: Amir fights to balance final semester, internship and Olympic qualifications",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYXFDQTB1bHdtY09SRUhac2NSU0FiNkliTEdpQUxQc3ViM1g2U0JfWWtlTnlZb0hKSW1VcGRza3Y4bnZWN0dNaW1pZzRPUHhfOWdzZXZYQ0RGMmxqYlZNOWdTVmNEVWtISHR5VWtYZzJkcGJnTlJIbXdEa3p2Um1DNW1vT1JlWnA2ZEZ0dGhVNHVNc1JCbkR4d3pRZlh1X0xKc0MwWmkxMjh0MXgycTBKWTJ1M0Z5dk8xVnk2RThWWHE2bFZGa0RucngwQzdGYVhmMUV1cGdmNlNVOUg5NG1B?oc=5",
-     "published": "2026-12-20T13:46:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaFhuRGJ1X0RKOWRFMnZQaEN1M2Foa2RDUzU4b3ZmamNxaVQxTzRtMG1YZ29TUGRkczllemtvRU83X3N0d2ZxbVUwOXotNTN0TnJ3N2ZqUjl0VXZ3R1lFb2xFcW5SeHVzSVBJN0Y5RGlYTEd6LUx3UjF4TUFVUW5pekxLZVVxdWRFbFhzZTMxVUp1WVNhWmZoOXNQMGlidy1BNHNzei03YzlxMzdxNHhodkdsNmVYY3RoX2xBVEk0NS1fV291?oc=5",
+     "published": "2026-12-21T02:44:36.000Z"
     },
     {
-     "title": "Armed Forces on highest alert around the clock against cyber threats",
+     "title": "GENTINGC4W (31824W), GENTINGC4W: CW GENTING BERHAD (KIBB) - Market Watch",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ1VsQWpMcHkyXzM5NEREVUdtQklsT1h6NnNNVjIyMUxQYkdoM1NTNHByUnV5RXNnZHdCTHRQc2k2WjI4N2lOYjIzc2F5YWtzOHVJX0U3MmVkMWFFN1pDOTNEdzFHMG43YTBTNjdxeUhkRVRYNDYtdFhIOVo0bVhoYldOWmx1SElXdTNpaGZMckxCMVhXOHM5MmdWWUlsdTlRRVhRZDFMYVU5ZlYzcjY3cHpSaTk?oc=5",
-     "published": "2026-12-20T12:06:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00RGZJdjNRZW1GVU80ZGZneFVzWW9jREZFV0FPUW1XSE11NHAyNWhneFBSVlU3YUNTalBwR3lFTVJrSkFQdjBFQjB2LUJNY3N3V0xGY08ybmJfU2lBbVVoOTZGMzNxNHB2OVMwdHROMjNyR0R1ZWlCajRTT3FfNVE?oc=5",
+     "published": "2026-12-21T02:23:36.000Z"
     },
     {
-     "title": "Accounts clerk falls victim to scammer impersonating her boss, company loses RM300,000",
+     "title": "Metro News",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTFFER251NGhYWVoyLXAwMUFKcm9qV2xZOWQwUmlKX2x6TWROSmtFT25zemZoR0VPTXY0MXRTeEtNczRlWTNkRGpydklsX3RoWGFSU0dMeVhlNHlIMHZCbDZCdnZ3VEJtemN2NHJkdG81WmV6V2tVNDNYWUxWR2steXNtNTFWM1lyd2p2MzZjcE5fak5pb0lqaGZQYnNHM1hFSm1fVVBBQWZzbnBHTHlvRThZSjhEQkh0M3gzTnZ6cUhXTEZCSEZMNkhwTmRlMms?oc=5",
-     "published": "2026-12-20T11:40:00.000Z"
-    },
-    {
-     "title": "From live plucking to recycled feathers, the ethical debate over down in fashion",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeGp2NmVxb1pKYWRXaG1teXdYUEtwZFo5d21UalBQZUtBVVVjdi1mS1RiQXhBaUxNNjk2SDFqVlo0TDRqb3UwQjNpcjktM0piNkY5QzFoM0JUQTFvSVdpajJMRHFUcjN0LTIzWTN1bVl0QUFMRXNGSDdERDYzNDhBekdNb3UxRjM4bFRGMUNBbmhZMlNjaVFoUUkzb3FveWJEYTc0eC0tSVpJcGEtM2VZNmRJNjYzZnZDV0dENTdtQkdhcUNsNUE1bUltdVJjMzFZM3piTFBB?oc=5",
-     "published": "2026-12-20T11:00:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQXhJWVd3LUZkUXh2Y0M4NzdVZ2F3T2hyaGp2VXctX2d5MDU2RXNzV1FSQ2t2U21QSXJhTHh4UFltejM4N25ibXZnR2JZZDd6SU1yVVlfbWxWX0dubWZycDhpRmtLUzNzU2dVV2d0REp1VG15WUg2cDUzZ0hJZDNBSzFXWnZBeTFvdm5v?oc=5",
+     "published": "2026-12-21T01:41:00.000Z"
     }
    ]
   }
