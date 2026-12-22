@@ -1,57 +1,51 @@
 {
- "updated": "2026-12-22T19:02:16.796Z",
+ "updated": "2026-12-22T23:45:05.402Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Why Trump’s hostile takeover of the Red Cross building should ring corruption bells",
-     "brief": "Donald Trump is now officially in the smash-and-grab portion of his presidency.",
-     "link": "https://www.cnn.com/2026/12/22/politics/trump-corruption-red-cross-sale",
-     "published": "2026-12-22T19:02:17.002Z"
+     "title": "Bucks fire GM Jon Horst, days after NBA penalized the team for salary cap circumvention scheme",
+     "brief": "Jon Horst has been fired as Milwaukee’s general manager, three days after the NBA suspended him for his role in a salary cap circumvention scheme that cost the Bucks a $15 million fine and two first-round picks.",
+     "link": "https://www.cnn.com/2026/12/22/sport/bucks-fire-jon-horst",
+     "published": "2026-12-22T23:45:05.573Z"
     },
     {
-     "title": "CDC estimates it will take three to seven years for US to regain measles elimination status",
-     "brief": "As the country battles its worst measles outbreaks in 35 years, the US Centers for Disease Control and Prevention released a plan Tuesday to try to regain measles elimination status – a process CDC Director Dr.",
-     "link": "https://www.cnn.com/2026/12/22/health/measles-elimination-plan",
-     "published": "2026-12-22T19:01:17.065Z"
-    },
-    {
-     "title": "SantaCon-vict: Organizer of annual Christmas crawl accused of stealing over $1 million intended for charity pleads guilty",
-     "brief": "Three nights before Christmas, the former organizer of SantaCon — whom the Justice Department accused of stealing $1.4 million from charity — pleaded guilty to filing a false tax return.",
-     "link": "https://www.cnn.com/2026/12/22/politics/santa-con-pleads-guilty-charity-tax-fraud",
-     "published": "2026-12-22T18:58:17.054Z"
-    },
-    {
-     "title": "Trump says he’s turning Red Cross HQ into a White House extension — by selling it to his library foundation",
+     "title": "Trump says he’s turning Red Cross HQ into a White House extension — raising concerns even among GOP allies",
      "brief": "President Donald Trump said Tuesday that the historic headquarters of the American Red Cross is being sold to his library’s foundation so it can serve as an extension of the White House complex.",
      "link": "https://www.cnn.com/2026/12/22/politics/red-cross-sale-trump-library-white-house",
-     "published": "2026-12-22T18:57:17.062Z"
+     "published": "2026-12-22T23:44:05.605Z"
     },
     {
-     "title": "Iran grants women motorcycle licenses for the first time",
-     "brief": "Iran handed out motorcycle licenses to women for the first time on Tuesday, marking a shift in a country where women’s freedoms have long been curbed by the state.",
-     "link": "https://www.cnn.com/2026/12/22/middleeast/iran-women-motorcycle-license-authorization-intl",
-     "published": "2026-12-22T18:56:17.070Z"
+     "title": "NBA awards expansion franchise to Las Vegas",
+     "brief": "Las Vegas’ decades-long pursuit of an NBA franchise is finally over, after the league’s board of governors unanimously voted Tuesday to accept a $13 billion bid from a group led by Walmart heiress Nancy Walton Laurie…",
+     "link": "https://www.cnn.com/2026/12/22/sport/las-vegas-awarded-nba-franchise",
+     "published": "2026-12-22T23:43:05.594Z"
     },
     {
-     "title": "Hegseth summoned to testify before Congress on Iran war",
-     "brief": "Defense Secretary Pete Hegseth has been summoned to testify before Congress in the new year on the war with Iran, where he’ll be questioned about the necessity of the conflict and the administration’s “changing…",
-     "link": "https://www.cnn.com/2026/12/22/politics/hegseth-summoned-to-testify-before-congress-on-iran-war",
-     "published": "2026-12-22T18:55:17.046Z"
+     "title": "At least 23 people die after a landslide in Peru amid warnings about the effects of ‘El Niño’",
+     "brief": "At least 23 people died after a landslide sent a cascade of mud and rocks into the municipality of San Gabán in southern Peru on Tuesday.",
+     "link": "https://www.cnn.com/2026/12/22/americas/peru-landslide-after-el-nino-effect-warnings-intl-latam",
+     "published": "2026-12-22T23:42:05.630Z"
     },
     {
-     "title": "Short schedule, packed agenda: Eisenkot heads to Mar-a-Lago for first Trump meeting",
-     "brief": "Less than two weeks after taking office, Israeli Prime Minister Gadi Eisenkot is in Florida on Tuesday for his first big test as a statesman: a meeting with US President Donald Trump.",
-     "link": "https://www.cnn.com/2026/12/21/middleeast/eisenkot-trump-meeting-intl",
-     "published": "2026-12-21T12:00:00.000Z"
+     "title": "New York boat captain pleads guilty after deadly capsizing",
+     "brief": "A boat captain pleaded guilty to federal misconduct and neglect charges for capsizing a boat near the Statue of Liberty this summer, killing a mother and her baby.",
+     "link": "https://www.cnn.com/2026/12/22/us/boat-captain-guilty-deadly-capsizing",
+     "published": "2026-12-22T23:41:05.619Z"
     },
     {
-     "title": "In Puerto Rico’s dry southwest, a $2 billion resort plan fuels a fight over water",
-     "brief": "Standing on a dock by the sleepy seaside community of Boquerón, Sirena Montalvo points across the bay to a hilly tract of land.",
-     "link": "https://www.cnn.com/2026/12/21/americas/puerto-rico-esencia-boqueron-intl-latam",
-     "published": "2026-12-21T12:00:00.000Z"
+     "title": "4 men arrested in fatal shooting of a Florida college student at a campground",
+     "brief": "Four men have been arrested on criminal charges over the fatal shooting of a 19-year-old Florida college student who was struck in the head from afar while camping last month, authorities said.",
+     "link": "https://www.cnn.com/2026/12/22/us/fatal-shooting-florida-college-student-campground",
+     "published": "2026-12-22T23:39:05.807Z"
+    },
+    {
+     "title": "Iraqi leader tells US not to use country to attack neighbors after lethal drone strike",
+     "brief": "Iraqi Prime Minister Ali al-Zaidi told the United States on Tuesday not to use his country for attacks on neighboring nations after a drone strike on a vehicle in southern Iraq killed at least four people.",
+     "link": "https://www.cnn.com/2026/12/22/middleeast/iraq-iran-drone-strike-us-intl",
+     "published": "2026-12-22T23:38:05.600Z"
     }
    ]
   },
@@ -60,16 +54,16 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "Russian attacks on Kyiv hit apartment buildings, injure two",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWjFHUW8zZWJ1b2dsM05Sa3lPN0JVYjZJd1REazRSM1lYWnFjYlJ2eDRIR1RnU2M1Qk50bGdqemd4Rm9mQTBfOUZqOV9BbVhuZER2aFl3bU4wWGdUbnpCZFJfUlA5LWUzMVNOV1ZYSXhrU01WUGk3R0JYWW54SUlfekJwRXBpY2lqWXVvLWhGYlZtdjlSeU9IaXJWN2RVMmZOSksta2RMUzYwcUU?oc=5",
-     "published": "2026-12-22T18:04:00.000Z"
-    },
-    {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YVDI3dXQxX0tkbFc2U2NISmQ0VG9GWnF4VUpxZGFmUko2ZTRCUEE4WFRsbkFBVmE4d0JjYUJQd2l0MVY1Y1czT3haZkxRUHltYjh2bXdnYU8weDFRTDFFZEJxR3pqM2xhRThicnpUSVpZVWc?oc=5",
-     "published": "2026-12-22T16:15:59.000Z"
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXMXVxanJzVFJBZlA4R1U0X2VkOERfbEVTaWN4WS1iVVY1MTU1V1ZYZDFoZ2tMUWVPUHEzdTN5SFVhT2JQQ1R3OExHWGUwS052aklkV2JjMV9OTksxeFU3cHhKQlV6ampzZWk1SXZ2RnA2VFc1MHlLY1lDZGhrX1U?oc=5",
+     "published": "2026-12-22T23:29:38.000Z"
+    },
+    {
+     "title": "Couple killed after crashing motorcycle into lorry",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOek9FRGxRZlFjYkZfSmNxT0s1RlFQOGw3VElPNWZYcE00TEFab0Z3Z3plb0pqZXhrQkdwUGNqVERsV3Q5VzdINjBXYno0cjdySHZwbEVTWl9GbXFtZ2NTSjFxZGJWb0VnUE41Mzlvdjl3RnNXU1JYcWxSYTJEeFhSeVNoR09sc18wTnhyWWlvdVZmMXpNWE56Z0NjaGZJSGlVTkE?oc=5",
+     "published": "2026-12-22T15:11:00.000Z"
     },
     {
      "title": "Govt institutions to prioritise local produce from Jan 1, 2027",
@@ -78,10 +72,22 @@
      "published": "2026-12-22T15:07:00.000Z"
     },
     {
-     "title": "THE NEW ECONOMICS OF ENERGY SECURITY",
+     "title": "Cathay eyes over 10% returns, to spend well beyond HK$150 billion on expansion",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdUwtQU5lRWZVck0ydk10eGNubGp3Ukk3MmJaampaWkxWRTJyemJhRS1adU9SZ00wU2FUc29fWWNjSlVoUXQ4Q0ZaT1FmSnp0aHhsUEhxcEVEZUJHa1lyN0U4MFIxUkRTTHhKOXBOVmpVTlVoRjJNVmk3Y1Z4UXd5RUMxS1hfbVZ5bWtfV3pfMA?oc=5",
-     "published": "2026-12-22T13:02:19.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaDVfYjFuZnRta0xNVXJJZTZGUHlZWlV2TGxGTmMzNUx5djh0TlpXSTFIVENHZ3AybnhiWXk5NGEycXlldVJWSzZTa0dLMi1vX3YxZ21aeXlrbmVuaXE5bVRRVFg0WHlCSW1nOERrai1pNzZPQTl0UVpwRUEwQlZubjBhc1FWMy16RUFBdlE4Q3U4N2wxT2pKLVFHM2R6V2sxT2tFZ3FBdGJnU1Fkano2dkhTY09EWk1hbFcxZzdPbXg1ajJKcFJLY0F6SW9Gc2F2aDFMMQ?oc=5",
+     "published": "2026-12-22T14:15:00.000Z"
+    },
+    {
+     "title": "Malaysia's new finance minister's challenge",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJqR1Fpa0V0TjhBVEgwcVpkMWIzQmE4QW1EemtjSGdVV2hFdXRzdnMzVURhVzYzZlRvc1FFVV9wYVphbmV4d2NZUnpicXNRYzVJU3RzeGRORERWODlQVWcxWU5hclNKNnJfU3lyODVfQ09FYlFicWl4bV9mRTdTdlRGeUNjU3J4UjdDWmEyUHVhVVRJZ0NPeFJXMXFyNElVZHZWa2tYTkFMelRx?oc=5",
+     "published": "2026-12-22T13:40:00.000Z"
+    },
+    {
+     "title": "Turkish prosecutor seeks 377 years for jailed Istanbul mayor",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQejFVRzl3ZXpnWER4MFpuNkdOVVhDblFwZVBoUVFLQ1JqZHFCZjFDZHVDS21oajdzUDVQZXhmdmQtWHlSTW4tNUlHSDQtZjRDelJxRnRjVlAwWmU3WFBVb3pCMWVXY0g5M2pMb1pyLVhlVl9jZ2I1SlkySGdtZVlRb1hzUkRnZjZzcEY4eUlGYW5SUWhVNFc4ZXJCcl9wQlR0aGhra0xPUHkzcl93QXc?oc=5",
+     "published": "2026-12-22T13:06:00.000Z"
     },
     {
      "title": "China threatens countermeasures over US chip Bill, but analysts say Beijing may bide its time",
@@ -90,28 +96,16 @@
      "published": "2026-12-22T12:09:00.000Z"
     },
     {
-     "title": "Singaporean woman jailed for repeatedly using twin sister’s passport to enter Malaysia after losing her own",
+     "title": "Dealing with the pain of inserting an IUD",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeUlGdDFmZlZ5R1EwUWZMa0xGaXlIWHJwakNKMWYxb1pPNWIxa291VEtQQjdNV1BwblRmVi1Idzl0c3Jvcm15bFBHcl9WRDB4SS1PczFQYm1GaFJEWDIwX2dHT2xNUVNvNVVfMElqUWRoUndXQnVtb2dkZUMwLV9hV2V3SmFSOTRibzlHa1h0Y1VCR25DdGFtQnllSnVKSjhYQml2dVRIM29tSE9ZUzN2WF9iQy1qclVKUTFzNzZTNml2STlLNjRjaWdiUFRrb01LR0JKakNoVEhkV29VaTF2MnI5eWZwV0dMSkJub3JCWFRiOFhGYkpOZGt0NVJKUQ?oc=5",
-     "published": "2026-12-22T11:45:00.000Z"
-    },
-    {
-     "title": "Exclusive-Italy widens VAT crackdown to Spotify, TikTok and Google",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN2lDOFB4eURUUndBWGd4RDRod3daSllYRW9oaTFUTUJUb2FYa3BzRXJkVjljZExmeE5oSEx1Nk5IVTFYbTlWa1p6dlh0cHVqUV8zX2RLS0w5bUVPRkV5VF9VY0hpa2tyWjVOZUZObjNURTE2clR2NU5ndGdTcXdfQWp0eGwwSFdieEI5aGVyb2RKbnNXRU41OXpCQnNGSjVZenRmX0Z5ZjNzY3dnUkVVTFAtNG5PQUloSHc?oc=5",
-     "published": "2026-12-22T10:34:00.000Z"
-    },
-    {
-     "title": "Delhi Transport Corporation bus tragedy: A brother’s sacrifice, a student’s dreams and families torn apart",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSTNWU29RVmN2cFAwR1hoZUllMjZLenNSbVVtWllmVkVKN1gyN0JZa0NGRGU2ZDVqUExBZWNDU3A3N3NyaWROSmRGcjRDWTVuVDFPWHB4Y1JQc2x4X09lOVQxeHVKN0xScHo3M0xfN0owMlI0T0lrWXNYa0FXS0h3SmxMTWh0Rm1tbVJxaEZwcUF1YzJQY21wOS1uR3NUbmJnN1p5V3ZwQ1MtdWs5WW9GelZYMXBvcTYtTC1oaXFneTROakRyTWFEQ2JBMnk0enBDRURkNG5WZE9SYUFVZmtTOUdxSTFRYUp6SDNxSGp0RVI1LWt3azEwSw?oc=5",
-     "published": "2026-12-22T10:17:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRkkwQVNGVU82S1dZTkFvcVMxT1A5R3lwbk1nMDI3QjU0N21wMUJJRVpPRzBENzRkZ0RVbVZQMHZaRmpldUVqWWEtbllNaFVFVlJqeWhneUFDYTRzZHJ2VEpDeXN4aVNTN3I2RjdDRlVHWF9xUlpWR19sUVZmSWVqQk5pNEZEdWNjekhoNUJXTGpha25RcDZRZDJJTQ?oc=5",
+     "published": "2026-12-22T12:00:00.000Z"
     }
    ]
   }
  },
  "log": [
-  "CNN: 8 items from https://lite.cnn.com/",
+  "CNN: 7 items from https://lite.cnn.com/",
   "The Star: https://www.thestar.com.my/rss/News/Nation -> 404",
   "The Star: https://www.thestar.com.my/rss/News -> 404",
   "The Star: 8 items from https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en"
