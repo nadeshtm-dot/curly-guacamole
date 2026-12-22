@@ -1,33 +1,45 @@
 {
- "updated": "2026-12-22T03:12:10.819Z",
+ "updated": "2026-12-22T11:15:33.035Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Lauren Boebert resigns early from House after losing reelection",
-     "brief": "GOP Rep. Lauren Boebert of Colorado made an unusual announcement Monday moments after the House’s final vote of the year: She was resigning from Congress effectively immediately.",
-     "link": "https://www.cnn.com/2026/12/21/politics/lauren-boebert-resigns-early",
-     "published": "2026-12-21T12:00:00.000Z"
+     "title": "JD Vance shows he’s not the alpha dog the right is looking for",
+     "brief": "Last year, AmericaFest – the event hosted by the young right-wing group Turning Point USA – seemed to solidify Vice President JD Vance’s status as the overwhelming favorite for the 2028 Republican presidential…",
+     "link": "https://www.cnn.com/2026/12/22/politics/vance-turning-point-boos",
+     "published": "2026-12-22T11:14:33.393Z"
     },
     {
-     "title": "Trump administration proposes subsidy for married stay-at-home parents",
-     "brief": "The Trump administration plans to make families with a stay-at-home parent newly eligible for a $9,000-per-child government subsidy – a controversial initiative championed by Vice President JD Vance that some…",
-     "link": "https://www.cnn.com/2026/12/21/politics/trump-vance-stay-at-home-parents",
-     "published": "2026-12-21T12:00:00.000Z"
+     "title": "Is Tamiflu safe for kids? A pediatrician answers parents’ most common questions",
+     "brief": "Flu cases spiked earlier than usual in 2026, and families are going to their doctor with lots of questions about Tamiflu.",
+     "link": "https://www.cnn.com/2026/12/22/health/tamiflu-kids-pediatrician-wellness",
+     "published": "2026-12-22T11:13:33.388Z"
     },
     {
-     "title": "How Trump’s former body man became a far-right foe of JD Vance",
-     "brief": "Depending on the observer, John McEntee’s appearance before thousands of young conservatives last weekend was either an artificially engineered spectacle or the improbable birth of a political movement .",
-     "link": "https://www.cnn.com/2026/12/21/politics/john-mcentee-jd-vance-americafest-trump",
-     "published": "2026-12-21T12:00:00.000Z"
+     "title": "Death toll from Serbia’s explosives factory blasts climbs to 20",
+     "brief": "The death toll from a series of huge blasts at an explosives factory outside Serbia’s capital earlier this month has climbed to 20, the interior minister said on Tuesday.",
+     "link": "https://www.cnn.com/2026/12/22/europe/death-toll-serbias-explosives-factory-intl",
+     "published": "2026-12-22T11:12:33.399Z"
     },
     {
-     "title": "As Trump floats invading Cuba, caution flags go up — including from Rubio",
-     "brief": "The Trump administration is threatening to use the military to try to change the regime of another country for the third time this year — this time in Cuba .",
-     "link": "https://www.cnn.com/2026/12/21/politics/marco-rubio-cuba-caution",
-     "published": "2026-12-21T12:00:00.000Z"
+     "title": "The long-shot Democrats determined to prove their wins were not a fluke",
+     "brief": "By an internal count, Raymond Smith’s midterm win in North Carolina pushed Democrats to 260 seats in the incoming House — the largest majority for the party since the 1990s.",
+     "link": "https://www.cnn.com/2026/12/22/politics/democrats-long-shots-congress",
+     "published": "2026-12-22T11:11:33.379Z"
+    },
+    {
+     "title": "A very human problem is supercharging AI cyberattacks",
+     "brief": "AI has significantly leveled the cybersecurity playing field .",
+     "link": "https://www.cnn.com/2026/12/22/business/ai-cyberattacks-social-engineering",
+     "published": "2026-12-22T11:10:33.373Z"
+    },
+    {
+     "title": "UN set for first caretaker secretary-general in 65 years after failing to agree on permanent leader",
+     "brief": "The United Nations is set to name Guyanese official Catherine Pollard as its first caretaker secretary-general in more than 60 years, after the Security Council failed to agree on a permanent candidate.",
+     "link": "https://www.cnn.com/2026/12/22/world/un-caretaker-secretary-general-catherine-pollard-intl",
+     "published": "2026-12-22T11:08:33.396Z"
     },
     {
      "title": "UK judge gives life sentence to man in Pelicot-type rape case, hails ex-wife as a ‘hero of our time’",
@@ -36,36 +48,72 @@
      "published": "2026-12-21T12:00:00.000Z"
     },
     {
-     "title": "Elon Musk and SpaceX deposit shares in Trump Accounts",
-     "brief": "Millions of claimed Trump Accounts , the new federal savings and investment vehicle for children, now have SpaceX shares donated by Elon Musk and his company.",
-     "link": "https://www.cnn.com/2026/12/21/politics/elon-musk-spacex-trump-accounts",
-     "published": "2026-12-21T12:00:00.000Z"
-    },
-    {
-     "title": "Amid UN turmoil, US will enter 2027 with top jobs unfilled",
-     "brief": "It has been a tumultuous end to 2026 at the US Mission to the United Nations, which will now enter the new year without a permanent or deputy permanent representative in place.",
-     "link": "https://www.cnn.com/2026/12/21/politics/us-united-nations-turmoil",
-     "published": "2026-12-21T12:00:00.000Z"
-    },
-    {
-     "title": "Guilty verdict in hate crime killing of Black people at a Buffalo supermarket may lead to execution",
-     "brief": "A white man who killed 10 people at an upstate New York grocery store because they were Black was convicted of racial hate crimes Monday, a verdict that could lead to the federal death penalty.",
-     "link": "https://www.cnn.com/2026/12/21/us/closing-arguments-buffalo-store-shooting-trial-hnk",
+     "title": "Romania faces ‘full spectrum’ of Russian hybrid warfare as drone attacks intensify",
+     "brief": "Romania finds itself in the crosshairs of an expanding Russian campaign of hybrid warfare, confronting frequent drone attacks off its Black Sea coast and incidents of sabotage on its territory.",
+     "link": "https://www.cnn.com/2026/12/21/europe/romania-russia-europe-nato-drone-attacks-intl",
      "published": "2026-12-21T12:00:00.000Z"
     }
    ]
   },
   "thestar": {
    "name": "The Star",
-   "feed": "",
-   "items": []
+   "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
+   "items": [
+    {
+     "title": "Latest",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRk9Lc1pta0RrTkxfWWlEUXdMTVExbTlia2NwQ3dSU2dJQkNxbzlXYUlUVDdTbURhTjE3R29SeElveGRkX2VLV2tzQmtpeXM0cFpPRkF5TjFHZmdlUEprU0h5SE5ReWNTNGdhaFJEX2hWNWRJVkJXV0JfQTRtVjFLNA?oc=5",
+     "published": "2026-12-22T10:02:05.000Z"
+    },
+    {
+     "title": "BRODCOM-H1 (0740H1), BRODCOM-H1: PW BROADCOM INC. (MIBB) - Market Watch",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FVzllb3BtTnpTa0YyeDF2LWg0dWE5X1JINWZNSHdORm82QTItelZpZDFmLWV1bzM1Zmo1bXhoay1OeVVjcWZScTBTMnRMTHR1UDFpZEptRExhZ3VJT19UNFJvNkhzWE1oVjRZUGx4c2traFk5ZXFCajQwbjN1aTQ?oc=5",
+     "published": "2026-12-22T08:52:00.000Z"
+    },
+    {
+     "title": "NIKKEI-H27 (065427), NIKKEI-H27: PW NIKKEI STOCK AVERAGE (NIKKEI 225) (MACQ) - Market Watch",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IUTJCcGRIcGowS3ZRbG5VN0N2dFppMFFtQUNnRjcxSkpVZ18wOFcxV2RfcTdaSG5pNEVIWHJYbTNUaWNWNjBDRXBDNHhSdG9nQWVhc1dPbFVqQ054blhHeUlpNG5pZVNkXzd2X2tqclVYRXRvREdRa1dSNnlHdnM?oc=5",
+     "published": "2026-12-22T08:10:00.000Z"
+    },
+    {
+     "title": "Cabinet changes on hold pending BN leaders’ official resignations, says Anwar",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU0ZyT1ktWmpScTBNa05maDdwSEpsYnV1bzVjZ0RSN0lkTWZ3S3hhU2g2YjJhTmNYUTlyUXpJWTh6Um9KTTVwMGo0RUo0T0lDR2dmLUJTLS1vZDluQTkwaEx1eVEwUFdQcTVlQ1RBU1cwU2FMNE9UWk9STVNuSHlTVnUxU0NvY3EyRXR2X1JKR3VfYUJXTlhHVTA0NFVZOWxoZnYxVTdObVFXcmZvYy1Fd2ZTUEtLSVVfcmxlQkgwVVR0dk0?oc=5",
+     "published": "2026-12-22T07:44:00.000Z"
+    },
+    {
+     "title": "Anwar to discuss political developments, Selangor MB replacement with PKR",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNXzBYa0d0SXlBZ2dnNFpDSTgzVFBjSXVvUV9XNE5ueHR5SVJ3SEVqSEpSaHBxdjRmNG9Ob3Vyc24wZ2tUdmJQUjlpNkZ6TVpYOFE4dUR5Z3o5OHdZeEJMM0xnR0ozQnBJMjlyX1ZGUEgwdEVIV2xJb1ZndHFiRUlEY2VaLWZqYm5IYWdDSm1TdURKSGwycDA3TGNRYkwwTnJUZWVQcTE4bFRrSE15MmVsRFBVM1pmMnVjUmM5eHRLNA?oc=5",
+     "published": "2026-12-22T05:37:00.000Z"
+    },
+    {
+     "title": "Oil prices inch down as rising supply in Middle East offsets shipping risks",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPank0Q3o2dnUxVDNVTDl4UDIwdWc3ZThrVUtXNnFSdmhrRVJvNEZkRUt6VUhCSEt2VVpQenF5NGx4dlV3SV91X05KZlFZbE8xcllQbE5aaF9CUUl3alliR2lFR1RMVFFRWHlxYkwyQ0hTRHl4ZWJNZTh3SEJ0d29VbmRxR0JBUUdmOUNHc1RBYktTM1NnbXRCVnJzWkRIbHREZTk4dFdReWdQeVNaVTRyN1BRZEYxdUk3djRHaWp6QnhwQ3dVN2Q0dEQ3aWdka24xc0E?oc=5",
+     "published": "2026-12-22T04:54:00.000Z"
+    },
+    {
+     "title": "Authors",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YODVDT2N4UThXaU0xLURDaElkSS10azNZNm1xdUMzMnpVd2x6TWZFU0FVdTA0TW1YQmpGX042dGlJN0tBV0IwMFhWT2lTQ183M01ZRmpsUVR1UzFnRnU5WXBONA?oc=5",
+     "published": "2026-12-22T04:12:13.000Z"
+    },
+    {
+     "title": "King's official social media channels share swearing-in of new ministers",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcThreUlzNk5hUGVYTWtGM3NVZnYwdkhZUlhXMEE4ejdKSTdFaTJBalBZd3ZUQmlvLWk5R1NLYzctVGtyTGFYd3pKTzFNb3AzM1d5Q19kV0p0aXVlZHZkeEJ1THcxU2hwek5wcU80ekxRbEY2QlB6Z1BBQ2Ezc0N2aXZITUMtXzNDUGVLakx1bDNWNHJSYWxhWGl1b05CYnk5WkRyZ0NIU0JrTklMMmVVeDJ2SGJkZGtKNDFpbGl1dTNfQQ?oc=5",
+     "published": "2026-12-22T03:50:00.000Z"
+    }
+   ]
   }
  },
  "log": [
   "CNN: 8 items from https://lite.cnn.com/",
   "The Star: https://www.thestar.com.my/rss/News/Nation -> 404",
   "The Star: https://www.thestar.com.my/rss/News -> 404",
-  "The Star: https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en -> 503",
-  "The Star: 0 items from nowhere"
+  "The Star: 8 items from https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en"
  ]
 }
