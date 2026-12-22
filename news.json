@@ -1,56 +1,56 @@
 {
- "updated": "2026-12-22T11:15:33.035Z",
+ "updated": "2026-12-22T19:02:16.796Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "JD Vance shows he’s not the alpha dog the right is looking for",
-     "brief": "Last year, AmericaFest – the event hosted by the young right-wing group Turning Point USA – seemed to solidify Vice President JD Vance’s status as the overwhelming favorite for the 2028 Republican presidential…",
-     "link": "https://www.cnn.com/2026/12/22/politics/vance-turning-point-boos",
-     "published": "2026-12-22T11:14:33.393Z"
+     "title": "Why Trump’s hostile takeover of the Red Cross building should ring corruption bells",
+     "brief": "Donald Trump is now officially in the smash-and-grab portion of his presidency.",
+     "link": "https://www.cnn.com/2026/12/22/politics/trump-corruption-red-cross-sale",
+     "published": "2026-12-22T19:02:17.002Z"
     },
     {
-     "title": "Is Tamiflu safe for kids? A pediatrician answers parents’ most common questions",
-     "brief": "Flu cases spiked earlier than usual in 2026, and families are going to their doctor with lots of questions about Tamiflu.",
-     "link": "https://www.cnn.com/2026/12/22/health/tamiflu-kids-pediatrician-wellness",
-     "published": "2026-12-22T11:13:33.388Z"
+     "title": "CDC estimates it will take three to seven years for US to regain measles elimination status",
+     "brief": "As the country battles its worst measles outbreaks in 35 years, the US Centers for Disease Control and Prevention released a plan Tuesday to try to regain measles elimination status – a process CDC Director Dr.",
+     "link": "https://www.cnn.com/2026/12/22/health/measles-elimination-plan",
+     "published": "2026-12-22T19:01:17.065Z"
     },
     {
-     "title": "Death toll from Serbia’s explosives factory blasts climbs to 20",
-     "brief": "The death toll from a series of huge blasts at an explosives factory outside Serbia’s capital earlier this month has climbed to 20, the interior minister said on Tuesday.",
-     "link": "https://www.cnn.com/2026/12/22/europe/death-toll-serbias-explosives-factory-intl",
-     "published": "2026-12-22T11:12:33.399Z"
+     "title": "SantaCon-vict: Organizer of annual Christmas crawl accused of stealing over $1 million intended for charity pleads guilty",
+     "brief": "Three nights before Christmas, the former organizer of SantaCon — whom the Justice Department accused of stealing $1.4 million from charity — pleaded guilty to filing a false tax return.",
+     "link": "https://www.cnn.com/2026/12/22/politics/santa-con-pleads-guilty-charity-tax-fraud",
+     "published": "2026-12-22T18:58:17.054Z"
     },
     {
-     "title": "The long-shot Democrats determined to prove their wins were not a fluke",
-     "brief": "By an internal count, Raymond Smith’s midterm win in North Carolina pushed Democrats to 260 seats in the incoming House — the largest majority for the party since the 1990s.",
-     "link": "https://www.cnn.com/2026/12/22/politics/democrats-long-shots-congress",
-     "published": "2026-12-22T11:11:33.379Z"
+     "title": "Trump says he’s turning Red Cross HQ into a White House extension — by selling it to his library foundation",
+     "brief": "President Donald Trump said Tuesday that the historic headquarters of the American Red Cross is being sold to his library’s foundation so it can serve as an extension of the White House complex.",
+     "link": "https://www.cnn.com/2026/12/22/politics/red-cross-sale-trump-library-white-house",
+     "published": "2026-12-22T18:57:17.062Z"
     },
     {
-     "title": "A very human problem is supercharging AI cyberattacks",
-     "brief": "AI has significantly leveled the cybersecurity playing field .",
-     "link": "https://www.cnn.com/2026/12/22/business/ai-cyberattacks-social-engineering",
-     "published": "2026-12-22T11:10:33.373Z"
+     "title": "Iran grants women motorcycle licenses for the first time",
+     "brief": "Iran handed out motorcycle licenses to women for the first time on Tuesday, marking a shift in a country where women’s freedoms have long been curbed by the state.",
+     "link": "https://www.cnn.com/2026/12/22/middleeast/iran-women-motorcycle-license-authorization-intl",
+     "published": "2026-12-22T18:56:17.070Z"
     },
     {
-     "title": "UN set for first caretaker secretary-general in 65 years after failing to agree on permanent leader",
-     "brief": "The United Nations is set to name Guyanese official Catherine Pollard as its first caretaker secretary-general in more than 60 years, after the Security Council failed to agree on a permanent candidate.",
-     "link": "https://www.cnn.com/2026/12/22/world/un-caretaker-secretary-general-catherine-pollard-intl",
-     "published": "2026-12-22T11:08:33.396Z"
+     "title": "Hegseth summoned to testify before Congress on Iran war",
+     "brief": "Defense Secretary Pete Hegseth has been summoned to testify before Congress in the new year on the war with Iran, where he’ll be questioned about the necessity of the conflict and the administration’s “changing…",
+     "link": "https://www.cnn.com/2026/12/22/politics/hegseth-summoned-to-testify-before-congress-on-iran-war",
+     "published": "2026-12-22T18:55:17.046Z"
     },
     {
-     "title": "UK judge gives life sentence to man in Pelicot-type rape case, hails ex-wife as a ‘hero of our time’",
-     "brief": "A British man who drugged and raped his then-wife and advertised online for other men to abuse her, in a case that has drawn comparison with that of Frenchwoman Gisèle Pelicot, was sentenced Monday to life…",
-     "link": "https://www.cnn.com/2026/12/21/uk/philip-young-sentencing",
+     "title": "Short schedule, packed agenda: Eisenkot heads to Mar-a-Lago for first Trump meeting",
+     "brief": "Less than two weeks after taking office, Israeli Prime Minister Gadi Eisenkot is in Florida on Tuesday for his first big test as a statesman: a meeting with US President Donald Trump.",
+     "link": "https://www.cnn.com/2026/12/21/middleeast/eisenkot-trump-meeting-intl",
      "published": "2026-12-21T12:00:00.000Z"
     },
     {
-     "title": "Romania faces ‘full spectrum’ of Russian hybrid warfare as drone attacks intensify",
-     "brief": "Romania finds itself in the crosshairs of an expanding Russian campaign of hybrid warfare, confronting frequent drone attacks off its Black Sea coast and incidents of sabotage on its territory.",
-     "link": "https://www.cnn.com/2026/12/21/europe/romania-russia-europe-nato-drone-attacks-intl",
+     "title": "In Puerto Rico’s dry southwest, a $2 billion resort plan fuels a fight over water",
+     "brief": "Standing on a dock by the sleepy seaside community of Boquerón, Sirena Montalvo points across the bay to a hilly tract of land.",
+     "link": "https://www.cnn.com/2026/12/21/americas/puerto-rico-esencia-boqueron-intl-latam",
      "published": "2026-12-21T12:00:00.000Z"
     }
    ]
@@ -60,52 +60,52 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
+     "title": "Russian attacks on Kyiv hit apartment buildings, injure two",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWjFHUW8zZWJ1b2dsM05Sa3lPN0JVYjZJd1REazRSM1lYWnFjYlJ2eDRIR1RnU2M1Qk50bGdqemd4Rm9mQTBfOUZqOV9BbVhuZER2aFl3bU4wWGdUbnpCZFJfUlA5LWUzMVNOV1ZYSXhrU01WUGk3R0JYWW54SUlfekJwRXBpY2lqWXVvLWhGYlZtdjlSeU9IaXJWN2RVMmZOSksta2RMUzYwcUU?oc=5",
+     "published": "2026-12-22T18:04:00.000Z"
+    },
+    {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRk9Lc1pta0RrTkxfWWlEUXdMTVExbTlia2NwQ3dSU2dJQkNxbzlXYUlUVDdTbURhTjE3R29SeElveGRkX2VLV2tzQmtpeXM0cFpPRkF5TjFHZmdlUEprU0h5SE5ReWNTNGdhaFJEX2hWNWRJVkJXV0JfQTRtVjFLNA?oc=5",
-     "published": "2026-12-22T10:02:05.000Z"
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YVDI3dXQxX0tkbFc2U2NISmQ0VG9GWnF4VUpxZGFmUko2ZTRCUEE4WFRsbkFBVmE4d0JjYUJQd2l0MVY1Y1czT3haZkxRUHltYjh2bXdnYU8weDFRTDFFZEJxR3pqM2xhRThicnpUSVpZVWc?oc=5",
+     "published": "2026-12-22T16:15:59.000Z"
     },
     {
-     "title": "BRODCOM-H1 (0740H1), BRODCOM-H1: PW BROADCOM INC. (MIBB) - Market Watch",
+     "title": "Govt institutions to prioritise local produce from Jan 1, 2027",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FVzllb3BtTnpTa0YyeDF2LWg0dWE5X1JINWZNSHdORm82QTItelZpZDFmLWV1bzM1Zmo1bXhoay1OeVVjcWZScTBTMnRMTHR1UDFpZEptRExhZ3VJT19UNFJvNkhzWE1oVjRZUGx4c2traFk5ZXFCajQwbjN1aTQ?oc=5",
-     "published": "2026-12-22T08:52:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeVVFVURzaFk2b1RkZTliUVFXaXVRbWZDZGxCeDQyN2U4RTFTVC1KU0lqNVpGaF82b3VVMGxRZUE0Z2hrZ2lUWktoRmFqOWdoWlRXU01RVGdXNzhVdEM5Mm5UWTR2am5LZktOX19rbllrZjJ4bnlodGRWcUwyU29Cbk1YTnRuYzNjc3ZXajNtOXA4dnZnNVo4Skllb0ZZRkFKOU5KUDF6Y1dTRWlGY3hkTA?oc=5",
+     "published": "2026-12-22T15:07:00.000Z"
     },
     {
-     "title": "NIKKEI-H27 (065427), NIKKEI-H27: PW NIKKEI STOCK AVERAGE (NIKKEI 225) (MACQ) - Market Watch",
+     "title": "THE NEW ECONOMICS OF ENERGY SECURITY",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IUTJCcGRIcGowS3ZRbG5VN0N2dFppMFFtQUNnRjcxSkpVZ18wOFcxV2RfcTdaSG5pNEVIWHJYbTNUaWNWNjBDRXBDNHhSdG9nQWVhc1dPbFVqQ054blhHeUlpNG5pZVNkXzd2X2tqclVYRXRvREdRa1dSNnlHdnM?oc=5",
-     "published": "2026-12-22T08:10:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdUwtQU5lRWZVck0ydk10eGNubGp3Ukk3MmJaampaWkxWRTJyemJhRS1adU9SZ00wU2FUc29fWWNjSlVoUXQ4Q0ZaT1FmSnp0aHhsUEhxcEVEZUJHa1lyN0U4MFIxUkRTTHhKOXBOVmpVTlVoRjJNVmk3Y1Z4UXd5RUMxS1hfbVZ5bWtfV3pfMA?oc=5",
+     "published": "2026-12-22T13:02:19.000Z"
     },
     {
-     "title": "Cabinet changes on hold pending BN leaders’ official resignations, says Anwar",
+     "title": "China threatens countermeasures over US chip Bill, but analysts say Beijing may bide its time",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU0ZyT1ktWmpScTBNa05maDdwSEpsYnV1bzVjZ0RSN0lkTWZ3S3hhU2g2YjJhTmNYUTlyUXpJWTh6Um9KTTVwMGo0RUo0T0lDR2dmLUJTLS1vZDluQTkwaEx1eVEwUFdQcTVlQ1RBU1cwU2FMNE9UWk9STVNuSHlTVnUxU0NvY3EyRXR2X1JKR3VfYUJXTlhHVTA0NFVZOWxoZnYxVTdObVFXcmZvYy1Fd2ZTUEtLSVVfcmxlQkgwVVR0dk0?oc=5",
-     "published": "2026-12-22T07:44:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNd05mNFJreTgzMHZIMVBzWXVQUFo1U1IybW5YVHRCVnNuYWpvd013VFR0SkItM0tGZ3JBZFBoYWhMTDdLMkVkUzZGc3lHb21Yai1CRFNKQU51Z0JOSUdFdkJ1c3ZGOGt1TUtoOXRmVGJCUnI0dDI0TlhCc2N4dVlaLUdQQTdWcnlHaEN5el9lYlNTZG1ic1E4aUZMUTZGbm4xQ291RmZXN0xpUnR3d1Y2U2hwdGtXbnUxNTh6SWVQUnNpbTk2YWVNZU5NSVlTU2t3UGpyWXNuV2h0WDNJMGdOdlA3ZjJwbUpaSWRz?oc=5",
+     "published": "2026-12-22T12:09:00.000Z"
     },
     {
-     "title": "Anwar to discuss political developments, Selangor MB replacement with PKR",
+     "title": "Singaporean woman jailed for repeatedly using twin sister’s passport to enter Malaysia after losing her own",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNXzBYa0d0SXlBZ2dnNFpDSTgzVFBjSXVvUV9XNE5ueHR5SVJ3SEVqSEpSaHBxdjRmNG9Ob3Vyc24wZ2tUdmJQUjlpNkZ6TVpYOFE4dUR5Z3o5OHdZeEJMM0xnR0ozQnBJMjlyX1ZGUEgwdEVIV2xJb1ZndHFiRUlEY2VaLWZqYm5IYWdDSm1TdURKSGwycDA3TGNRYkwwTnJUZWVQcTE4bFRrSE15MmVsRFBVM1pmMnVjUmM5eHRLNA?oc=5",
-     "published": "2026-12-22T05:37:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeUlGdDFmZlZ5R1EwUWZMa0xGaXlIWHJwakNKMWYxb1pPNWIxa291VEtQQjdNV1BwblRmVi1Idzl0c3Jvcm15bFBHcl9WRDB4SS1PczFQYm1GaFJEWDIwX2dHT2xNUVNvNVVfMElqUWRoUndXQnVtb2dkZUMwLV9hV2V3SmFSOTRibzlHa1h0Y1VCR25DdGFtQnllSnVKSjhYQml2dVRIM29tSE9ZUzN2WF9iQy1qclVKUTFzNzZTNml2STlLNjRjaWdiUFRrb01LR0JKakNoVEhkV29VaTF2MnI5eWZwV0dMSkJub3JCWFRiOFhGYkpOZGt0NVJKUQ?oc=5",
+     "published": "2026-12-22T11:45:00.000Z"
     },
     {
-     "title": "Oil prices inch down as rising supply in Middle East offsets shipping risks",
+     "title": "Exclusive-Italy widens VAT crackdown to Spotify, TikTok and Google",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPank0Q3o2dnUxVDNVTDl4UDIwdWc3ZThrVUtXNnFSdmhrRVJvNEZkRUt6VUhCSEt2VVpQenF5NGx4dlV3SV91X05KZlFZbE8xcllQbE5aaF9CUUl3alliR2lFR1RMVFFRWHlxYkwyQ0hTRHl4ZWJNZTh3SEJ0d29VbmRxR0JBUUdmOUNHc1RBYktTM1NnbXRCVnJzWkRIbHREZTk4dFdReWdQeVNaVTRyN1BRZEYxdUk3djRHaWp6QnhwQ3dVN2Q0dEQ3aWdka24xc0E?oc=5",
-     "published": "2026-12-22T04:54:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN2lDOFB4eURUUndBWGd4RDRod3daSllYRW9oaTFUTUJUb2FYa3BzRXJkVjljZExmeE5oSEx1Nk5IVTFYbTlWa1p6dlh0cHVqUV8zX2RLS0w5bUVPRkV5VF9VY0hpa2tyWjVOZUZObjNURTE2clR2NU5ndGdTcXdfQWp0eGwwSFdieEI5aGVyb2RKbnNXRU41OXpCQnNGSjVZenRmX0Z5ZjNzY3dnUkVVTFAtNG5PQUloSHc?oc=5",
+     "published": "2026-12-22T10:34:00.000Z"
     },
     {
-     "title": "Authors",
+     "title": "Delhi Transport Corporation bus tragedy: A brother’s sacrifice, a student’s dreams and families torn apart",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YODVDT2N4UThXaU0xLURDaElkSS10azNZNm1xdUMzMnpVd2x6TWZFU0FVdTA0TW1YQmpGX042dGlJN0tBV0IwMFhWT2lTQ183M01ZRmpsUVR1UzFnRnU5WXBONA?oc=5",
-     "published": "2026-12-22T04:12:13.000Z"
-    },
-    {
-     "title": "King's official social media channels share swearing-in of new ministers",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcThreUlzNk5hUGVYTWtGM3NVZnYwdkhZUlhXMEE4ejdKSTdFaTJBalBZd3ZUQmlvLWk5R1NLYzctVGtyTGFYd3pKTzFNb3AzM1d5Q19kV0p0aXVlZHZkeEJ1THcxU2hwek5wcU80ekxRbEY2QlB6Z1BBQ2Ezc0N2aXZITUMtXzNDUGVLakx1bDNWNHJSYWxhWGl1b05CYnk5WkRyZ0NIU0JrTklMMmVVeDJ2SGJkZGtKNDFpbGl1dTNfQQ?oc=5",
-     "published": "2026-12-22T03:50:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSTNWU29RVmN2cFAwR1hoZUllMjZLenNSbVVtWllmVkVKN1gyN0JZa0NGRGU2ZDVqUExBZWNDU3A3N3NyaWROSmRGcjRDWTVuVDFPWHB4Y1JQc2x4X09lOVQxeHVKN0xScHo3M0xfN0owMlI0T0lrWXNYa0FXS0h3SmxMTWh0Rm1tbVJxaEZwcUF1YzJQY21wOS1uR3NUbmJnN1p5V3ZwQ1MtdWs5WW9GelZYMXBvcTYtTC1oaXFneTROakRyTWFEQ2JBMnk0enBDRURkNG5WZE9SYUFVZmtTOUdxSTFRYUp6SDNxSGp0RVI1LWt3azEwSw?oc=5",
+     "published": "2026-12-22T10:17:00.000Z"
     }
    ]
   }
