@@ -1,56 +1,50 @@
 {
- "updated": "2026-12-23T13:29:16.408Z",
+ "updated": "2026-12-23T19:51:57.198Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Incessant Russian bombardment turns major Ukrainian city into ‘a living hell’",
-     "brief": "An electrician on his way home from a night shift.",
-     "link": "https://www.cnn.com/2026/12/23/europe/russian-bombardment-zaphorizhzhia-ukraine-intl",
-     "published": "2026-12-23T13:29:16.658Z"
+     "title": "Judge temporarily blocks Trump administration plan to remove Somali refugees from US",
+     "brief": "A federal judge in Boston temporarily blocked the Trump administration on Wednesday from forcing thousands of Somali refugees to leave the country.",
+     "link": "https://www.cnn.com/2026/12/23/politics/judge-blocks-trump-admin-remove-somali-refugees",
+     "published": "2026-12-23T19:51:57.433Z"
     },
     {
      "title": "Russia unleashes deadly attack hours before Christmas ceasefire in Ukraine",
-     "brief": "Russia pounded Ukraine with especially intense and deadly strikes Tuesday night, just hours before a temporary Christmas ceasefire is scheduled to begin.",
+     "brief": "Russia pounded Ukraine with especially intense and deadly strikes Tuesday night and into Wednesday, just hours before a temporary Christmas ceasefire was scheduled to begin.",
      "link": "https://www.cnn.com/2026/12/23/europe/russia-ukraine-attacks-christmas-ceasefire-intl",
-     "published": "2026-12-23T13:28:16.894Z"
+     "published": "2026-12-23T19:50:57.481Z"
     },
     {
-     "title": "Few words, same agenda: How Eisenkot fared during his first meeting with Trump",
-     "brief": "It began with a handshake that lasted more than 30 seconds.",
-     "link": "https://www.cnn.com/2026/12/23/middleeast/gadi-eisenkot-donald-trump-first-meeting-intl",
-     "published": "2026-12-23T13:27:16.707Z"
+     "title": "South African police say 9 suspected illegal miners shot dead west of Johannesburg",
+     "brief": "The bodies of nine suspected illegal miners were found with gunshot wounds in a field west of Johannesburg, South Africa , police said Wednesday.",
+     "link": "https://www.cnn.com/2026/12/23/africa/illegal-miners-shooting-south-africa-intl",
+     "published": "2026-12-23T19:49:57.484Z"
     },
     {
-     "title": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
-     "brief": "Anthropic’s internal agents can go rogue undetected, allowing them to compromise safety controls and future model development with potentially “catastrophic” consequences, according to an independent study conducted…",
-     "link": "https://www.cnn.com/2026/12/23/business/anthropic-agents-rogue-safety-controls-intl",
-     "published": "2026-12-23T13:26:16.700Z"
+     "title": "Trump’s threats and a spiraling economic crisis deepen the Christmas misery for Cubans",
+     "brief": "Once-banned Christmas trees may be on display in Havana but all anyone can talk about is if a US invasion is coming.",
+     "link": "https://www.cnn.com/2026/12/23/americas/cuba-us-tensions-mood-in-havana-latam-hnk-intl",
+     "published": "2026-12-23T19:48:57.494Z"
     },
     {
-     "title": "Meet the ‘exclusive senior adviser’ behind Melania Trump’s second-term rebrand",
-     "brief": "An ad executive with a background in color-changing nail polish and luxury fashion has been negotiating with the Kremlin on behalf of the US government.",
-     "link": "https://www.cnn.com/2026/12/23/politics/melania-trump-adviser-ukraine-ceasefire",
-     "published": "2026-12-23T13:25:16.685Z"
+     "title": "Mahmood Habibi, American detained in Afghanistan for years, declared dead by US government",
+     "brief": "Mahmood Habibi , an American who was detained in Afghanistan more than four years ago, has been declared dead by the US government after the Taliban provided genetic samples that matched his DNA.",
+     "link": "https://www.cnn.com/2026/12/23/politics/mahmood-habibi-american-afghanistan-death",
+     "published": "2026-12-23T19:47:57.485Z"
     },
     {
      "title": "The Pentagon spent billions for stakes in defense and mining companies. Was it legal?",
      "brief": "One of the country’s most active group of investors isn’t on Wall Street, but inside the Pentagon, where a team of roughly 100 private equity and investment banking professionals now work for the US military.",
      "link": "https://www.cnn.com/2026/12/23/politics/deal-team-six-pentagon-private-equity",
-     "published": "2026-12-23T13:24:16.703Z"
+     "published": "2026-12-23T19:45:57.493Z"
     },
     {
-     "title": "The strange intimacy of celebrity estate sales, from Diane Keaton’s nail clippers to Freddie Mercury’s mustache comb",
-     "brief": "The clothes, shoes, artworks, props, letters and other objects of the departed can fetch huge amounts under the hammer, often far exceeding their estimates, and boosting the bank balance of the estates’ beneficiaries…",
-     "link": "https://www.cnn.com/2026/12/23/style/celebrity-estate-sales-success-scli-intl",
-     "published": "2026-12-23T13:22:16.710Z"
-    },
-    {
-     "title": "Trump says ‘no immediate plan’ for Iran after meeting with new Israeli prime minister",
-     "brief": "For the first time, President Donald Trump met with an Israeli prime minister not named Benjamin Netanyahu.",
-     "link": "https://www.cnn.com/2026/12/22/politics/trump-eisenkot-meeting-iran",
+     "title": "Trump names new White House communications director",
+     "brief": "President Donald Trump has tapped Jarrod Agen, who serves as executive director of the National Energy Dominance Council, to replace outgoing communications director Steven Cheung beginning in the new year, the…",
+     "link": "https://www.cnn.com/2026/12/22/politics/trump-communications-director-white-house",
      "published": "2026-12-22T12:00:00.000Z"
     }
    ]
@@ -60,58 +54,58 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "Latest",
+     "title": "Football: Soccer-Sunderland striker Brobbey suffers significant injury blow",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbjRoazFvWFFoYzBRamVJMXA1S3BHc3QtbWJpbVdfc2lKcTVDQkw3NHpkYllic2s2bnVndmo4MVdDWXp4LTJZdWtvNFJ5aVRacGMwalNiWm9UVVFZdy1PUXFHQU9qX0NEdWhNcDNBLVFNclVaa0lXVEIxV0piWFZVeTNTcw?oc=5",
-     "published": "2026-12-23T11:34:07.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNHdYQjNZTkt6YTBXNFcxLWp0UzNMR1liNVFiWmhLOTNaczR1NHBpOVBhbjNxd3FuZnZWR0dLellTOXYyRjdUaTdyZEVWLTFQRFlGYzhISXZPWklldjhCN1FIVzFHUmlsY09IblFqU0pFQnlXam10dW1FTE1zQ09oZ3JYSjRyTHk1SUZadnZIZmxickRpUHg3X1MwZlVPdl9PRGRIYmtQNTF5NkRrWHFHU3lsV3lfSW5aOVE?oc=5",
+     "published": "2026-12-23T15:33:00.000Z"
     },
     {
-     "title": "VS-C1P (69631P), VS-C1P: CW V.S. INDUSTRY BERHAD (KIBB) - Market Watch",
+     "title": "Football: Soccer-Liverpool's Van Dijk doubtful for Hull clash amid defensive absences",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hMDZtZVJPb1JsS1hWU1Z6cjZ1QjV1NkkyNUp4b0Q4Z09xUnNMSEY1dFpfWDNyc2Q2MTdyQzVYQnZrbnAzV0RMMExybmpHNm1sTGhQNWhXQXBHTHpuWnR4SnJJUW9jOVlrVVd1SG9NMkd3SWdHaW0yTVBR?oc=5",
-     "published": "2026-12-23T11:14:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQkdYTUxMYmZoajVDTEd3cW81b1FicV9PMUJETFRGTkluRS02TzZidkl4d1JQQnhWc3ZvbnlrZDhBaWRFTUJNZWRkeUpONEp1T3luenM2OUh0SldLd0ZTcHBtTFV3Zk9YRS11bkpiXzdkdHJhWEQ5Z2VGRUd2NU1iSFNZamRvZHBDcGt4ekdWUkdSOUxVYW1majhRSnBJYldHTUVmdHBpWXlGamdTdTlzcWVOWm11WExuRFk1WjJYc1lxWmp6UERaZ09R?oc=5",
+     "published": "2026-12-23T15:20:00.000Z"
     },
     {
-     "title": "BAT-C52 (416252), BAT-C52: CW BRITISH AMERICAN TOBACCO (MALAYSIA) BERHAD (CIMB) - Market Watch",
+     "title": "Wuhan-developed robot enhances forensic work",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Xc2xaVklKRlhBVHRKRjY5Uzh5OUxVNXoyRUV5S25ndUc1Q0lmT3hmTE1wZXFPT0hRV3lQbFJlRGZoX09oLWJibHdJV3Q2TnhPUWZlOFR4RnR4anh3U05vQnlzNGFFcExoWXNSbnU0OUdFWmFsRWRtTVR6Zw?oc=5",
-     "published": "2026-12-23T10:44:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb0V0QVJuWmIzdkRaZlFNSk5JQ2NXb0ctbjhXYWZPWTNoQno2ekFKVUw0Vm4yV182MVBJMzI1UElpd0laVVllRHJnRVNaMkVBV2Jzc3VJTFNzTndEODY4OFphNC1tcmZNX0E1Tm9nOVZNYTB1dmV0ekl3ODB5RzFVU25IeFpETm9QOXotRjNJMmFtdlFVY0VXT0M5bHhBS3RHMnBva3dkOEtzSlU?oc=5",
+     "published": "2026-12-23T14:32:00.000Z"
     },
     {
-     "title": "SUNWAY-C68 (521168), SUNWAY-C68: CW SUNWAY BERHAD (CIMB) - Market Watch",
+     "title": "Football: Soccer-Underestimated again, Gattuso turns Lazio into unlikely winners",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRamV1R3ZFODFFRnlURzNGTFQxZUZMUWREWGFtWXJTLWNtUUFKMTRjSks4TU5XMzNKSC1rUEpkY2RpTDYzM2s1aGYzdTUyUk5RX3UxcWhEUHAzNlZmdktEM1lXbUI5dzl3aTM2R29Yd2dRRFhkc3RQY0lNYUUzRWM?oc=5",
-     "published": "2026-12-23T10:17:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNDJVSEJhNGtaMzNmNVhZcE1uTEdxUVlPZ0x4QU5MaF9MSGRuczl4emRWbG5Hb2tuWXdTelAwc1hydmpHN3FRUk5Wb3UwbTVXOURTd1pxUFR1UUZKcTc3Rkd4aFotVTQybW9sbUVkZG9OODZhcDRaX3ZIdkIyQVQyNkpiNTN4TVh2eUVGbTlJdVUzak5yQ0U3NUJUdDN3Q2E5UHJael9mWGg5N1ZwWTVQQnMtdFJXWXo4blF2ZTFqOA?oc=5",
+     "published": "2026-12-23T14:27:00.000Z"
     },
     {
-     "title": "HSI-PWZN (0652ZN), HSI-PWZN: PW HANG SENG INDEX (MACQ) - Market Watch",
+     "title": "Ho Chi Minh City receives 26 Vietnamese nationals deported from US",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83X3Eyd001ci1RQU9uaXNtSWpZcWFzSS03ZTJTMGpuUlIxT3ZXLXowaXBGNXkwS0VDUmFJX2dPOXJQNFN0a1hIUGJiNTlXei13TUhEVW5FdHV5TFEtRVZJTUZVQ1N5MVhxWUp1M0lWVkkzX0ZWbTNZVFRTNy0?oc=5",
-     "published": "2026-12-23T10:16:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMVBmN0hrVnJXZ05RdHdrYlliOEFNQ2dTcnljc2Y3MzZpS2xzMTgtc2Q4NmMtbGlfekJabkpsV2JqWWNJcVQtaXNpRVRwSXk5X3ZBZlM3WmZFUXQ0R0xoWWk4ZE5LSTBSQWJWbTlDTDltVDVwcEpnenhhb28zc3ZJS2lzSHUxLTFQR05HMXIyZVdqc3pPZFc4UXBuNjRSdmJfMDhJbUZaNW11aHN4TW9yUy1pZUdiNnA1MzBtTm4yTTJ2dm5zNXQ3Uw?oc=5",
+     "published": "2026-12-23T14:18:00.000Z"
     },
     {
-     "title": "FRONTKN-C66 (012866), FRONTKN-C66: CW FRONTKEN CORPORATION BERHAD (AM) - Market Watch",
+     "title": "Two cops nabbed over suspected syabu trafficking",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbWw2WWJVSFNSRjFqanI4cTl5VHBIMGV2RVpqTUx0X1BXQUZldTYtLWxlX3lzdGo3WmQ1cVN5M2F3U1ZTdlZhUnh2NnlKRmRpd2o0U3JvYlV4aGpjS3lOU2ZCTHNEQlBJN2VfRjE4RnBPelBqZzJWLUNac2I2NGNWbQ?oc=5",
-     "published": "2026-12-23T10:02:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRHZ5dnp3SHQxZE1YTE4tNUp1TWlMR0xpNlJQZjJXVEo4SnJncWU5cjFNMXNqZG1BLVJDSlgtM3h6dDBpX2hoRkczdDREYlBXVTJKdXp6LV9RRUVTcDJrTlBodHNEUFM2MFF5TjRqQ29PUUNKSk9hdS1SdmRuWFFGSWtoc2ZsblJxdDRaYV9SMHdHWk9SU0s5RFg2T2YteTQ?oc=5",
+     "published": "2026-12-23T13:50:00.000Z"
     },
     {
-     "title": "TM-C2U (48632U), TM-C2U: CW TELEKOM MALAYSIA BERHAD (AM) - Market Watch",
+     "title": "Maybank2u website to undergo nightly maintenance until Jan 4",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93dGhOQWJ6eFBzTFlsRElrckdiWHlzR2hjN1h1WXpPemdodXJkaU9KUkxvZTItRUVlUnhrOEd0UkJTVUtwdHVCOWtVeXVLS0JDX0VfWXFKTTQwVU44RHdKeF9YR0pjcVJ6bnNWMFpkM05tZDZlS2kxRzlB?oc=5",
-     "published": "2026-12-23T09:49:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTzlTTjg4LVdZaDk1SFNaQmxYZ2wyekNHbGxINFozSkNDSVpEMmZmS3l1SGpuU3V6VHNWeW5sV2UzVFJ2d19HZmIyVUlsU2JSVDJJYS1EQjNEc1pjUUYxRkdJa1RSWXU1bEg3b0lEejA2eEtJb3B4eXdhZlJUZGkycjN2NjRjMGVKNGp3R0RGS2ViTFJfYUp6cHByZGdlVTJfWkF1dnZEdVJ2VHNlV25R?oc=5",
+     "published": "2026-12-23T13:35:00.000Z"
     },
     {
-     "title": "KL-Karak, East Coast expressways operator issues Christmas travel advisory",
+     "title": "QuickCheck: Did a lorry driver brandish an iron rod at a woman after rear-ending her car in Johor?",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNEpoczFSZ25NSGVzT3EzdkFYcDF6blBqbjhldkE0UDRveElwMkNMQ29TVi1QSERfZUNCWWhKMzNmX3V4LXlSbWRrUG4xSjBVVGdZWU5FY2JjSzk1RHVXS3NPMlA3UmlVN0RPNmNGUlNyaWVpVF9vU0ZtUUdELV91N29rQjdmOTVRWUZxcW1JdkFlaEVYb1d4LWtqYmV1b1RZQjBncHlCLUJPLS1hZkhxUkVhRG5YbnZHOFJ2ZHk0VlU?oc=5",
-     "published": "2026-12-23T09:38:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTl9xR0RRVUdQMi1mYUIwODhGMEtFcF9vOWw1NmRxb1J4TExEdVNZbXhfY24xNUdnMU85THhKYXdpNE1BRkdqckRvX0ZibjVuOEZSX1NSRVk5ck5tX09XX2s2VGtWV09GVDEwcHlnNkVwaXdFMWdTTzFxLVRmX2g3b3dRTUpJVFZTZ1QyaG4tenN2d05nSzNOZnRyV0Q4R3RYUnJmMEk4cHl5RjQ5bU80UXdzRDBLSXNZZ1lKUEcxdFJjTlVjWFV0NTdJOTIyNVZwVXQ2SFNRQ056WEVIVFhGS255SGk2QQ?oc=5",
+     "published": "2026-12-23T13:34:00.000Z"
     }
    ]
   }
  },
  "log": [
-  "CNN: 8 items from https://lite.cnn.com/",
+  "CNN: 7 items from https://lite.cnn.com/",
   "The Star: https://www.thestar.com.my/rss/News/Nation -> 404",
   "The Star: https://www.thestar.com.my/rss/News -> 404",
   "The Star: 8 items from https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en"
