@@ -1,51 +1,51 @@
 {
- "updated": "2026-12-25T19:40:40.513Z",
+ "updated": "2026-12-25T23:49:48.563Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
-     "brief": "Ousted Bangladeshi Prime Minister Sheikh Hasina plans to return home on Monday through a land border crossing with India, her party said, more than two years after she fled a popular uprising and despite facing a…",
-     "link": "https://www.cnn.com/2026/12/25/asia/ousted-bangladesh-pm-sheikh-hasina-to-return-intl-latam",
-     "published": "2026-12-25T19:40:40.754Z"
-    },
-    {
-     "title": "Meet the new generation of Mexico’s criminal underworld",
-     "brief": "When Mexico’s military captured FBI-most-wanted fugitive Fausto Isidro Meza-Flores of the Los Mazatlecos cartel in November, it was just the latest in a string of drug kingpin takedowns.",
-     "link": "https://www.cnn.com/2026/12/25/americas/mexico-drug-cartels-new-generation-intl-latam",
-     "published": "2026-12-25T19:39:40.802Z"
-    },
-    {
      "title": "Finland says it shot down a Russian cruise missile that violated its airspace",
      "brief": "Finland said the unmanned flying object that violated its airspace and was shot down by the Finnish Air Force on Wednesday was most likely a Russian cruise missile headed in the direction of a Finnish munition depot.",
      "link": "https://www.cnn.com/2026/12/25/world/russian-missile-carrying-explosives-shot-down-intl",
-     "published": "2026-12-25T19:38:40.823Z"
-    },
-    {
-     "title": "Democrats trade barbs with DOJ as Epstein files fight spills into Christmas Eve",
-     "brief": "The fight in Washington over the Jeffrey Epstein files isn’t taking a break for the holidays, as the Justice Department and incoming House Democratic leaders clashed on Christmas Eve over the release of millions of…",
-     "link": "https://www.cnn.com/2026/12/25/politics/epstein-files-democrats-justice-trump-christmas-eve",
-     "published": "2026-12-25T19:37:40.783Z"
-    },
-    {
-     "title": "Family seeks answers after Oregon police officer fatally shoots a young woman",
-     "brief": "Over a week after a 26-year-old woman traveling to see her family for Christmas was shot and killed by a police officer outside a grocery store in rural Oregon , her relatives say details about the shooting are sparse.",
-     "link": "https://www.cnn.com/2026/12/25/us/oregon-police-shooting",
-     "published": "2026-12-25T19:36:40.813Z"
-    },
-    {
-     "title": "UN peacekeepers are leaving Lebanon after nearly half a century. What happens next?",
-     "brief": "A critical United Nations peacekeeping force will begin winding down its operations in Lebanon next week after nearly half a century, leaving the small nation increasingly exposed to a conflict that has turned it…",
-     "link": "https://www.cnn.com/2026/12/25/middleeast/lebanon-un-peacekeepers-withdrawal-intl",
-     "published": "2026-12-25T19:35:40.774Z"
+     "published": "2026-12-25T23:49:48.766Z"
     },
     {
      "title": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI",
      "brief": "Pope Leo says the world needs a “wake-up call” about the advances of technology and disregard for international law, using his Christmas Day message to warn about the risks of artificial intelligence and misuse of power.",
      "link": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
-     "published": "2026-12-25T19:34:40.826Z"
+     "published": "2026-12-25T23:48:48.827Z"
+    },
+    {
+     "title": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
+     "brief": "Ousted Bangladeshi Prime Minister Sheikh Hasina plans to return home on Monday through a land border crossing with India, her party said, more than two years after she fled a popular uprising and despite facing a…",
+     "link": "https://www.cnn.com/2026/12/25/asia/ousted-bangladesh-pm-sheikh-hasina-to-return-intl-latam",
+     "published": "2026-12-25T23:47:48.824Z"
+    },
+    {
+     "title": "Meet the new generation of Mexico’s criminal underworld",
+     "brief": "When Mexico’s military captured FBI-most-wanted fugitive Fausto Isidro Meza-Flores of the Los Mazatlecos cartel in November, it was just the latest in a string of drug kingpin takedowns.",
+     "link": "https://www.cnn.com/2026/12/25/americas/mexico-drug-cartels-new-generation-intl-latam",
+     "published": "2026-12-25T23:46:48.811Z"
+    },
+    {
+     "title": "Democrats trade barbs with DOJ as Epstein files fight spills into Christmas Eve",
+     "brief": "The fight in Washington over the Jeffrey Epstein files isn’t taking a break for the holidays, as the Justice Department and incoming House Democratic leaders clashed on Christmas Eve over the release of millions of…",
+     "link": "https://www.cnn.com/2026/12/25/politics/epstein-files-democrats-justice-trump-christmas-eve",
+     "published": "2026-12-25T23:45:48.807Z"
+    },
+    {
+     "title": "Family seeks answers after Oregon police officer fatally shoots a young woman",
+     "brief": "Over a week after a 26-year-old woman traveling to see her family for Christmas was shot and killed by a police officer outside a grocery store in rural Oregon , her relatives say details about the shooting are sparse.",
+     "link": "https://www.cnn.com/2026/12/25/us/oregon-police-shooting",
+     "published": "2026-12-25T23:44:48.830Z"
+    },
+    {
+     "title": "UN peacekeepers are leaving Lebanon after nearly half a century. What happens next?",
+     "brief": "A critical United Nations peacekeeping force will begin winding down its operations in Lebanon next week after nearly half a century, leaving the small nation increasingly exposed to a conflict that has turned it…",
+     "link": "https://www.cnn.com/2026/12/25/middleeast/lebanon-un-peacekeepers-withdrawal-intl",
+     "published": "2026-12-25T23:43:48.816Z"
     },
     {
      "title": "Brief truce provides welcome respite for Ukrainians, despite some breaches",
@@ -63,13 +63,19 @@
      "title": "The Star | Malaysia News: National, Regional and World News",
      "brief": "",
      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE41S0MyQngtV0VKd2h5ZVZac3h0ZEFrMVZhVE9STGVqb2U0UHNwamJrOGJ2bFFtQzRNRXBpYzJULXY?oc=5",
-     "published": "2026-12-25T18:27:24.000Z"
+     "published": "2026-12-25T22:22:06.000Z"
+    },
+    {
+     "title": "Heavy storm hits Canada's Atlantic provinces, causes widespread outages",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNDRtNkp4MmZoTnota21PMG5MeVBVbmNBV3Z3eFlPSGdRcFE0U0JDdG04V3g1S2NtdFowN1pEV1VEcnVjY2YwcEN4ZVpZS0FUSDRheGZQUHhvNkFiYVd1Y21UVFNFY2Y3VENNWTdfdVhNeE1ZM2c4VTgyMW5FbVozOWt2UmpvNGFObHc0ZVFIZlo0UGtYTGx0QmtZNE0zZlRaejZTeXJqV041SDlFcVBsTmRfTlRNZl9xSzQzOEZn?oc=5",
+     "published": "2026-12-25T20:21:00.000Z"
     },
     {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObmhfNHZfOV84eVNoWWtxdjNBelpTeFRBVkpWVlBQZVAxaXQxcTFPVmhUWk5ta1FLdVA5NU5zbGo3ZzdCc1NSd2JPQUExbURpc1dnTVBRaXhGSjA1c1JpdVlOeW9xUGttOFpPR25ocDFaejByWHprVHBfc19YV0NqNUhmOEFuOU16aThta1pkd1J2NXEzLVgyS2JNd1BoNDdr?oc=5",
-     "published": "2026-12-25T16:55:38.000Z"
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQzFFZV9feXNZVEY2bFE1bmY1Q2NZMUdkZzJzSzhCX1BUZ0szZUY2MlRXYXI5bVBHWFdaTkhOYV9JYW1PNEFRalZHekRxMDB1RHBMSjZfMTNhYjdCczBMSXNILUY0QVktNmNSRUIwRktiVkNmZHpSSkJVdnBnaFJCNXdCQ0cxdw?oc=5",
+     "published": "2026-12-25T15:20:18.000Z"
     },
     {
      "title": "World",
@@ -78,34 +84,28 @@
      "published": "2026-12-25T15:05:41.000Z"
     },
     {
-     "title": "Ousted Bangladeshi PM Hasina plans to return on December 28 despite risks",
+     "title": "Sabah's sovereignty as part of Malaysia non-negotiable, says Mustapha",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX0UtTDVoQ1lEb2x4WmtKWDZxbjVBRmpPbnBwSV9WRW43a2ZqUWU0NWRuSncyN2otdXQ3ZUFKV2d4bGwybUZSTWVDdEdqSGxvQWc3VjJsVzRuc3h0MzNtT3BTbXZXRk53OS1GYVRqZ0gxalh6OE9OWHpOMHNBU1ZPS1lWQnM1cVRPaUw0b2xXZXFoRVVyNGhhV25vVGNEcGxWZ29fLTFSRDJ6M0paWTVhN1F6OE1RaS1yVTNaTVphQQ?oc=5",
-     "published": "2026-12-25T13:47:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQklMa18xVnBQUlVoUWR0Vk5HY2p3SE1kSkl4Z3FHN0ZGV0ZBUHNTV2ZfSkJnTXpDU0hNUDFHNXVRelVzZElNSGcwMFM0YU91Rmd2NFJBQmpKdFZ6OHhDaHZGczFlaGFNYjN3VzBJSGlTRVhoNUlLLUl3d29OWmtla25BTGNTeVlwTkl0RmhNYVY3UGk1Uzg4YUZzVldObUVseWtZUGZTbF9rdFRuc1hiUEFHUFV4X0l6ZjlMVw?oc=5",
+     "published": "2026-12-25T15:03:00.000Z"
     },
     {
-     "title": "Authors",
+     "title": "Singapore says data of 1.1 million residents may have been breached in a healthcare cyber incident",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEZ05qVkx4aVhTNjY4QnlBU1hDSjBySGsyazlkeWxielZwMmVyczB0eUw5SXdMazdrTXdXS2ZITF9fTHhRWmx2djhBVzlEMm1EZWRJVXRheFd0UWJRbTFIUHpLOA?oc=5",
-     "published": "2026-12-25T10:23:51.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQnlMc2dMeVFmRks4WXkyX0JmQm9tRVVWS3V4UFdJQnZBRXdsTkEwbVREcXMtdlFwTDQtaWFSR1U2VVZxcmRvLTRfVWpveEZSS2JWTzNnNnFVQkthMTRIT19mOEUzVlVFbVI1cWFsZ3ppd3M0U0tXZmU2LUI3S3U2VnM2S1JxblhZWFc3cFdCWXhOWGVpV1Nwazd1YXFZLXVZTnlPaURZeWlocnFsTWZoU1BEVFV1ZTZtaloxb09HZGUwVllWMVB2c0dJeS1xR2ZqMzV4QXBnNS1EazE2RklwbmxxTkhCU0RRWHo2Y01tUS13dw?oc=5",
+     "published": "2026-12-25T14:43:00.000Z"
     },
     {
-     "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+     "title": "Indonesia to close its popular Mount Rinjani hiking trails for three months from Jan 1",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNXllaXFSbUJIbDdwZXBuejRZemRKeXo0aHZTdHBhOXp5aGZscGhkNnNmOUxQaGhYNTllTzBvYUd5cDJqSTV6dGlic0JMZlJQR191VC1GWmZmcVg5NUxyc0RiYW5iU3NLYlF5ZUNiQ3cyNVljemp5OWFNV0ZBNEpPOHRGbkFKdFZWbWVCS2dsSnNqcTJ0RHNmcmxJLUVnWFVKWVA0emEycWpBRjAyU1JiZnFwNEtBNFc0RllUSWtxMXBBYUstN0dFcTZsTWc?oc=5",
-     "published": "2026-12-25T10:21:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa2NzbnBYeWxlTzYwcXZUTzdjdnFUOXBQdm9wZ2ZKak5BSE9BT0g0X1BRNEp2eFQwZ2hEb3BWaXYwMXZqdGU0eEFxQXhYQU1weWRpYTJWY014MmY0bmlVSVYzWTdhWGJwdXVYT3I3X1JBWWN1dldQX2JoZlk0SzFWdEZwSXdFYTFrNHVaZVl0SC1sSHd6SS1UbEFuQkx0YWZwMG5JMmwzVUhJTy1tU2NtQnlZd1Iyelc3OHV1ZkkxMkJFa3ptMFpINUNITW1RbEtyTmRwakQ4OU1VSjlxZ0ZuZEtTWQ?oc=5",
+     "published": "2026-12-25T14:16:00.000Z"
     },
     {
-     "title": "I advised King to accept Ahmad Zahid's resignation, says Anwar",
+     "title": "Borhan, Najwan in running for Selangor MB post, says source",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYm5Uc3ptcHFDN1BIR2tDX3R1SnlOaGhHOF9PR2JQazBOWi1yUmEyUGpiekhXQ2ktQ2pJN1YySkdlMkp6NmMzZmpobUd0RUpqekwxRUE0ZkNaZzFkQVVfUTZaczB6c3IteVVlbEtPQXlmc2xMcFJFcGZiWmFnMmdZSUFSZE5xZHpHWUhNeG15b0tiM1NjaVlXMUhpb3B6ZzI4STJ0b3hfc1lxU1ZTUlR2ejdFWQ?oc=5",
-     "published": "2026-12-25T09:59:00.000Z"
-    },
-    {
-     "title": "Dara, Amoi and Kelat in good care under Tennoji Zoo, says MPT",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX04wdzE2bWtjX3FlbGRqbHNWWF9QcUxEdXd3cEYwMW4yY2NPYVppUEdSX2NwVWl6QlRMNjcxUXZRR2Jjc0hLa2ZuOG9hNXRoOXBZZGN3VENJQWNvSkZxbmFyLVRTUzJtWC1RVm9tTFlOR3pwNExicEstUk10eG5xMUZwT1h0T2w4dmRXaTc3Z1lJQk14VWhJREFWUG9Ja2dzODlibFF6RHZkc3Y3UVE?oc=5",
-     "published": "2026-12-25T09:52:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR2lJNXBwckVDWXJoekhTalVERktwZFZkbmJuNTNaVE9OdVhPYk5qZ1FaY0REa01WWC01M1lWNlJEU3JGSHYxOVQtcXdkNVB0WXdvOEh1ZWpwTXR3V0EwS2RfWkQwSlM1aXNfcEJBMEFuSVpvMS0zY09mNWlQUVkwYWxyTzBlUEVza0lIUE1HXzRKNEw1WWV0YngxNVVPR0Z3a1hOYzR1aS1ZUjg?oc=5",
+     "published": "2026-12-25T14:13:00.000Z"
     }
    ]
   }
