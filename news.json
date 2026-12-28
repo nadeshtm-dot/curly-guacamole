@@ -1,56 +1,44 @@
 {
- "updated": "2026-12-28T07:54:45.510Z",
+ "updated": "2026-12-28T18:50:47.162Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "US launches strike on Cuba, Trump says",
-     "brief": "The United States has launched a “precision strike against Cuba to eliminate its offensive drone and missile program,” President Donald Trump said in a Truth Social post early Monday.",
+     "title": "What we know about the US strikes on Cuba",
+     "brief": "People in Havana told CNN they were woken by several loud explosions in the early hours of Monday after the United States launched what President Donald Trump called a “precision strike against Cuba.”",
      "link": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
-     "published": "2026-12-28T07:54:45.758Z"
+     "published": "2026-12-28T18:47:47.579Z"
     },
     {
-     "title": "Ousted leader Sheikh Hasina attempts to return to Bangladesh, where she faces a death sentence",
-     "brief": "More than two years after a student-led uprising brought down her iron-fisted rule, Bangladesh’s former prime minister Sheikh Hasina is poised to return to the country that has sentenced her to death.",
-     "link": "https://www.cnn.com/2026/12/28/asia/sheikh-hasina-bangladesh-return-india-intl-hnk",
-     "published": "2026-12-28T07:53:45.854Z"
+     "title": "Soviet era missiles, short-range drones: Experts describe Cuba’s military prowess as ‘limited’",
+     "brief": "US President Donald Trump said early Monday that the United States had launched a “precision strike” against Cuba “to eliminate its offensive drone and missile program.”",
+     "link": "https://www.cnn.com/2026/12/28/americas/cubas-drone-missile-programs-what-we-know-intl",
+     "published": "2026-12-28T18:45:47.406Z"
     },
     {
-     "title": "Six people injured in targeted shooting at California Sikh temple, authorities say",
-     "brief": "Six people were taken to a hospital after a shooting Sunday at a Sikh temple in California’s Central Valley, which authorities described as a “targeted incident.”",
-     "link": "https://www.cnn.com/2026/12/28/us/california-sikh-temple-shooting-hnk",
-     "published": "2026-12-28T07:52:45.847Z"
+     "title": "How the ‘girl dinner’ trend has evolved beyond pictures of food",
+     "brief": "A single slice of cold pizza.",
+     "link": "https://www.cnn.com/2026/12/28/world/girl-dinner-diaries-reddit",
+     "published": "2026-12-28T18:44:47.408Z"
     },
     {
-     "title": "Japan executes 2 death row inmates including 2016 care home killer",
-     "brief": "Japan on Monday executed two death row inmates, including a man convicted of a 2016 mass murder at a care center near Tokyo, justice officials said.",
-     "link": "https://www.cnn.com/2026/12/28/asia/japan-execution-care-home-killer-intl-hnk",
-     "published": "2026-12-28T07:51:45.850Z"
+     "title": "Delta flight lands safely after midair collision alert triggered in incident involving private jet",
+     "brief": "Federal aviation authorities are investigating after a Delta Air Lines flight received a midair collision alert in the cockpit Sunday while flying over Kansas City in a close call involving a private jet before…",
+     "link": "https://www.cnn.com/2026/12/28/us/delta-alert-avoids-collision-kansas-city",
+     "published": "2026-12-28T18:43:47.413Z"
     },
     {
-     "title": "Singapore lays criminal charges against Megaspeed for conspiring to illegally transfer Nvidia chips",
-     "brief": "Singapore laid criminal charges on Monday against Megaspeed, a cloud computing company suspected by US authorities of diverting Nvidia’s advanced chips to China in violation of US export bans.",
-     "link": "https://www.cnn.com/2026/12/28/business/singapore-criminal-charges-megaspeed-nvidia-chips-intl-hnk",
-     "published": "2026-12-28T07:50:45.852Z"
-    },
-    {
-     "title": "Trump says US has a ‘chance to free Cuba’ as concerned Caribbean nations offer to mediate",
-     "brief": "Caribbean nations fearful of US military action on Cuba have offered to mediate between the two sides as tensions continued to rise Sunday, with President Donald Trump telling Fox News Washington had “a chance to…",
-     "link": "https://www.cnn.com/2026/12/27/americas/caricom-mediation-us-cuba-tensions-intl-latam",
+     "title": "Family of Bend school shooting survivor sues gunman’s mother in the latest push to hold parents of shooters accountable",
+     "brief": "The family of a 7-year-old girl severely injured in an October shooting at an elementary school in Bend, Oregon, has filed a $100 million lawsuit against the gunman’s mother in the latest push to hold parents…",
+     "link": "https://www.cnn.com/2026/12/27/us/bend-school-shooting-lawsuit-parent",
      "published": "2026-12-27T12:00:00.000Z"
     },
     {
-     "title": "Tatyana Tarasova, Russian coach of Olympic figure skating champions, dies at 79",
-     "brief": "Figure skating coach Tatyana Tarasova, who defined the sport for generations in the Soviet Union and Russia with eight Olympic gold medals to her credit, died on Sunday, Russian media reported.",
-     "link": "https://www.cnn.com/2026/12/27/sport/russia-tatyana-tarasova-skating-coach-dies-intl-hkt",
-     "published": "2026-12-27T12:00:00.000Z"
-    },
-    {
-     "title": "Student movement says Radomir Saicic has won Serbia’s presidential election in wake of deadly factory blasts",
-     "brief": "The student movement in Serbia declared a sweeping victory for its candidate Radomir Saicic in the country’s presidential election on Sunday, held two months after students toppled former long-ruling strongman…",
-     "link": "https://www.cnn.com/2026/12/27/europe/serbia-presidential-election-munitions-factory-explosion-intl",
+     "title": "‘Targeted’ shooting at California Sikh temple sends 6 to hospital, authorities say",
+     "brief": "Six people were taken to a hospital after a “targeted” shooting during a large gathering at a Sikh temple in California’s Central Valley early Sunday evening, and investigators have detained one person as they try to…",
+     "link": "https://www.cnn.com/2026/12/27/us/california-sikh-temple-shooting-hnk",
      "published": "2026-12-27T12:00:00.000Z"
     }
    ]
@@ -60,58 +48,58 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
+     "title": "Tajikistan declares 2027 Year of Artificial Intelligence",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNXRFMmh0YzRDc1Ffbm8tLVQ1ckE0V01GUXZCQWRSQ0JuVHBuVDJleXZaNVBzcDY5d3prN3dFYmpNNFRFZHhhWlUtNzFsbldVWjVPZEZWdEhGWDFpSG9qUDBnR0RJM0I1blliTDNyclhRRFYwZ3hXSzNaRlJiOFA4M0pMZE9uemtWSmJzLWVrMnJxTnctb3ZIMS1PUERsc1l0WDRkZUNSUFU?oc=5",
+     "published": "2026-12-28T18:01:00.000Z"
+    },
+    {
+     "title": "Fuel prices in Tajikistan rise 44.1 pct in first 11 months of 2026",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON0VKOGstamF1YmFIOGZUZVo3dlNUaFpQQWRzcFVhQVdudzRNTEtZekdDTXJQT1daQ0dKU3NNZWE1S08zVFNUWnhtTEJtY01ScG84Z1Q2TmRGOWV6a0dHZzRTUEdBNHVJejlKWVdIR21uSHphRTE0YXpzbmRUdW4zNFVvaWpjX1hTMzNnNHI1cmpuNXdFRXk0NDR5Q3hnNDNOUExPTWgxeWV1LXlBT05QWWU3Vmc?oc=5",
+     "published": "2026-12-28T18:00:00.000Z"
+    },
+    {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZldvWk9XZTU3bmRPd29EM19SVFQyUWR1M0Rlc3V0TjMzeUtpaDFzMkdoYzc5d04yS1EzbUlsLWVmMXh2N2M1ckg4QzZZT1oyR2hEVDFmZnUxTEJ1cmYwcEg4VnJvOTRERDJ4aGVyNmN1R3dmNDNldW1JRXF6NVVpMGhLMVVKVHM2aGJwVjRvSQ?oc=5",
-     "published": "2026-12-28T07:41:34.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb1d0bTFRLWJ3TDFmbzhGNHF4eGx4U2tJak5BQVhJdV9qUkZoQlJHM0tkc1J0SjlzWG8tcWFfdUlicFJBaFFmeE84ckM1YnFsZGVOSGxJR05EZHEyVnd1QlREU0hnS0RuTzRqYUFCNVdDX3ZRa01hWExyN3pURG9Vd1V3?oc=5",
+     "published": "2026-12-28T15:21:05.000Z"
     },
     {
-     "title": "Squash: Rising fast at full throttle",
+     "title": "China police says 'multiple people injured' after car 'accident'",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObS1ZYXJUbWcwZnRLZWU5elA0MjBLUnNOcXkwNlpkVEZyb2ZSbDdZd0xJa1NaUDk0WnFCVXhlVUhjT21DSmxDV0hUeV8xYTY2aGR3VkNSMFdQcGtZcEwwbGdXalM5UFhzc21YaXhlc2RQbWJkeG80NUdfM2pNbHgwRlRYdGFQUQ?oc=5",
-     "published": "2026-12-28T05:11:22.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZmpVM0lMSHJrOTY0Wmx4VmJod1psMXFHek1jNkJiNmhETUpsSjlqdHJ0cTN0YllZaVpTR1hMTkhiOWFRRjdtZEdGMndmaUNjeVE1M1pGMXF2Q04tRHhZQmhncUVtc3drcFRRbWhFRzZZY3h4N0pSV1NRMXd0WmJZZnBjc0M5a2FQMXEzLXMyRlFsb2JUeUpQdlFFeEpwWjhTVVEzeVZmWjZPVmZ0bzI3ZENHWGNXbng5MTlmeHVHSngxWE9JYjd6T2RDQy1ZVE1k?oc=5",
+     "published": "2026-12-28T11:00:00.000Z"
     },
     {
-     "title": "Two Sabah BN MPs pledge support for Anwar",
+     "title": "GPS respects King's decree, maintains support for Madani govt till end of term, says sec-gen Nanta",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTk45eTMxM0x2V252b2syUTVULUNlZm9KTVZ5WGhKVkxQN2F4R1lWaXFrYVVlYXcyZy05ZGhCSy1FWFhvMjBwS0hrY0oyRlFIajZiaklteEhpbXpUOHhWd0FvTXNDUzlMM0xpN0szQmc5Ul85Qzc3ZDJkekhXTDFaVWw5Rmh5NzZ1ZXZYUzBWZmM0NFVSYnc?oc=5",
-     "published": "2026-12-28T03:21:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbTU1TmZaSV9DVUkxcWdMZ1gyeWZUQWxNREtrVFZOMEJDTThnN21ad3F2UUd1ZjZ0UVhYSW5vZzA0VUhxSlI1dXRfZ3RpYUMtTHo3WW1lYTQ4SEFDbXZTRnZyYlRfblRIS2paSHBqU0JFR1RhT1E4TENQeXhpeU1faWJJSVNaa1luX2NTbThlRUZRdnJlTGhQak5ZSWYwY3JmaFRLZy0xVE02a1cyblRQMGJlOGI0X2xpUzd4OS1vcEU5UG5HT19HcGxVNzhlV3JtU1R4R3FzNE9fWlhYY1p3WWZB?oc=5",
+     "published": "2026-12-28T09:52:00.000Z"
     },
     {
-     "title": "Experiencing the traditional side of South Korea in its modern capital city.",
+     "title": "CAREPLS-R1 (0163R1), CAREPLUS GROUP BERHAD - ORDINARY RIGHTS - Market Watch",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOW1ReExsZmptV1VtT2gzOXhId0NGRDZvdUlldlQ4ZjRKQkt4VWFuQWZ5SmtZRFhnMmRTNk82WmVFbnpmdUhLU21fOXphVVlBR09UX0Z0SEduRGxPV2JqVG9EV0tYUm5HUDRwUlBQTURtNk5weTU2ZGxjbExTTkJjYjRwT0FRS1pXcEQ5X2l0elVYblplaExJVzlybFhwU2I4dFlEczVORFBrR0dJcnhJdGhKMkstaDd0cXJMOG9QQmRWQ2VObTE4UlB3?oc=5",
-     "published": "2026-12-28T03:00:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92eUFWSmFFZ0JJQTdqTmptTHNlQ3d2cTBJOFMyM2tqeFREeGkyRWZZS082WjdXb2FCalFKS3E1MzBKVlpUZFVnRW1YOTFiYU1OVmJaanNnbFpIRGhuUEhCdW4yQnpIeFFKWWU4RTc2TGRiVENwY2ZlbV9Ic0pPMW8?oc=5",
+     "published": "2026-12-28T09:48:00.000Z"
     },
     {
-     "title": "When culinary meets horology: What does cooking have to do with watchmaking?",
+     "title": "Long Christmas weekend",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb1ppaU5QNFAyaE9IWmNpeTctZ2w1UjFBWjZvNVEwMWRrSzBhWG9ZNGU2ZDcyREsyYThwRUx4cndyRlR5anI4ZVUyd1dqblItMGlWYUh0ZkxQRkdyQ2pzdjdRajQ5dWFSS2dnV1NYQWwwYmtqYU1lNktfTmxqQXJjRHAzRHljMFM4UUE?oc=5",
-     "published": "2026-12-28T02:30:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4dDRMeTNOVGFnbHhGTUtMZGRLamFESF9PQTZNMHktOFlPcEx4d1ZoY0ZpWnJ6b3RKTml2U2I5T1dDS3ZjNzMzZ2ZLZ0tyRUVMOGFialM4MlZCTmoyVUJaVFRfYXlUcGdwRWd4YkVITVc5Q082OWNQMENDLU1sVDg?oc=5",
+     "published": "2026-12-28T09:09:06.000Z"
     },
     {
-     "title": "Putting patients in charge of their health data",
+     "title": "Indonesian president says rupiah to rebound soon after reforms",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMUZ6eEcweldzUlBVV3RDdncwb2xob2FVY2pGclRtbEs3Wk8xWnZESFFpbWF4aVBsemNyMWEzVFF6MzFIRkpHOW9NTXA4OEpicnVaR1JlOUV3Y2tWRjFDV29wQ0RRcVZ0RWlRRzV5VV93QnNMQWNZUzJsY1lDWmprd1NPRGhoNF9OcVRKcndyeWlhLUpTbmhCSlM0ZjhuVmJITW9fdFJEU3hDUzNmX2ktQjRhLW1TcmFS?oc=5",
-     "published": "2026-12-28T02:00:00.000Z"
-    },
-    {
-     "title": "Maybank Singapore cyberattack: What customers need to know",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMkE4X1FxWER3RVR3cGpCVHZSZEloc2pNakZlVElCMERKQnRNX0tQQzBQbFZnNEExQlNlUllFWXVMQ3FrQWxHYXRCWDhBS1BMNG1KYVBpdzJuLUhTeUdUVWVleldEaUEyaVhaenVHMGtQWk01dGVVTjFqeDEyUFFDbmdnUEJOZ1hTQU50VzIzTGg3b25fbm1LVFpvcVBOQy1QUE8waVcwRnRzN2VZRlNPcHlkWWNZWGczTGFfVw?oc=5",
-     "published": "2026-12-28T01:28:00.000Z"
-    },
-    {
-     "title": "MAHB welcomes 17 new airlines across network",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV0FkLTdGTWhRMmljd2MtaWdfQUQwVVh5eDdNdV8xVkNmNEEzWFpTQzNWSDNLbUp2eHE0QVZ5VmVtbHBLU18wQ18zdVBBMGJRUEU5aEIwMFNTbUtZNUJESnpkMXNhRW1sazdBTHNPb3BNZmk1YXBUcjBDOS1Rd2tiQ3hhQ1pPME5GTWYxZ0xQSTJUdlNJMUtFWUhKbGtoNzdMalIxZHVRUno?oc=5",
-     "published": "2026-12-28T00:21:02.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcDBNajlRajdRS3ozelE4UzJmRW02YXlFV1JncFVwTTU4bUVGN2NONHdqMURoTGZHRExHMjd0R3RjYURCam1OX21xZlVuYVRWTi1JMm00b3BWeWVQTUtFM1ZIZ0dpZlRmU0x5VGlOYXo5b251alk1SFE2eXZnTnZxR0gwdGMxZmoxTVQxLTc4ZnZhLVpNdEtXSi1yNDJPVlJub2JiMEZ3RkVIU19STjNLejQyeC1BYTJZRTRfOTB1Z04?oc=5",
+     "published": "2026-12-28T08:52:00.000Z"
     }
    ]
   }
  },
  "log": [
-  "CNN: 8 items from https://lite.cnn.com/",
+  "CNN: 6 items from https://lite.cnn.com/",
   "The Star: https://www.thestar.com.my/rss/News/Nation -> 404",
   "The Star: https://www.thestar.com.my/rss/News -> 404",
   "The Star: 8 items from https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en"
