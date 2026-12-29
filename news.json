@@ -1,44 +1,44 @@
 {
- "updated": "2026-12-28T18:50:47.162Z",
+ "updated": "2026-12-29T02:16:19.897Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
+     "title": "Voice of America, gutted by Trump, recalls reporters to cover the US strikes in Cuba",
+     "brief": "Voice of America, the US-funded international broadcaster that was dismantled by President Donald Trump last year, restarted some of its Spanish-language news coverage on Monday, hours after the US attacked a…",
+     "link": "https://www.cnn.com/2026/12/28/media/voice-of-america-trump-cuba-usagm-radio-tv-marti",
+     "published": "2026-12-28T12:00:00.000Z"
+    },
+    {
+     "title": "Democrats, unsatisfied with administration briefing on Cuba strikes, vow to rein in Trump’s military power",
+     "brief": "Democrats were already vowing aggressive oversight of the US war in Iran when President Donald Trump made the decision to greenlight airstrikes on a Cuban naval facility a few hundred miles from the US mainland.",
+     "link": "https://www.cnn.com/2026/12/28/politics/democrats-trump-cuba-strikes-congress",
+     "published": "2026-12-28T12:00:00.000Z"
+    },
+    {
      "title": "What we know about the US strikes on Cuba",
-     "brief": "People in Havana told CNN they were woken by several loud explosions in the early hours of Monday after the United States launched what President Donald Trump called a “precision strike against Cuba.”",
+     "brief": "People in Havana told CNN that several loud explosions jolted them awake early Monday after the United States launched what President Donald Trump called a “precision strike against Cuba.”",
      "link": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
-     "published": "2026-12-28T18:47:47.579Z"
+     "published": "2026-12-28T12:00:00.000Z"
     },
     {
-     "title": "Soviet era missiles, short-range drones: Experts describe Cuba’s military prowess as ‘limited’",
-     "brief": "US President Donald Trump said early Monday that the United States had launched a “precision strike” against Cuba “to eliminate its offensive drone and missile program.”",
-     "link": "https://www.cnn.com/2026/12/28/americas/cubas-drone-missile-programs-what-we-know-intl",
-     "published": "2026-12-28T18:45:47.406Z"
+     "title": "Who runs Cuba? Inside the island’s power structure",
+     "brief": "President Donald Trump said the US launched a “precision strike” against Cuba in the early hours of Monday.",
+     "link": "https://www.cnn.com/2026/12/28/americas/who-runs-cuba-leadership-latam-intl",
+     "published": "2026-12-28T12:00:00.000Z"
     },
     {
-     "title": "How the ‘girl dinner’ trend has evolved beyond pictures of food",
-     "brief": "A single slice of cold pizza.",
-     "link": "https://www.cnn.com/2026/12/28/world/girl-dinner-diaries-reddit",
-     "published": "2026-12-28T18:44:47.408Z"
-    },
-    {
-     "title": "Delta flight lands safely after midair collision alert triggered in incident involving private jet",
-     "brief": "Federal aviation authorities are investigating after a Delta Air Lines flight received a midair collision alert in the cockpit Sunday while flying over Kansas City in a close call involving a private jet before…",
-     "link": "https://www.cnn.com/2026/12/28/us/delta-alert-avoids-collision-kansas-city",
-     "published": "2026-12-28T18:43:47.413Z"
+     "title": "1 dead, 5 injured in shooting at California Sikh temple, authorities say",
+     "brief": "One person is dead and five others remain hospitalized after a shooting during a large gathering at a Sikh temple in California’s Central Valley early Sunday evening, according to police .",
+     "link": "https://www.cnn.com/2026/12/27/us/california-sikh-temple-shooting-hnk",
+     "published": "2026-12-27T12:00:00.000Z"
     },
     {
      "title": "Family of Bend school shooting survivor sues gunman’s mother in the latest push to hold parents of shooters accountable",
      "brief": "The family of a 7-year-old girl severely injured in an October shooting at an elementary school in Bend, Oregon, has filed a $100 million lawsuit against the gunman’s mother in the latest push to hold parents…",
      "link": "https://www.cnn.com/2026/12/27/us/bend-school-shooting-lawsuit-parent",
-     "published": "2026-12-27T12:00:00.000Z"
-    },
-    {
-     "title": "‘Targeted’ shooting at California Sikh temple sends 6 to hospital, authorities say",
-     "brief": "Six people were taken to a hospital after a “targeted” shooting during a large gathering at a Sikh temple in California’s Central Valley early Sunday evening, and investigators have detained one person as they try to…",
-     "link": "https://www.cnn.com/2026/12/27/us/california-sikh-temple-shooting-hnk",
      "published": "2026-12-27T12:00:00.000Z"
     }
    ]
@@ -48,52 +48,52 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "Tajikistan declares 2027 Year of Artificial Intelligence",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNXRFMmh0YzRDc1Ffbm8tLVQ1ckE0V01GUXZCQWRSQ0JuVHBuVDJleXZaNVBzcDY5d3prN3dFYmpNNFRFZHhhWlUtNzFsbldVWjVPZEZWdEhGWDFpSG9qUDBnR0RJM0I1blliTDNyclhRRFYwZ3hXSzNaRlJiOFA4M0pMZE9uemtWSmJzLWVrMnJxTnctb3ZIMS1PUERsc1l0WDRkZUNSUFU?oc=5",
-     "published": "2026-12-28T18:01:00.000Z"
-    },
-    {
-     "title": "Fuel prices in Tajikistan rise 44.1 pct in first 11 months of 2026",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON0VKOGstamF1YmFIOGZUZVo3dlNUaFpQQWRzcFVhQVdudzRNTEtZekdDTXJQT1daQ0dKU3NNZWE1S08zVFNUWnhtTEJtY01ScG84Z1Q2TmRGOWV6a0dHZzRTUEdBNHVJejlKWVdIR21uSHphRTE0YXpzbmRUdW4zNFVvaWpjX1hTMzNnNHI1cmpuNXdFRXk0NDR5Q3hnNDNOUExPTWgxeWV1LXlBT05QWWU3Vmc?oc=5",
-     "published": "2026-12-28T18:00:00.000Z"
-    },
-    {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb1d0bTFRLWJ3TDFmbzhGNHF4eGx4U2tJak5BQVhJdV9qUkZoQlJHM0tkc1J0SjlzWG8tcWFfdUlicFJBaFFmeE84ckM1YnFsZGVOSGxJR05EZHEyVnd1QlREU0hnS0RuTzRqYUFCNVdDX3ZRa01hWExyN3pURG9Vd1V3?oc=5",
-     "published": "2026-12-28T15:21:05.000Z"
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQkxNOExPYmdLY2tKZFZuNWlpbmdYMGJLOXZyc0w2Ull0ZUFkZVRaQzhVdHZuT2tzQzc3UlZyX1ZOZnctUG52NE05YXNjX19UTHJGQ29BYW14SU5YOGRLZGxkWkdHTHVrWVBGM3lVUHlTRWtjREhOLXVTNk1XVmJENkRPb0h6TGVGcFlGdDdhcGNmNHZWRnZKbmtSOXA?oc=5",
+     "published": "2026-12-29T00:56:06.000Z"
     },
     {
-     "title": "China police says 'multiple people injured' after car 'accident'",
+     "title": "Domestic demand to cushion export slowdown",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZmpVM0lMSHJrOTY0Wmx4VmJod1psMXFHek1jNkJiNmhETUpsSjlqdHJ0cTN0YllZaVpTR1hMTkhiOWFRRjdtZEdGMndmaUNjeVE1M1pGMXF2Q04tRHhZQmhncUVtc3drcFRRbWhFRzZZY3h4N0pSV1NRMXd0WmJZZnBjc0M5a2FQMXEzLXMyRlFsb2JUeUpQdlFFeEpwWjhTVVEzeVZmWjZPVmZ0bzI3ZENHWGNXbng5MTlmeHVHSngxWE9JYjd6T2RDQy1ZVE1k?oc=5",
-     "published": "2026-12-28T11:00:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSHVOZGdad2pNZEpmV3FJendPZklJa2N3QVM2Qk16WWRqUlB2TGRmSVVWbndia0gwUmo2X0N1SlRhQVd4cjNYNlM2OFJIUHJRb25nVEU3aWRxVDUyemFBRWJWWHhQak1uYXJaWWFCMkxvWktkRFJ1ek54RTV4cTZuOHlFb0dJVkFLSTZ2NGJoYk1tVVotWFhkNEZkYmltd0Z4WWRMWGln?oc=5",
+     "published": "2026-12-29T00:00:35.000Z"
     },
     {
-     "title": "GPS respects King's decree, maintains support for Madani govt till end of term, says sec-gen Nanta",
+     "title": "Probe into HK-bound cocaine yacht case",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbTU1TmZaSV9DVUkxcWdMZ1gyeWZUQWxNREtrVFZOMEJDTThnN21ad3F2UUd1ZjZ0UVhYSW5vZzA0VUhxSlI1dXRfZ3RpYUMtTHo3WW1lYTQ4SEFDbXZTRnZyYlRfblRIS2paSHBqU0JFR1RhT1E4TENQeXhpeU1faWJJSVNaa1luX2NTbThlRUZRdnJlTGhQak5ZSWYwY3JmaFRLZy0xVE02a1cyblRQMGJlOGI0X2xpUzd4OS1vcEU5UG5HT19HcGxVNzhlV3JtU1R4R3FzNE9fWlhYY1p3WWZB?oc=5",
-     "published": "2026-12-28T09:52:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX01YVzktYmpDLWdpZmRJTzBPaDY3djFnaUxVUW1hMzJCRFpaeURnd0ZaX0dLaDhHN0k4eWt0VWI1amR5cmJnSmhydG85MDFFUlZIaE41bXBwanJqZ2FqekRDblVXY1JhZ1RaeXpIay1LeTB5Tm5oN3paSEFHbGJKMUJGQTFvRnR1d05iTUs2VEg0dw?oc=5",
+     "published": "2026-12-28T23:57:11.000Z"
     },
     {
-     "title": "CAREPLS-R1 (0163R1), CAREPLUS GROUP BERHAD - ORDINARY RIGHTS - Market Watch",
+     "title": "Holiday traffic on narrow streets tests patience",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92eUFWSmFFZ0JJQTdqTmptTHNlQ3d2cTBJOFMyM2tqeFREeGkyRWZZS082WjdXb2FCalFKS3E1MzBKVlpUZFVnRW1YOTFiYU1OVmJaanNnbFpIRGhuUEhCdW4yQnpIeFFKWWU4RTc2TGRiVENwY2ZlbV9Ic0pPMW8?oc=5",
-     "published": "2026-12-28T09:48:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUEpFdVRPeVEycGR2ZGlpbW5ISFZLNzFTSkdoNW5lc2xRWGY2VVA5UmN4dFVmY2hCbnhVRU04N3ctaF85Ym9aWnVXR0FBanIza05Ba2FmR3VqWnZuYjlLaTRNVjM4ak9IQ01wOGxudU82Z0pGN0hCYzdNdVdEOTZtd01oRUZHSTctUUdNd0huWW1Ob2JDa3N2b1hLM0lKalhBekwzNzNFaTVVRTl4LVlwV2Qxc0Q4ZWFQYTdN?oc=5",
+     "published": "2026-12-28T23:50:31.000Z"
     },
     {
-     "title": "Long Christmas weekend",
+     "title": "Saifuddin starts work on new job",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4dDRMeTNOVGFnbHhGTUtMZGRLamFESF9PQTZNMHktOFlPcEx4d1ZoY0ZpWnJ6b3RKTml2U2I5T1dDS3ZjNzMzZ2ZLZ0tyRUVMOGFialM4MlZCTmoyVUJaVFRfYXlUcGdwRWd4YkVITVc5Q082OWNQMENDLU1sVDg?oc=5",
-     "published": "2026-12-28T09:09:06.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcmtyQVltem4zNjFvMnVtaFR2UmhPWlJ5SWxiYTVRc3BOUjdfeVVPNFFXazYxRTFfNmI2TTN2SjBfV3VKUklZQW45SVNzZEM2VU9VMUhmMV9pTjQ4UzV4T1ZWU2R3WHU2TmxMQ0JlZk9xV2tiNWRzRGhtUHhwemthNHBKck5jRkpzbUE?oc=5",
+     "published": "2026-12-28T23:45:09.000Z"
     },
     {
-     "title": "Indonesian president says rupiah to rebound soon after reforms",
+     "title": "Political uncertainty comes at a price",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcDBNajlRajdRS3ozelE4UzJmRW02YXlFV1JncFVwTTU4bUVGN2NONHdqMURoTGZHRExHMjd0R3RjYURCam1OX21xZlVuYVRWTi1JMm00b3BWeWVQTUtFM1ZIZ0dpZlRmU0x5VGlOYXo5b251alk1SFE2eXZnTnZxR0gwdGMxZmoxTVQxLTc4ZnZhLVpNdEtXSi1yNDJPVlJub2JiMEZ3RkVIU19STjNLejQyeC1BYTJZRTRfOTB1Z04?oc=5",
-     "published": "2026-12-28T08:52:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRDZPeXRnM3V0a1lLSlZOZWpQczF4bThoRnprYVN0V1JVX1RYVUpnY1JfS1NONXNiNDhsc0R0bWFjN2p3a3Y1cHJMTWN4UHFtV1Q1N3RZeWtfMUJSVnpqRGxTbmxrTjNySXpUdmlWNjlqNWZIMTdvTG9VandZdWJPbDdWbldJM1UwUkM4ek43bVpJTzZyMC1SYQ?oc=5",
+     "published": "2026-12-28T23:43:58.000Z"
+    },
+    {
+     "title": "U.S. stocks close lower",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qTXdzU2dWMTZTOXlGYW1hZFFNSUUwczZPSTRLSUdkM2labnJ3XzN2cC14WEFSTEJfM1FIV1R6LXQxT1F4UVdzdVNVS3RmaTFpWUtZY0phbFZ3ek0xN1NXQ1NZWVhvTWFJeU8yRkcyLTlPU01jUEVsY253?oc=5",
+     "published": "2026-12-28T21:16:00.000Z"
+    },
+    {
+     "title": "Gunmen kill at least 18 in attack in NW Nigeria: media",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLW9wYkxvQ0FmZ0o2TEN6WmZMRnFyYTB3RHFuWHJTNTJEV2Y1cUZ6OVBwSHRreVQ3VkxqeTJvcmRJcnhYa0U1cUctN1VUc29ZaFI4MV9ySUZKYlNwRFVvWjJUejJ4aXZLTk1GLW5oaENFQmQtZmtBLUgwUmV6ZGpoTWgwd0JWeWl3Sm9FVUhFY3prQXVxSXJlNENXeF90dzUxVC04RA?oc=5",
+     "published": "2026-12-28T20:23:00.000Z"
     }
    ]
   }
