@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-29T10:41:32.835Z",
+ "updated": "2026-12-29T18:40:52.234Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
+     "title": "He was cleared of rape hours before a crash killed him. The actual suspect, officials say, died with him",
+     "brief": "The week of Christmas had arrived, but the visitors to the Brooklyn home of Jordy Lopez and his family on December 21 were not there to give.",
+     "link": "https://www.cnn.com/2026/12/29/us/new-york-wrongly-arrested-fatal-car-crash",
+     "published": "2026-12-29T18:39:52.385Z"
+    },
+    {
+     "title": "Nonstop storms threaten California with flooding, 11 feet of snow, as El Niño winter kicks into overdrive",
+     "brief": "A series of powerful atmospheric river-fueled storms are about to hit California, delivering multiple months’ worth of flooding rain and several feet of blinding snow into the new year.",
+     "link": "https://www.cnn.com/2026/12/29/weather/west-coast-storms-el-nino",
+     "published": "2026-12-29T18:38:52.390Z"
+    },
+    {
+     "title": "Meet Max, the new Chow Chow puppy gifted to Pope Leo",
+     "brief": "He was chosen for his distinctive, white-like mane and given a name that reflects that of his master: Pope Leo XIV.",
+     "link": "https://www.cnn.com/2026/12/29/europe/pope-leo-dog-max-intl",
+     "published": "2026-12-29T18:37:52.424Z"
+    },
+    {
      "title": "Putin insists cruise missile that crossed into Finland malfunctioned; analysts are less sure",
      "brief": "The Russian cruise missile that entered Finland’s airspace last week had strayed off course, according to President Vladimir Putin.",
      "link": "https://www.cnn.com/2026/12/29/europe/putin-finland-missile-response-intl",
-     "published": "2026-12-29T10:41:33.156Z"
+     "published": "2026-12-29T18:36:52.394Z"
     },
     {
-     "title": "Remember when Chloë Sevigny’s style became the blueprint for vintage fashion?",
-     "brief": "On an October evening in 1996 New York City, Ron Galella — the late paparazzo and Andy Warhol’s favorite photographer — took a photo of “Kids” (1995) actor Chloë Sevigny that the internet would religiously reference…",
-     "link": "https://www.cnn.com/2026/12/29/style/remember-when-chloe-sevigny-vintage-fashion",
-     "published": "2026-12-29T10:40:33.230Z"
+     "title": "Customers hate using SpeedX and UniUni. Small businesses say they have no choice",
+     "brief": "When Suzanne Shade first began selling manicure sets in 2020, she was able to ship across the country for $3.50 through the United States Postal Service.",
+     "link": "https://www.cnn.com/2026/12/29/business/speedx-uniuni-small-businesses-shipping",
+     "published": "2026-12-29T18:35:52.382Z"
     },
     {
      "title": "The future of data centers is tiny",
      "brief": "The battle for AI supremacy has rewarded the biggest, fastest and the strongest.",
      "link": "https://www.cnn.com/2026/12/29/business/data-center-efficiency",
-     "published": "2026-12-29T10:39:33.245Z"
+     "published": "2026-12-29T18:34:52.374Z"
     },
     {
-     "title": "Trump’s Cuba strikes prove economic warfare has its limits",
-     "brief": "2026 opened and closed with US military strikes on Latin American countries and was dominated by war with Iran.",
-     "link": "https://www.cnn.com/2026/12/29/business/cuba-economy-sanctions-iran-venezuela-china-analysis",
-     "published": "2026-12-29T10:38:33.240Z"
+     "title": "Should you get dental insurance? A dentist explains why coverage may not save you from a hefty bill",
+     "brief": "Suppose you go to your dentist to replace a tooth you knocked out in a bike accident last year.",
+     "link": "https://www.cnn.com/2026/12/29/health/dental-insurance-missing-tooth-clause",
+     "published": "2026-12-29T18:33:52.371Z"
     },
     {
-     "title": "As Trump strikes Cuba, is he also sending a message to China on Taiwan?",
-     "brief": "A day before US President Donald Trump gave the order for a military strike on Cuba , he made another significant – but more subtle – geopolitical move: suggesting Taiwan is part of China.",
-     "link": "https://www.cnn.com/2026/12/29/china/china-cuba-taiwan-trump-intl-hnk",
-     "published": "2026-12-29T10:37:33.222Z"
-    },
-    {
-     "title": "Ousted leader Sheikh Hasina fails to return to Bangladesh, where she faces a death sentence",
-     "brief": "Bangladesh’s self-exiled former leader failed to re-enter the country on Monday, claiming she was denied entry as she tried to return to a nation that had vowed to execute her on arrival.",
-     "link": "https://www.cnn.com/2026/12/28/asia/sheikh-hasina-bangladesh-return-india-intl-hnk",
+     "title": "What we know about the US strikes on Cuba",
+     "brief": "A tense, watchful mood settled over Havana on Tuesday as questions swirled over the Trump administration’s next steps in Cuba after it struck the island early Monday morning.",
+     "link": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
      "published": "2026-12-28T12:00:00.000Z"
-    },
-    {
-     "title": "Woman shot by Oregon police officer in a parking lot was unarmed, investigators say",
-     "brief": "The woman shot and killed by a police officer outside a grocery store in rural Oregon earlier this month was unarmed, according to information released by state investigators Monday.",
-     "link": "https://www.cnn.com/2026/12/28/us/oregon-shooting-katie-timmerman",
-     "published": "2026-12-28T12:00:00.000Z"
-    },
-    {
-     "title": "1 dead, 5 injured in shooting at California Sikh temple, authorities say",
-     "brief": "One person is dead and five others remain hospitalized after a shooting during a large gathering at a Sikh temple in California’s Central Valley early Sunday evening, according to police .",
-     "link": "https://www.cnn.com/2026/12/27/us/california-sikh-temple-shooting-hnk",
-     "published": "2026-12-27T12:00:00.000Z"
     }
    ]
   },
@@ -60,52 +60,52 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "Latest",
+     "title": "34 killed, 16 missing in terrorist attack in northern Mozambique",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYkpvM0lTOEs1bDBPbWt0czlya2RlalhsOVhoOVl2ZEFTamxlR1B5SDN2WlhsNnB2S205WmN6aG1tYkVISGZUcGM1Y3RlaUFrcmhTdHdncTNvbmdKTVVBLTVNdmN2VURTRHBzUVZHRHcxTUJGYmhEaXdzVHhDbTIxTDRfMWZWQQ?oc=5",
-     "published": "2026-12-29T10:01:49.000Z"
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNlljZWh0QUtpOUVROGJJMVJoUnZudThfR3NmcnhwUFRsb1VLX25qSklpM0NlSjlZRVdacjBzR180Rm55cDdKTGdiWDMwU29XbnBPMkpEaVFWaFgzOTRtUVhhTkV3QzZOT0pKUU1mSWpYTUZNMExvWnVTcXRRYVFFNUtLMUhxSWEwVzF3c1AxRlNjRXQ3RDBOMW1JT1FkdEthYmJFY3VMbEhfVkdEel81RE9R?oc=5",
+     "published": "2026-12-29T17:17:00.000Z"
     },
     {
-     "title": "Avalanche kills four soldiers in Indian Kashmir",
+     "title": "Action for AIDS Singapore warns of data breach; Test results, sexual history offered for sale online",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORzlQUF8yOWo4dkdMVmYyb3ZoaURORW1hSEN2TFkwckpkVk14Y1BQYXdoYTdSaHA2dHp0VzZQMUUtTXdQUjJaWXJ4N2ZPemRwY2pUa1QtSFMxZUU1eU51anFmMVI0bEM5TTNLSm5CeHNPZ29BLUNHdEFiYTFzODFVaXV3cy03cFhZNzhSR0oxQWxHWElfSklha1RqdnhBVklpdFpiazRfR0N4N3ZZcGo0?oc=5",
-     "published": "2026-12-29T09:19:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRzBrSjZnSVN5Z0FTTEt0Vm5jMWpZQ0tIN3dFVDBOOWpteHUwQ1B5emVCZVkyQTlOWi1YRGhwX2VtMkJRX1pmQ2RqQlVBSVNyV1gyLUFzLWJRY0FrRkdUR0ROUjVRVl9ZNmFlT0wzM2pUdGplcTRoZ3VWNFk2a1lTVkgyd21MMHE4Y0NGanl2bm1RTGJkQmVWYmRhQ2c3amQyYjV5a1pXRVFqRGVybEhORWJqU0J4WnRxVWFHLUNPUVY3NDYxcTBUWjh2TXYyV1Z1bl9iMzhPOHhFTnhaTWdSU1h2Z200ZGpJbTBtV3VaOVNCMEU?oc=5",
+     "published": "2026-12-29T13:33:00.000Z"
+    },
+    {
+     "title": "Holy Chow! Pope Leo welcomes new puppy Max into his household",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS0xpcHg3czJPR1VQWVNoZy1RT1kyYjFxR1dfZER5eXZQTWxzdzRONDctRXRBSnFPWWFKUU1qYWpwZ1JrQURoOVAxVzdhQ0s2Y2RvOU8yUDJLc0IzRUdTOXN5NUJ4NUlIdXB4bFBwNUU0Ql9pM0NoX2pzbkpXVjhYVWs2UGgwYzFVY21VMDJKbFdUaXRrdDhXWHE1TGVRcFJmbFk0WXlhUm4yRkNRcHc?oc=5",
+     "published": "2026-12-29T12:19:00.000Z"
+    },
+    {
+     "title": "Sleek kitchen countertops pose a silent danger for workers",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV2FXRkZYaEEyQ2dsbEZMQ01MU0NrOTU4SWtJNndjUXQzRGdHUndiNE44X3BqbWlZYm1MZDZjVzlzWWRuX2hkcF9zd1VaNHFUX0E1RDNpVEhyeFlNMTRyUlkzYV9GV3AtaUhqVE5ZRjF2d2dES0F3aVpXd3djMnhpSERFSEx2MnY3QmNua2pkcW9zMUJNOVhXQXVRVVZVR2VTcnVvNzR3d2tQRVFvYmw3WEo5cw?oc=5",
+     "published": "2026-12-29T12:00:00.000Z"
+    },
+    {
+     "title": "Singapore Pools becomes latest victim of data breach; almost 500,000 customers’ data compromised",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOU2lQeUt0MmItNzFWNDFzakswU1E1eDdiNTMtM01CcW8zOWYyR2s2R3NIQUozeWtaaUpjU1FSZzV1QTc3eUhDTmdhQzlzUUlPY1RmaVh0Qy10TUdBZXRqT2FOQm5DRG1takY2aE1DZm5zUE5LRUI5YXUxMHNIb3NNZ3hodXJ4SEpNTXJocWl3RHBDUURKb2NHUDBsZG92bHFYQzdESDRqUTVMaTNzcG04MjBxRWQ3ck82MWI1blBsQnhtc3VJcHBhLTVaNXpHTDlPZWprUk05cVNNelA5N00ybGpycTR5Q3ljbGpNRA?oc=5",
+     "published": "2026-12-29T11:47:00.000Z"
+    },
+    {
+     "title": "Latest",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdHVkN05oLVNkOFRfeGZZaVFpM1JqSXl1MEpMU1VpRWV2dTFxS3hPTHJTdVZyX1QwSUt3XzJGbTc1cjl0bEhtM2hxMzAyMmZLdTF4dkRaMVBDRzM1R3BZR1hiZm5hTTVKNzhiSFNwQ0dkQWNOVTItb3AzTXU4OTdLbmtKOXlvdGc?oc=5",
+     "published": "2026-12-29T11:30:13.000Z"
+    },
+    {
+     "title": "US expands Tesla door handle probe to 3.7 million vehicles",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaG1oZGJiUzQ0ZXdFX1VtajQxMF9qQVJ1TWtpM3hvZFhjcHhoSEtfYWJDMVFBQUZVTURxWVp2Y2RBblVZelZnNjI5Q2Q5WWpEWDlKTDRFaWVudUlZa2o5MUpVM3lxSEVCWnBfXzM5MlYyRTNWbUViLXl5a1VaQW1KampKOXFMTDJGMEE2UFFkWEwyOHh5QjNwc1M4NXEzdFJSWkVVZGZRdU8tOV9Qandv?oc=5",
+     "published": "2026-12-29T09:54:00.000Z"
     },
     {
      "title": "Gold investment scam: Five more individuals arrested",
      "brief": "",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbzNDLURBZVI2UVlqSl9KQTRyWXpncWlSa3huU2lhbV9vUlhUdXQ1Yjk4VFNJTzhQMVhVVXBWM1Z1blRjUnBMZWpCbWFtTEY5UDhmYUl5Wmk1cDh3aUU4VU1iOTg4c19SNFZCdGFfRUtYSUNnUzRZZmxuVXF0MG5RdF84ZEYyY3ZSRkZ6QURWbHRyU3lrVkg5dEcyWnU1TlRsb1Aw?oc=5",
      "published": "2026-12-29T07:02:00.000Z"
-    },
-    {
-     "title": "Trailer lorry driver’s son killed after container topples onto passenger side of vehicle",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOXzJLMEJsX3NLSkh6OHhTZmpWbm96eklLbFVwQ1ZzSmJDNE5MampaSHUyWFJHcWxNUGJ2U3ZfaVVVSGhOdE1MQURVME5NVmRwdzFkMmV3bDNlZGx1Z19GaVlsOFQ4N25fd3c2RTdacVNzeERVT1JWbnE0anJNWXFFZjdmMnNCd2Voanc5RzBfWVpWdGs3UEdPZ1lNOGtHay1TZFBVb3BWaG1fYzRLWEpHcGJYSU9uZ2p4dEx5VjJwbVcyWnE5WWhSc19sTUhmV2lidXVB?oc=5",
-     "published": "2026-12-29T06:50:00.000Z"
-    },
-    {
-     "title": "(Video) With all the cyberattacks, do we need to go back to cash?",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbEQtM3BjWEFVNHFSMjdIcEtuT2ZGcFVBdlFaR25OT1NuRl9Da3ZOdmtnQnVtUzJienE1SkdUeVpGeWZFNDFLQTJ5V1ZRUXRpTTVPY2I5enMzc09MdXNwS2RQbHNXVlN3WVZXOVhuLWtCWG1CWkpXUmdFYllrQTJQaFBCR204QkxmQ01ITjU0ZDd1ajI2OVJNZUdrQzJCaDI1eTJXRFBxcVVqRjVHMFhLQw?oc=5",
-     "published": "2026-12-29T06:39:00.000Z"
-    },
-    {
-     "title": "Man posing as Raja Muda of Selangor's aide jailed two years, caned",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSDNVOFN2eGJnX2RJbGIxRS15R3ltSmNjLWxCQUdWbVRLUzNHTklheEp4b3JDWFgtSGY3RlRZSkdIVHBUcUNMZ1hvc1o4YmdtMGt1eTR1S3VfeUZLUDBCaUx5OXZFMXpjcDQ3RThfUUVpTEY3MHlnUmdtREF0MU1jQVFITTdLeFBzdGVGVHcwQlhBeEFlWnc5OGYzeHNRUDFFei1vVHV3Y2toLUtNV2VOcmR1UzhXSlRH?oc=5",
-     "published": "2026-12-29T06:23:00.000Z"
-    },
-    {
-     "title": "Beyond the Rukunegara",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGZRVGg1UUtSU25IQ21nYVYwZkVQSzBnYTRSVnpHRy1SQUY0UnZuVlgwRXNfV1doLVZvalNib1RTSzN5ak02S2xTVGd4bkYzTE5Ta2hua2ZNZmNnc1hvVkNPYXZLMlJoTy1RSlNiaUxVaWNobWk5S2RpWERWWjBCVTgyQkJNMGdVQjkwUTBGdkZMdUF2T0E?oc=5",
-     "published": "2026-12-29T06:18:24.000Z"
-    },
-    {
-     "title": "Boxing Day bangers – United escape, Arsenal stumble and City close in",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOejlsd09hck82Tmp0bVFPWnoxcHhTRUhzRDFEd3FuWnJFY3kwVHFKNzVzM3UxaXJLSzl0QmFDbXFrbFJJV2dhUjdFTDdYSWV4dzVkLS1qS2ZMd1k1cFpDZHlzcWg3cm5xRElBQWxnMzJobjJQNElZNWJzYzdYMWpvR0ppTWxpdHpyOUZCS0NXUmxVbU9mdzJUc2EzSzladVdyc2RBbmdjZVpUXy1vNDJhVFVjZGtTcnRtZTEyNkZMdVkyNFFucV9CMTBBZXQyZjl6TVVqX2xIOHk?oc=5",
-     "published": "2026-12-29T05:08:51.000Z"
     }
    ]
   }
