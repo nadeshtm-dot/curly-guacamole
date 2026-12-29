@@ -1,44 +1,56 @@
 {
- "updated": "2026-12-29T02:16:19.897Z",
+ "updated": "2026-12-29T10:41:32.835Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Voice of America, gutted by Trump, recalls reporters to cover the US strikes in Cuba",
-     "brief": "Voice of America, the US-funded international broadcaster that was dismantled by President Donald Trump last year, restarted some of its Spanish-language news coverage on Monday, hours after the US attacked a…",
-     "link": "https://www.cnn.com/2026/12/28/media/voice-of-america-trump-cuba-usagm-radio-tv-marti",
+     "title": "Putin insists cruise missile that crossed into Finland malfunctioned; analysts are less sure",
+     "brief": "The Russian cruise missile that entered Finland’s airspace last week had strayed off course, according to President Vladimir Putin.",
+     "link": "https://www.cnn.com/2026/12/29/europe/putin-finland-missile-response-intl",
+     "published": "2026-12-29T10:41:33.156Z"
+    },
+    {
+     "title": "Remember when Chloë Sevigny’s style became the blueprint for vintage fashion?",
+     "brief": "On an October evening in 1996 New York City, Ron Galella — the late paparazzo and Andy Warhol’s favorite photographer — took a photo of “Kids” (1995) actor Chloë Sevigny that the internet would religiously reference…",
+     "link": "https://www.cnn.com/2026/12/29/style/remember-when-chloe-sevigny-vintage-fashion",
+     "published": "2026-12-29T10:40:33.230Z"
+    },
+    {
+     "title": "The future of data centers is tiny",
+     "brief": "The battle for AI supremacy has rewarded the biggest, fastest and the strongest.",
+     "link": "https://www.cnn.com/2026/12/29/business/data-center-efficiency",
+     "published": "2026-12-29T10:39:33.245Z"
+    },
+    {
+     "title": "Trump’s Cuba strikes prove economic warfare has its limits",
+     "brief": "2026 opened and closed with US military strikes on Latin American countries and was dominated by war with Iran.",
+     "link": "https://www.cnn.com/2026/12/29/business/cuba-economy-sanctions-iran-venezuela-china-analysis",
+     "published": "2026-12-29T10:38:33.240Z"
+    },
+    {
+     "title": "As Trump strikes Cuba, is he also sending a message to China on Taiwan?",
+     "brief": "A day before US President Donald Trump gave the order for a military strike on Cuba , he made another significant – but more subtle – geopolitical move: suggesting Taiwan is part of China.",
+     "link": "https://www.cnn.com/2026/12/29/china/china-cuba-taiwan-trump-intl-hnk",
+     "published": "2026-12-29T10:37:33.222Z"
+    },
+    {
+     "title": "Ousted leader Sheikh Hasina fails to return to Bangladesh, where she faces a death sentence",
+     "brief": "Bangladesh’s self-exiled former leader failed to re-enter the country on Monday, claiming she was denied entry as she tried to return to a nation that had vowed to execute her on arrival.",
+     "link": "https://www.cnn.com/2026/12/28/asia/sheikh-hasina-bangladesh-return-india-intl-hnk",
      "published": "2026-12-28T12:00:00.000Z"
     },
     {
-     "title": "Democrats, unsatisfied with administration briefing on Cuba strikes, vow to rein in Trump’s military power",
-     "brief": "Democrats were already vowing aggressive oversight of the US war in Iran when President Donald Trump made the decision to greenlight airstrikes on a Cuban naval facility a few hundred miles from the US mainland.",
-     "link": "https://www.cnn.com/2026/12/28/politics/democrats-trump-cuba-strikes-congress",
-     "published": "2026-12-28T12:00:00.000Z"
-    },
-    {
-     "title": "What we know about the US strikes on Cuba",
-     "brief": "People in Havana told CNN that several loud explosions jolted them awake early Monday after the United States launched what President Donald Trump called a “precision strike against Cuba.”",
-     "link": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
-     "published": "2026-12-28T12:00:00.000Z"
-    },
-    {
-     "title": "Who runs Cuba? Inside the island’s power structure",
-     "brief": "President Donald Trump said the US launched a “precision strike” against Cuba in the early hours of Monday.",
-     "link": "https://www.cnn.com/2026/12/28/americas/who-runs-cuba-leadership-latam-intl",
+     "title": "Woman shot by Oregon police officer in a parking lot was unarmed, investigators say",
+     "brief": "The woman shot and killed by a police officer outside a grocery store in rural Oregon earlier this month was unarmed, according to information released by state investigators Monday.",
+     "link": "https://www.cnn.com/2026/12/28/us/oregon-shooting-katie-timmerman",
      "published": "2026-12-28T12:00:00.000Z"
     },
     {
      "title": "1 dead, 5 injured in shooting at California Sikh temple, authorities say",
      "brief": "One person is dead and five others remain hospitalized after a shooting during a large gathering at a Sikh temple in California’s Central Valley early Sunday evening, according to police .",
      "link": "https://www.cnn.com/2026/12/27/us/california-sikh-temple-shooting-hnk",
-     "published": "2026-12-27T12:00:00.000Z"
-    },
-    {
-     "title": "Family of Bend school shooting survivor sues gunman’s mother in the latest push to hold parents of shooters accountable",
-     "brief": "The family of a 7-year-old girl severely injured in an October shooting at an elementary school in Bend, Oregon, has filed a $100 million lawsuit against the gunman’s mother in the latest push to hold parents…",
-     "link": "https://www.cnn.com/2026/12/27/us/bend-school-shooting-lawsuit-parent",
      "published": "2026-12-27T12:00:00.000Z"
     }
    ]
@@ -50,56 +62,56 @@
     {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQkxNOExPYmdLY2tKZFZuNWlpbmdYMGJLOXZyc0w2Ull0ZUFkZVRaQzhVdHZuT2tzQzc3UlZyX1ZOZnctUG52NE05YXNjX19UTHJGQ29BYW14SU5YOGRLZGxkWkdHTHVrWVBGM3lVUHlTRWtjREhOLXVTNk1XVmJENkRPb0h6TGVGcFlGdDdhcGNmNHZWRnZKbmtSOXA?oc=5",
-     "published": "2026-12-29T00:56:06.000Z"
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYkpvM0lTOEs1bDBPbWt0czlya2RlalhsOVhoOVl2ZEFTamxlR1B5SDN2WlhsNnB2S205WmN6aG1tYkVISGZUcGM1Y3RlaUFrcmhTdHdncTNvbmdKTVVBLTVNdmN2VURTRHBzUVZHRHcxTUJGYmhEaXdzVHhDbTIxTDRfMWZWQQ?oc=5",
+     "published": "2026-12-29T10:01:49.000Z"
     },
     {
-     "title": "Domestic demand to cushion export slowdown",
+     "title": "Avalanche kills four soldiers in Indian Kashmir",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSHVOZGdad2pNZEpmV3FJendPZklJa2N3QVM2Qk16WWRqUlB2TGRmSVVWbndia0gwUmo2X0N1SlRhQVd4cjNYNlM2OFJIUHJRb25nVEU3aWRxVDUyemFBRWJWWHhQak1uYXJaWWFCMkxvWktkRFJ1ek54RTV4cTZuOHlFb0dJVkFLSTZ2NGJoYk1tVVotWFhkNEZkYmltd0Z4WWRMWGln?oc=5",
-     "published": "2026-12-29T00:00:35.000Z"
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORzlQUF8yOWo4dkdMVmYyb3ZoaURORW1hSEN2TFkwckpkVk14Y1BQYXdoYTdSaHA2dHp0VzZQMUUtTXdQUjJaWXJ4N2ZPemRwY2pUa1QtSFMxZUU1eU51anFmMVI0bEM5TTNLSm5CeHNPZ29BLUNHdEFiYTFzODFVaXV3cy03cFhZNzhSR0oxQWxHWElfSklha1RqdnhBVklpdFpiazRfR0N4N3ZZcGo0?oc=5",
+     "published": "2026-12-29T09:19:00.000Z"
     },
     {
-     "title": "Probe into HK-bound cocaine yacht case",
+     "title": "Gold investment scam: Five more individuals arrested",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX01YVzktYmpDLWdpZmRJTzBPaDY3djFnaUxVUW1hMzJCRFpaeURnd0ZaX0dLaDhHN0k4eWt0VWI1amR5cmJnSmhydG85MDFFUlZIaE41bXBwanJqZ2FqekRDblVXY1JhZ1RaeXpIay1LeTB5Tm5oN3paSEFHbGJKMUJGQTFvRnR1d05iTUs2VEg0dw?oc=5",
-     "published": "2026-12-28T23:57:11.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbzNDLURBZVI2UVlqSl9KQTRyWXpncWlSa3huU2lhbV9vUlhUdXQ1Yjk4VFNJTzhQMVhVVXBWM1Z1blRjUnBMZWpCbWFtTEY5UDhmYUl5Wmk1cDh3aUU4VU1iOTg4c19SNFZCdGFfRUtYSUNnUzRZZmxuVXF0MG5RdF84ZEYyY3ZSRkZ6QURWbHRyU3lrVkg5dEcyWnU1TlRsb1Aw?oc=5",
+     "published": "2026-12-29T07:02:00.000Z"
     },
     {
-     "title": "Holiday traffic on narrow streets tests patience",
+     "title": "Trailer lorry driver’s son killed after container topples onto passenger side of vehicle",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUEpFdVRPeVEycGR2ZGlpbW5ISFZLNzFTSkdoNW5lc2xRWGY2VVA5UmN4dFVmY2hCbnhVRU04N3ctaF85Ym9aWnVXR0FBanIza05Ba2FmR3VqWnZuYjlLaTRNVjM4ak9IQ01wOGxudU82Z0pGN0hCYzdNdVdEOTZtd01oRUZHSTctUUdNd0huWW1Ob2JDa3N2b1hLM0lKalhBekwzNzNFaTVVRTl4LVlwV2Qxc0Q4ZWFQYTdN?oc=5",
-     "published": "2026-12-28T23:50:31.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOXzJLMEJsX3NLSkh6OHhTZmpWbm96eklLbFVwQ1ZzSmJDNE5MampaSHUyWFJHcWxNUGJ2U3ZfaVVVSGhOdE1MQURVME5NVmRwdzFkMmV3bDNlZGx1Z19GaVlsOFQ4N25fd3c2RTdacVNzeERVT1JWbnE0anJNWXFFZjdmMnNCd2Voanc5RzBfWVpWdGs3UEdPZ1lNOGtHay1TZFBVb3BWaG1fYzRLWEpHcGJYSU9uZ2p4dEx5VjJwbVcyWnE5WWhSc19sTUhmV2lidXVB?oc=5",
+     "published": "2026-12-29T06:50:00.000Z"
     },
     {
-     "title": "Saifuddin starts work on new job",
+     "title": "(Video) With all the cyberattacks, do we need to go back to cash?",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcmtyQVltem4zNjFvMnVtaFR2UmhPWlJ5SWxiYTVRc3BOUjdfeVVPNFFXazYxRTFfNmI2TTN2SjBfV3VKUklZQW45SVNzZEM2VU9VMUhmMV9pTjQ4UzV4T1ZWU2R3WHU2TmxMQ0JlZk9xV2tiNWRzRGhtUHhwemthNHBKck5jRkpzbUE?oc=5",
-     "published": "2026-12-28T23:45:09.000Z"
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbEQtM3BjWEFVNHFSMjdIcEtuT2ZGcFVBdlFaR25OT1NuRl9Da3ZOdmtnQnVtUzJienE1SkdUeVpGeWZFNDFLQTJ5V1ZRUXRpTTVPY2I5enMzc09MdXNwS2RQbHNXVlN3WVZXOVhuLWtCWG1CWkpXUmdFYllrQTJQaFBCR204QkxmQ01ITjU0ZDd1ajI2OVJNZUdrQzJCaDI1eTJXRFBxcVVqRjVHMFhLQw?oc=5",
+     "published": "2026-12-29T06:39:00.000Z"
     },
     {
-     "title": "Political uncertainty comes at a price",
+     "title": "Man posing as Raja Muda of Selangor's aide jailed two years, caned",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRDZPeXRnM3V0a1lLSlZOZWpQczF4bThoRnprYVN0V1JVX1RYVUpnY1JfS1NONXNiNDhsc0R0bWFjN2p3a3Y1cHJMTWN4UHFtV1Q1N3RZeWtfMUJSVnpqRGxTbmxrTjNySXpUdmlWNjlqNWZIMTdvTG9VandZdWJPbDdWbldJM1UwUkM4ek43bVpJTzZyMC1SYQ?oc=5",
-     "published": "2026-12-28T23:43:58.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSDNVOFN2eGJnX2RJbGIxRS15R3ltSmNjLWxCQUdWbVRLUzNHTklheEp4b3JDWFgtSGY3RlRZSkdIVHBUcUNMZ1hvc1o4YmdtMGt1eTR1S3VfeUZLUDBCaUx5OXZFMXpjcDQ3RThfUUVpTEY3MHlnUmdtREF0MU1jQVFITTdLeFBzdGVGVHcwQlhBeEFlWnc5OGYzeHNRUDFFei1vVHV3Y2toLUtNV2VOcmR1UzhXSlRH?oc=5",
+     "published": "2026-12-29T06:23:00.000Z"
     },
     {
-     "title": "U.S. stocks close lower",
+     "title": "Beyond the Rukunegara",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qTXdzU2dWMTZTOXlGYW1hZFFNSUUwczZPSTRLSUdkM2labnJ3XzN2cC14WEFSTEJfM1FIV1R6LXQxT1F4UVdzdVNVS3RmaTFpWUtZY0phbFZ3ek0xN1NXQ1NZWVhvTWFJeU8yRkcyLTlPU01jUEVsY253?oc=5",
-     "published": "2026-12-28T21:16:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGZRVGg1UUtSU25IQ21nYVYwZkVQSzBnYTRSVnpHRy1SQUY0UnZuVlgwRXNfV1doLVZvalNib1RTSzN5ak02S2xTVGd4bkYzTE5Ta2hua2ZNZmNnc1hvVkNPYXZLMlJoTy1RSlNiaUxVaWNobWk5S2RpWERWWjBCVTgyQkJNMGdVQjkwUTBGdkZMdUF2T0E?oc=5",
+     "published": "2026-12-29T06:18:24.000Z"
     },
     {
-     "title": "Gunmen kill at least 18 in attack in NW Nigeria: media",
+     "title": "Boxing Day bangers – United escape, Arsenal stumble and City close in",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLW9wYkxvQ0FmZ0o2TEN6WmZMRnFyYTB3RHFuWHJTNTJEV2Y1cUZ6OVBwSHRreVQ3VkxqeTJvcmRJcnhYa0U1cUctN1VUc29ZaFI4MV9ySUZKYlNwRFVvWjJUejJ4aXZLTk1GLW5oaENFQmQtZmtBLUgwUmV6ZGpoTWgwd0JWeWl3Sm9FVUhFY3prQXVxSXJlNENXeF90dzUxVC04RA?oc=5",
-     "published": "2026-12-28T20:23:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOejlsd09hck82Tmp0bVFPWnoxcHhTRUhzRDFEd3FuWnJFY3kwVHFKNzVzM3UxaXJLSzl0QmFDbXFrbFJJV2dhUjdFTDdYSWV4dzVkLS1qS2ZMd1k1cFpDZHlzcWg3cm5xRElBQWxnMzJobjJQNElZNWJzYzdYMWpvR0ppTWxpdHpyOUZCS0NXUmxVbU9mdzJUc2EzSzladVdyc2RBbmdjZVpUXy1vNDJhVFVjZGtTcnRtZTEyNkZMdVkyNFFucV9CMTBBZXQyZjl6TVVqX2xIOHk?oc=5",
+     "published": "2026-12-29T05:08:51.000Z"
     }
    ]
   }
  },
  "log": [
-  "CNN: 6 items from https://lite.cnn.com/",
+  "CNN: 8 items from https://lite.cnn.com/",
   "The Star: https://www.thestar.com.my/rss/News/Nation -> 404",
   "The Star: https://www.thestar.com.my/rss/News -> 404",
   "The Star: 8 items from https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en"
