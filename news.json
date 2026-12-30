@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-30T07:46:16.280Z",
+ "updated": "2026-12-30T15:56:16.605Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "‘It’s been a whirlwind’: Thousands of Americans feared stranded in Cuba after US strikes",
-     "brief": "Thousands of US citizens are thought to have been stranded in Cuba after multiple flights to and from Havana were canceled in the wake of Washington’s strikes on the island.",
-     "link": "https://www.cnn.com/2026/12/30/americas/americans-stranded-in-cuba-latam-hk-intl",
-     "published": "2026-12-30T07:46:16.491Z"
-    },
-    {
-     "title": "Tens of thousands left without power as Russia strikes Ukraine ahead of New Year ceasefire",
-     "brief": "Russia launched what it described as a “massive” strike on Ukrainian energy infrastructure early Wednesday, according to its Defense Ministry, leaving tens of thousands of people in the cold and dark in winter…",
-     "link": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk",
-     "published": "2026-12-30T07:45:16.551Z"
-    },
-    {
-     "title": "See how London’s police are tackling the gangs behind a phone-snatching epidemic",
-     "brief": "When masked thieves on mopeds snatched Sofia Ali’s iPhone right from her hand in the middle of London this fall, the panic set in.",
-     "link": "https://www.cnn.com/2026/12/30/europe/london-police-phone-snatching-intl",
-     "published": "2026-12-30T07:44:16.543Z"
-    },
-    {
-     "title": "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
-     "brief": "The head of artificial intelligence at Meta apologized on Tuesday for remarks he made at a private event, in which he reportedly used a slur to disparage human intelligence in comparison to AI.",
-     "link": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk",
-     "published": "2026-12-30T07:43:16.560Z"
-    },
-    {
-     "title": "Passenger sustains burn injury after electronic charging device catches fire on United flight, forcing it to abort takeoff",
-     "brief": "One man suffered burns and had to be transported to hospital after an electronic charging device caught fire on a United Airlines flight shortly before takeoff at Chicago’s O’Hare International Airport Tuesday…",
-     "link": "https://www.cnn.com/2026/12/30/us/united-flight-chicago-cabin-fire-hnk",
-     "published": "2026-12-30T07:42:16.557Z"
-    },
-    {
-     "title": "US-born 11-year-old boy enthroned as new Mongolian spiritual leader",
-     "brief": "Mongolia welcomed an 11-year-old boy as the country’s spiritual leader on Tuesday, recognizing him as the 10th reincarnation of a figure known as the Jebtsundamba Khutuktu, or Bogd Gegeen, in a centuries-old rite…",
-     "link": "https://www.cnn.com/2026/12/30/asia/mongolia-spiritual-leader-china-criticism-intl-hnk",
-     "published": "2026-12-30T07:41:16.554Z"
-    },
-    {
      "title": "Questions Congress should ask about the Cuba strike",
      "brief": "For the fourth time in Trump’s second term, Americans woke to news of a surprise US military strike overseas.",
      "link": "https://www.cnn.com/2026/12/30/politics/questions-congress-should-ask-on-cuba",
-     "published": "2026-12-30T07:40:16.539Z"
+     "published": "2026-12-30T15:56:16.861Z"
     },
     {
-     "title": "In 2026, women rewrote the rules of endurance running",
-     "brief": "In the increasingly popular world of endurance running, 2026 has been a record-smashing year for women athletes, as science, apparel and infrastructure belatedly catch up with female participation.",
-     "link": "https://www.cnn.com/2026/12/30/sport/women-endurance-running-progress-science-intl-hnk",
-     "published": "2026-12-30T07:39:16.574Z"
+     "title": "Russia and Ukraine trade deadly strikes ahead of New Year ceasefire",
+     "brief": "Russia and Ukraine have traded deadly strikes in the hours before a US-brokered 48-hour ceasefire is due to take effect to mark the new year.",
+     "link": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk",
+     "published": "2026-12-30T15:55:16.961Z"
+    },
+    {
+     "title": "Israel’s new prime minister is living in a hotel because Netanyahu won’t vacate the official residence",
+     "brief": "About three weeks after taking office, Israel’s new prime minister has yet to move into his official residence in Jerusalem.",
+     "link": "https://www.cnn.com/2026/12/30/middleeast/netanyahu-israel-prime-minister-residence-intl",
+     "published": "2026-12-30T15:54:16.932Z"
+    },
+    {
+     "title": "A smoke grenade in peanut butter. 5 relic cannonballs. Freddy Krueger-like claws. Here are TSA’s top finds in 2026",
+     "brief": "If you were planning to bring your pet snakes on a plane, think again.",
+     "link": "https://www.cnn.com/2026/12/30/travel/tsa-top-finds-2026",
+     "published": "2026-12-30T15:53:16.969Z"
+    },
+    {
+     "title": "What to watch from the College Football Playoff quarterfinals",
+     "brief": "The College Football Playoff’s quarterfinal round is all jumbled this year: It starts on Wednesday and ends two days later in a night game at the Rose Bowl.",
+     "link": "https://www.cnn.com/2026/12/30/sport/college-football-playoff-quarterfinals",
+     "published": "2026-12-30T15:52:16.943Z"
+    },
+    {
+     "title": "Man shot by an ICE officer in San Antonio recently suffered a stroke, his attorney says",
+     "brief": "A Honduran man who was shot in San Antonio by a US Immigration and Customs Enforcement officer suffered a stroke in the hospital last week while still recovering from his injuries, his attorney said Tuesday.",
+     "link": "https://www.cnn.com/2026/12/30/us/san-antonio-ice-shooting-stroke",
+     "published": "2026-12-30T15:51:16.973Z"
+    },
+    {
+     "title": "‘It’s been a whirlwind’: Thousands of Americans feared stranded in Cuba after US strikes",
+     "brief": "Thousands of US citizens are thought to have been stranded in Cuba after flights to and from Havana were canceled in the wake of Washington’s strikes on the island.",
+     "link": "https://www.cnn.com/2026/12/30/americas/americans-stranded-in-cuba-latam-hk-intl",
+     "published": "2026-12-30T15:50:16.965Z"
+    },
+    {
+     "title": "The hidden reasons Americans aren’t having fun anymore",
+     "brief": "In the college town of Newark, Delaware, you couldn’t listen to live music, dance or drink at a bar downtown.",
+     "link": "https://www.cnn.com/2026/12/30/business/zoning-fun-nightlife-entertainment",
+     "published": "2026-12-30T15:49:16.951Z"
     }
    ]
   },
@@ -62,50 +62,50 @@
     {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRFVETkFaUnMyQ0k3eTBOR05taWM1OTVtQTZnU3NkNy1rMkRTQnVxTU1OZTR5eTVDeE83MkZYWHRaWnlZTXBJUS1kZW9GMy13Z1VibXl4TzRzRTQtRlBnNm92QkQtajFLU1Znb2U0b2RoLTc2eUhsaGw4WklYb2lFVENDM0dNbFBqaDJHaQ?oc=5",
-     "published": "2026-12-30T07:01:26.000Z"
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdnU1XzJWMXliWWdSZDBGZE5vR24zekFwYXBaMkFnejBMc1FRaDVRbjFrd2FsdnA1M0dnUkROZzl6bkJaZVdSek5ZME14aG96Q0dDeVJtQXY0b0dZUUVlaTZuUWludU1mVTJUMEViRVlwTGNzX29mZGxOZGl5Q0VWOWpXaG90REk?oc=5",
+     "published": "2026-12-30T13:04:31.000Z"
     },
     {
-     "title": "Thunderstorms forecast for parts of Johor until 4pm today",
+     "title": "Football: Soccer-Santos goalkeeper Diogenes found dead after speedboat accident",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVzhUR3k2eTMtUEd1X0k1M0F1VUxDMUJ5UFJTMHp6ejRteUlxNnpRUlh4V3VLWkFETDhhMWJTS3J1X2VEMUtqQV9CSjZ3NXFCdGlOY0U4cGFMcjNCSnF4OHZNOS1md0NDTEVzYVNnZ2xxd2k2QjZpaTJsTnJMb1R1WWtsNHp0YkdJTE91Z294T1lhZGxmbUhXX3c5Q1ZBTE1rS0pvT0pTdFpNbjA?oc=5",
-     "published": "2026-12-30T04:42:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeWRzZno3NXpHTU1RNXpWYUJqQkdlWXB3NEFPdVhIS21aUUlORXg1SU5FVnZPNkMwRUlaeWNHc0ZsUW53YmprYTFNMktzVGowaWloLU9Ba3h4NnJXWUxhNGp2Q3V0TU10N1pqZk03Ul9yYk9xZmhXdTBkWi1XSHNfaU5FREJHQk84eFc4VWdQMmpkUGtZRnRkeUFSR3BrQ09wWUpxNTNvNXEyZkhLVWpGRms5VDZaRlJfRV9TTGNONA?oc=5",
+     "published": "2026-12-30T12:58:00.000Z"
     },
     {
-     "title": "Football: Soccer-Santos goalkeeper Diogenes missing after speedboat accident",
+     "title": "Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMTllLXp4cWFHSHJpMklkOGpGenVwaU1Dd1R6bTNVSEI3Ny1jaDJIaTFFUmluN3ZpLXF2UUFhS2ZqSGVRSktOMVpQZVd1QnJQeUh3dWl1Tk9XV21Uc1Eya29FQ21vVnh2S2tIcGhiNE00YUdaV1RoZGNIQ3lKNmtZazRsdHFKeHlTMXJNS2FwNGxpbVBWdVY1c2xaT0V4TUczZlRBMy1pSWM1WXg4dVpOa1RjQjJpaFVUNTNv?oc=5",
-     "published": "2026-12-30T03:03:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUWRkMU5NYlNCYnR3emRYZFMtbTluT1poYkV3ZkJyRXV0M0VBS3lzQnMtdC1maUota09VRC1EZFh4dTlCaVRxeXZZaFpkWkRXWldNMExVdHVDQzdMZ0F4MFRPeTBjaGo2c0ozRVkxRm44X01oeHVDelF0NC0wN0Iyd1JHd1d2MllWTnBYeWV2bnJuNEdMQTlBM1dFWWFROTd3c2VpVmM2ZmxIVnNYeVA5enJHbGxzQXA5aUoyMDdOVDNuQQ?oc=5",
+     "published": "2026-12-30T09:59:00.000Z"
     },
     {
-     "title": "FBM KLCI slips on mild profit-taking",
+     "title": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcFRMQnB5TFZXaXFlRDc2U0Vid2ZFdTd5Qjk3QWtNdGNmSktpNi1VaFY1cnFXSThPNHFLWGp4TjN2SkhaOVBHZkpIQ3BVZVFsSTJBWkpvaWFEd1FTUTVQTDY2MkVnU2N2ZWpiQVNFNkNEVkIxR3ptdVhLMk5aWkIta3ItcXBBTUdrUkhRdjhMcmNqMml3bEJCdWdCSHB5UQ?oc=5",
-     "published": "2026-12-30T01:19:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaVBfbUxpdmhqTlFDd3YxcG8tQkVScFdaLUFnbFIxVXV3eEx1YXN6U2VqVmJqUjh4X1BoaW5md085Wm1SSGsyLWlrdk52SUVPY2hXdnFrRkNIX3Uybko0T0VwVnlHajBIYy1ka2NiOVRQU216N2JvYWotbWd5V25XRG11UVVTMDlCUXJQUDVYM2RQbk9sekRzZmNtbnp6TTI3aURtd3hYLWVVdU0?oc=5",
+     "published": "2026-12-30T09:12:00.000Z"
     },
     {
-     "title": "Ringgit opens mostly higher against major currencies, lower against US$",
+     "title": "SAPP calls for Sabah heavy vehicle audit after seven killed in four December crashes",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUFVwbmZwU0lCR1MxYTAxSlNJN1JIdm9vRERsdnQ3VHZxV3dnVXBfcmJpWFR3b3ZCMElkd1JEd3JlVFVYdkJWUk0xVlo2Z2VTTS1uMFdTY2VxWW5ia3V3U1JsX192elY0bzMwTGltMnJEd3R6NS12bkxaVUN5WHk1a25kZWZ2ZlVKRmRuS2Q1akJ6SnBxUnJ5aTl3US1fV1o4cDlPb1BIT214OC1GdXh5enI0eHp2NC1vOE1uVE5XYllES1dSQndSQ0V3?oc=5",
-     "published": "2026-12-30T00:42:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcXVrZ1JyT0xNaUVBNi1ESmFpWWlCNktCM3JvN0Fhd2tCQjAwWHNtdnMzRnY2WDA0Smw4bXVxRjk5M0dMRlFGN2U0UERtcHRVUU9kUnhuSUY2cjVFLW1DaTA4anJwb3BHeEVNSFE4WnpoTTdMU05BekR5Vm1hemVZTm5reE00N3dRUHB2SWhUMi1ibkFzSEloUEp6X1paMHVnZnRsZG9yd1hOSWFrMlg4OWRvNHRscUEtUzUtdnROeHRKZGtBbDJKck1Bc3lPNWs?oc=5",
+     "published": "2026-12-30T07:24:00.000Z"
     },
     {
-     "title": "N. Korea's Kim condemns US attack on Cuba as 'gravest form of violation of sovereignty'",
+     "title": "QuickCheck: Did a viral road-rage brawl break out in Kempas, Johor Baru?",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdTh4aWF4MnNBSEFBM2RKcnBpQXlMVUFFWHhsYXc3MkpxSEd6ZTJ5N1Q1d1ZhVWI2dVBqZTl6S09XR0pTYTFMbWRmaXEzdUJGM2hwQWYwNkQ2MXU0M093LWdGNFpzRGhObUZYWGFqUnA4ZWNNbmphVTZrbUJ4cjNFbUZsRmhvV3ZWS2t5RThma2QzR210TFBGLXBvUzFPUmtOWElfZlR4UTdlcnJhbEY4WDZHa3AzRkRoS0FDaERyRi1KMDZWY3VhQm00M2VLRWpyQUZjTU5ETWY?oc=5",
-     "published": "2026-12-30T00:16:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY3V4bGJOejIwcXY0akw4UEFxLTFlSVBtdzVtMXBZaG41ZWp4TGRSWE44VzZmM1FjaTZJTnpOQ1I2UWFRLU44eFk0NmtzQU1MQjEweHdpZ0NrVHpuSnZTcVI2dVNpR1pBbW4zQ3ZVNnJlQ3Y0LURBM0VNVFBoSEV1aXpoR0NQUXpUYnFEMUxoMldnMmc2ZjlPTEk4bmFWUVNpVDdRMFlfVUhnS0c1SjJiYmRZLVFTNmo1aWxUNnhfRzNvdw?oc=5",
+     "published": "2026-12-30T06:09:00.000Z"
     },
     {
-     "title": "New year, old ruse for war",
+     "title": "Thai customs holds 20 containers from the US in e-waste probe",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbmZlRHF0a3phQWdYQ3NhZV9fVVhab0pwc0JyeDhlUUp5NDRBaVF1aEJhenNTMm5XSHdJMUl5akRmbHJHdTNiV0RKY1dJcGwzbTk1blR3ZVk4N1FCaFVKYVdac00zZ1JGTGhiejIxb1hPdUpPU3R0UUdmQlh3SEdhbGhRRVJSVGdRTVdQNE5uYTQ2TUN1MkVQZkYwU3VSZnV6Q0xGUkNR?oc=5",
-     "published": "2026-12-30T00:02:40.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc002ZlRxTEhOenBaUjRNMzQxRnFCZXNuR0U5Mi05aHNPTEVMNkFRc3BZTDVjR1JRajVSMzBCLXJZT3YtTEN2b19jQWY5RXlUdnQtZ2xDTE5pMnFfX0U4c1FsdjhZZUFWOGRWaVFxZFRueFZkclE5RDR1aTR5RmNmSWIyb1JPRVVRdkhyeG83TU1UWElGSXM5R2RRSE8taEJNdHFIT2hLY2dmemVIZzNoRWp2MG5tZmNXTkliR2gwTUUzZw?oc=5",
+     "published": "2026-12-30T06:08:00.000Z"
     },
     {
-     "title": "QuickCheck: Can eating half-boiled eggs give you food poisoning?",
+     "title": "Badminton: Malaysia names young shuttlers for Asian meet",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT2hyUXdLTU9aNmM4RkJxLWpId3dKVHVvQ0FRdEU1dnlXVHFENTFUNC1zNmtMOU5seEkyZWFpRmg3czRYNG5oMWcxUWFIcEhJSXN1YVl1bnF2QlN4bkZaQm9rN1psRnE1SHpJZHpOcFBfSWVlQ0lzVWlCYXhiZzZtelpwN0tIN1FyY2VYOGhmb3V0QzRsLUxkNjZEejFIS1hlbVVKNS1jUjRnNWxmb1hIQmRUb2toa2R0?oc=5",
-     "published": "2026-12-30T00:00:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ0w1NXdqM2VWVHdNLVV0VmRxRHBBdlJidmFYc3AtUGN2M0xtNThTTkpzbkNwLWJ5cWVnUWpZM0MwdXVQOFUyNGxEaVBheExIRTNhX2tiNlNEbDJsYzJ5cGFqaEFrTzlQYUgwaHVPQVNqTjlxTlNKZ2FDLVhvSzg2SU1FN0ZQS2xaaExOZUtic2RNTUQzX0pkWWxvdkNlVzBS?oc=5",
+     "published": "2026-12-30T06:05:00.000Z"
     }
    ]
   }
