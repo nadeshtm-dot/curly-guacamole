@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-30T15:56:16.605Z",
+ "updated": "2026-12-30T21:56:32.006Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Questions Congress should ask about the Cuba strike",
-     "brief": "For the fourth time in Trump’s second term, Americans woke to news of a surprise US military strike overseas.",
-     "link": "https://www.cnn.com/2026/12/30/politics/questions-congress-should-ask-on-cuba",
-     "published": "2026-12-30T15:56:16.861Z"
+     "title": "New Mexico commission says Epstein used ‘powerful connections’ to get away with abuse at Zorro Ranch",
+     "brief": "A commission that investigated the mysterious New Mexico ranch that Jeffrey Epstein owned released a report Wednesday detailing the late sex offender’s horrific abuse of women there and criticized federal…",
+     "link": "https://www.cnn.com/2026/12/30/politics/epstein-new-mexico-truth-commission-report",
+     "published": "2026-12-30T21:56:32.178Z"
     },
     {
      "title": "Russia and Ukraine trade deadly strikes ahead of New Year ceasefire",
-     "brief": "Russia and Ukraine have traded deadly strikes in the hours before a US-brokered 48-hour ceasefire is due to take effect to mark the new year.",
+     "brief": "Russia and Ukraine have traded deadly strikes in the hours before a US-brokered two-day ceasefire went into effect to mark the new year.",
      "link": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk",
-     "published": "2026-12-30T15:55:16.961Z"
+     "published": "2026-12-30T21:55:32.225Z"
     },
     {
-     "title": "Israel’s new prime minister is living in a hotel because Netanyahu won’t vacate the official residence",
-     "brief": "About three weeks after taking office, Israel’s new prime minister has yet to move into his official residence in Jerusalem.",
+     "title": "DOJ investigating former attorney at US firm for possible Chinese intelligence ties",
+     "brief": "The Justice Department is investigating a former attorney of a prominent US law firm for allegedly helping to coordinate so-called honeypot operations focused on US government officials and prominent figures.",
+     "link": "https://www.cnn.com/2026/12/30/politics/justice-department-wilmerhale-chinese-intelligence-ties",
+     "published": "2026-12-30T21:54:32.229Z"
+    },
+    {
+     "title": "Israel’s new PM is living in a hotel because Netanyahu won’t leave the apartment serving as the premier’s residence: sources",
+     "brief": "About three weeks after taking office, Israel’s new prime minister Gadi Eisenkot has yet to move into the Jerusalem apartment serving as the prime minister’s official residence.",
      "link": "https://www.cnn.com/2026/12/30/middleeast/netanyahu-israel-prime-minister-residence-intl",
-     "published": "2026-12-30T15:54:16.932Z"
+     "published": "2026-12-30T21:53:32.223Z"
     },
     {
-     "title": "A smoke grenade in peanut butter. 5 relic cannonballs. Freddy Krueger-like claws. Here are TSA’s top finds in 2026",
-     "brief": "If you were planning to bring your pet snakes on a plane, think again.",
-     "link": "https://www.cnn.com/2026/12/30/travel/tsa-top-finds-2026",
-     "published": "2026-12-30T15:53:16.969Z"
+     "title": "New York City adds tightened security for Times Square ball drop amid evolving threats",
+     "brief": "As millions prepare to celebrate New Year’s Eve in the nation’s largest city, law enforcement is deploying multiple layers of protection and locking down a hardened perimeter amid a threat environment that has…",
+     "link": "https://www.cnn.com/2026/12/30/us/new-years-eve-ball-drop-times-square-security",
+     "published": "2026-12-30T21:52:32.211Z"
     },
     {
-     "title": "What to watch from the College Football Playoff quarterfinals",
-     "brief": "The College Football Playoff’s quarterfinal round is all jumbled this year: It starts on Wednesday and ends two days later in a night game at the Rose Bowl.",
-     "link": "https://www.cnn.com/2026/12/30/sport/college-football-playoff-quarterfinals",
-     "published": "2026-12-30T15:52:16.943Z"
+     "title": "Questions Congress should ask about the Cuba strike",
+     "brief": "For the fourth time in Trump’s second term, Americans woke to news of a surprise US military strike overseas.",
+     "link": "https://www.cnn.com/2026/12/30/politics/questions-congress-should-ask-on-cuba",
+     "published": "2026-12-30T21:51:32.200Z"
     },
     {
-     "title": "Man shot by an ICE officer in San Antonio recently suffered a stroke, his attorney says",
-     "brief": "A Honduran man who was shot in San Antonio by a US Immigration and Customs Enforcement officer suffered a stroke in the hospital last week while still recovering from his injuries, his attorney said Tuesday.",
-     "link": "https://www.cnn.com/2026/12/30/us/san-antonio-ice-shooting-stroke",
-     "published": "2026-12-30T15:51:16.973Z"
+     "title": "Judge in Lindsay Clancy’s retrial says he won’t ban pink or sequester the jury",
+     "brief": "The judge overseeing Lindsay Clancy’s retrial for the killings of her three children said in a pre-trial hearing Wednesday he won’t sequester the jury or ban supporters from wearing pink in the courtroom.",
+     "link": "https://www.cnn.com/2026/12/30/us/lindsay-clancy-trial-pink-sequester",
+     "published": "2026-12-30T21:50:32.217Z"
     },
     {
      "title": "‘It’s been a whirlwind’: Thousands of Americans feared stranded in Cuba after US strikes",
      "brief": "Thousands of US citizens are thought to have been stranded in Cuba after flights to and from Havana were canceled in the wake of Washington’s strikes on the island.",
      "link": "https://www.cnn.com/2026/12/30/americas/americans-stranded-in-cuba-latam-hk-intl",
-     "published": "2026-12-30T15:50:16.965Z"
-    },
-    {
-     "title": "The hidden reasons Americans aren’t having fun anymore",
-     "brief": "In the college town of Newark, Delaware, you couldn’t listen to live music, dance or drink at a bar downtown.",
-     "link": "https://www.cnn.com/2026/12/30/business/zoning-fun-nightlife-entertainment",
-     "published": "2026-12-30T15:49:16.951Z"
+     "published": "2026-12-30T21:49:32.227Z"
     }
    ]
   },
@@ -59,6 +59,42 @@
    "name": "The Star",
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
+    {
+     "title": "Slovenia's average annual inflation rises to 3.1 pct in 2026",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3BGS1dxc0RVWW1UVTZvU3ZpTnZYMFpQeUJGV0dOY1Rfdk9DaTdfZHFXLXFvZXVZUzhnTFdRbEp1LXh4RVVmMHBhWExoa19xZVMzc3YxaWwzMXFQVVJkM1AyWTBucHZZbWhBYTl6SkJ2NFhEZ0piS2gzWm9KYWV5WnZjV3VhNWZaZmxQZENvcmdiUWY4RnU0enNnd3VVb2JQaGJ1TkQ1aEtfa1g5Q1dR?oc=5",
+     "published": "2026-12-30T18:09:00.000Z"
+    },
+    {
+     "title": "Paraguay urges immediate evacuation of residents as river nears red-alert level",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTjFUOF9oSE8wVGdIdzZ6dzA5Y3VJYkJlQWJ4UGhDNmVJc0JBMVFXNVlIR0pVcTJWWmQ3N25WVmxMbklfS1VyOGRTRXkxc1NxZlM0VHJUVVo2R194SWVET2E0NUU3c2lGMjNfQjlMNUNVVXZBdFA5VGVJN3lOZGxrTW9sVGQzNWozRk1zSFdDSXByV2l1dFBMX3dRV1JUcDdtcW4zLWt3N0x5RnZDWjJ0dHhva01JWE44TnFuRFVTVXBzNXY3T1pr?oc=5",
+     "published": "2026-12-30T17:48:00.000Z"
+    },
+    {
+     "title": "Football: Soccer-Former Senegal player Omar Daf takes over as Congo coach",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVjdMR1JxZ3BHR29PYkRDN2UzdzNrWDQtLUg4eWhqWTc5REVJT0hvcFUtR3p6QnVPQWpZeU9MbWdkd0xyRUxzZFpxbVozM0pNN0RxVGxkQWpVMk1vYUROcm9xNU1rWGRQSy1jci1UOWMzUi1xQ0phNEo4QnlNS29VVGRLSGFCcktROU5RekxiUWNoaFh0cVd1ZXJpejF5SnhKYUhSOU52WXhhRDFlaGJ1d1JMWk9JXzA?oc=5",
+     "published": "2026-12-30T16:34:00.000Z"
+    },
+    {
+     "title": "Mozambique condemns terrorist attacks in northern provinces",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdUFYc19qd0dNek9FWXlOS3F6TkdBbXpPWnRVNGwzTmdpalQ4dXdGZ2hYR1FVTkhqZ3otY3BpaW94b2lWMGhwYUk5aWZKZkZweXRmaXpEMlpLdk5LTE1yc3Nub0Vzc0RRQWVUSWtpdF9vbzgzeEdKMEpvakVxSzB1NzBGZHdiRk03SWc4VVUzeWRfbUZvYjRkLXJEOXNyZjR5WnlsMExuNmZLMmpO?oc=5",
+     "published": "2026-12-30T16:22:00.000Z"
+    },
+    {
+     "title": "Zahid’s daughter says trust matters more than Cabinet post",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLXZkNE1PVmJjdHQtWV9KTUhYaENPVXpQU2w1WkpBbWVVejBUcWhzMDVKM0pBeWVHY01fUS00OFc5SW9wMi1CTHQwTE1IbHlmdlJSYjF0TmJxbnlwbW55MTBVTTVTc1NMUlNQTTFGUjZGTHlRZzB6ekNvdm5uTG5MQlp0T3pXdmVRd3JxNXczN2JNNVJ3Y2U3TWxXMnRzUUZhQ3dJNFdSUXBLemc?oc=5",
+     "published": "2026-12-30T15:41:00.000Z"
+    },
+    {
+     "title": "Trump says he speaks to Putin about prisoner swap as Russia pounds Ukraine",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTV9fSDNISkRKbTVvOGNXQXdabTI0WURtZGJDamhIMTlyb0pHZTg2SU5UbkNfNkF0bUh6Q08zMWR3WjFzdmxsYUFOZmIyTzBwUVdKcnp2QkZnQnV0bW4zSWwwSmRoZlRQREN3Y1FQR3NXcG5KblVwYUNCNU9PRW9mYU9faFNLenZvZ3hfeVhTbzZORGpoUFBfcW9uSEVvdklsMkZDYWV3V0dXR2N5NzJjcFlvZjZYaXZhZElXSGllTTU?oc=5",
+     "published": "2026-12-30T14:26:00.000Z"
+    },
     {
      "title": "Latest",
      "brief": "",
@@ -70,42 +106,6 @@
      "brief": "",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeWRzZno3NXpHTU1RNXpWYUJqQkdlWXB3NEFPdVhIS21aUUlORXg1SU5FVnZPNkMwRUlaeWNHc0ZsUW53YmprYTFNMktzVGowaWloLU9Ba3h4NnJXWUxhNGp2Q3V0TU10N1pqZk03Ul9yYk9xZmhXdTBkWi1XSHNfaU5FREJHQk84eFc4VWdQMmpkUGtZRnRkeUFSR3BrQ09wWUpxNTNvNXEyZkhLVWpGRms5VDZaRlJfRV9TTGNONA?oc=5",
      "published": "2026-12-30T12:58:00.000Z"
-    },
-    {
-     "title": "Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUWRkMU5NYlNCYnR3emRYZFMtbTluT1poYkV3ZkJyRXV0M0VBS3lzQnMtdC1maUota09VRC1EZFh4dTlCaVRxeXZZaFpkWkRXWldNMExVdHVDQzdMZ0F4MFRPeTBjaGo2c0ozRVkxRm44X01oeHVDelF0NC0wN0Iyd1JHd1d2MllWTnBYeWV2bnJuNEdMQTlBM1dFWWFROTd3c2VpVmM2ZmxIVnNYeVA5enJHbGxzQXA5aUoyMDdOVDNuQQ?oc=5",
-     "published": "2026-12-30T09:59:00.000Z"
-    },
-    {
-     "title": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaVBfbUxpdmhqTlFDd3YxcG8tQkVScFdaLUFnbFIxVXV3eEx1YXN6U2VqVmJqUjh4X1BoaW5md085Wm1SSGsyLWlrdk52SUVPY2hXdnFrRkNIX3Uybko0T0VwVnlHajBIYy1ka2NiOVRQU216N2JvYWotbWd5V25XRG11UVVTMDlCUXJQUDVYM2RQbk9sekRzZmNtbnp6TTI3aURtd3hYLWVVdU0?oc=5",
-     "published": "2026-12-30T09:12:00.000Z"
-    },
-    {
-     "title": "SAPP calls for Sabah heavy vehicle audit after seven killed in four December crashes",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcXVrZ1JyT0xNaUVBNi1ESmFpWWlCNktCM3JvN0Fhd2tCQjAwWHNtdnMzRnY2WDA0Smw4bXVxRjk5M0dMRlFGN2U0UERtcHRVUU9kUnhuSUY2cjVFLW1DaTA4anJwb3BHeEVNSFE4WnpoTTdMU05BekR5Vm1hemVZTm5reE00N3dRUHB2SWhUMi1ibkFzSEloUEp6X1paMHVnZnRsZG9yd1hOSWFrMlg4OWRvNHRscUEtUzUtdnROeHRKZGtBbDJKck1Bc3lPNWs?oc=5",
-     "published": "2026-12-30T07:24:00.000Z"
-    },
-    {
-     "title": "QuickCheck: Did a viral road-rage brawl break out in Kempas, Johor Baru?",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY3V4bGJOejIwcXY0akw4UEFxLTFlSVBtdzVtMXBZaG41ZWp4TGRSWE44VzZmM1FjaTZJTnpOQ1I2UWFRLU44eFk0NmtzQU1MQjEweHdpZ0NrVHpuSnZTcVI2dVNpR1pBbW4zQ3ZVNnJlQ3Y0LURBM0VNVFBoSEV1aXpoR0NQUXpUYnFEMUxoMldnMmc2ZjlPTEk4bmFWUVNpVDdRMFlfVUhnS0c1SjJiYmRZLVFTNmo1aWxUNnhfRzNvdw?oc=5",
-     "published": "2026-12-30T06:09:00.000Z"
-    },
-    {
-     "title": "Thai customs holds 20 containers from the US in e-waste probe",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc002ZlRxTEhOenBaUjRNMzQxRnFCZXNuR0U5Mi05aHNPTEVMNkFRc3BZTDVjR1JRajVSMzBCLXJZT3YtTEN2b19jQWY5RXlUdnQtZ2xDTE5pMnFfX0U4c1FsdjhZZUFWOGRWaVFxZFRueFZkclE5RDR1aTR5RmNmSWIyb1JPRVVRdkhyeG83TU1UWElGSXM5R2RRSE8taEJNdHFIT2hLY2dmemVIZzNoRWp2MG5tZmNXTkliR2gwTUUzZw?oc=5",
-     "published": "2026-12-30T06:08:00.000Z"
-    },
-    {
-     "title": "Badminton: Malaysia names young shuttlers for Asian meet",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ0w1NXdqM2VWVHdNLVV0VmRxRHBBdlJidmFYc3AtUGN2M0xtNThTTkpzbkNwLWJ5cWVnUWpZM0MwdXVQOFUyNGxEaVBheExIRTNhX2tiNlNEbDJsYzJ5cGFqaEFrTzlQYUgwaHVPQVNqTjlxTlNKZ2FDLVhvSzg2SU1FN0ZQS2xaaExOZUtic2RNTUQzX0pkWWxvdkNlVzBS?oc=5",
-     "published": "2026-12-30T06:05:00.000Z"
     }
    ]
   }
