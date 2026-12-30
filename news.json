@@ -1,56 +1,56 @@
 {
- "updated": "2026-12-29T18:40:52.234Z",
+ "updated": "2026-12-30T00:19:08.068Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "He was cleared of rape hours before a crash killed him. The actual suspect, officials say, died with him",
-     "brief": "The week of Christmas had arrived, but the visitors to the Brooklyn home of Jordy Lopez and his family on December 21 were not there to give.",
-     "link": "https://www.cnn.com/2026/12/29/us/new-york-wrongly-arrested-fatal-car-crash",
-     "published": "2026-12-29T18:39:52.385Z"
+     "title": "As Rubio takes a starring role on Cuba strikes, Vance is conspicuously absent",
+     "brief": "When President Donald Trump took to a Mar-a-Lago podium Monday morning to lay out his case for US military strikes on Cuba, he was flanked by Secretary of State Marco Rubio, a key architect of the administration’s…",
+     "link": "https://www.cnn.com/2026/12/29/politics/vance-rubio-cuba-trump",
+     "published": "2026-12-29T12:00:00.000Z"
     },
     {
      "title": "Nonstop storms threaten California with flooding, 11 feet of snow, as El Niño winter kicks into overdrive",
-     "brief": "A series of powerful atmospheric river-fueled storms are about to hit California, delivering multiple months’ worth of flooding rain and several feet of blinding snow into the new year.",
+     "brief": "A powerful atmospheric river-fueled storm is hitting California, the latest in a relentless series that will wring out months’ worth of flooding rain and feet of blinding snow by the start of the new year.",
      "link": "https://www.cnn.com/2026/12/29/weather/west-coast-storms-el-nino",
-     "published": "2026-12-29T18:38:52.390Z"
+     "published": "2026-12-29T12:00:00.000Z"
     },
     {
-     "title": "Meet Max, the new Chow Chow puppy gifted to Pope Leo",
-     "brief": "He was chosen for his distinctive, white-like mane and given a name that reflects that of his master: Pope Leo XIV.",
-     "link": "https://www.cnn.com/2026/12/29/europe/pope-leo-dog-max-intl",
-     "published": "2026-12-29T18:37:52.424Z"
+     "title": "Elizabeth Holmes’ new court fight rests on ‘repackaged’ failed arguments, prosecutor says",
+     "brief": "Theranos founder Elizabeth Holmes’ attempt to vacate her fraud conviction over allegations that prosecutors suppressed evidence about the accuracy of her blood-testing machines is untimely and should not move…",
+     "link": "https://www.cnn.com/2026/12/29/us/elizabeth-holmes-theranos-hearing",
+     "published": "2026-12-29T12:00:00.000Z"
     },
     {
-     "title": "Putin insists cruise missile that crossed into Finland malfunctioned; analysts are less sure",
-     "brief": "The Russian cruise missile that entered Finland’s airspace last week had strayed off course, according to President Vladimir Putin.",
-     "link": "https://www.cnn.com/2026/12/29/europe/putin-finland-missile-response-intl",
-     "published": "2026-12-29T18:36:52.394Z"
+     "title": "Judge rules Trump Media’s $100,000 early access plan for president’s posts is likely unconstitutional",
+     "brief": "A federal judge said Tuesday that a $100,000-per-month subscription plan Trump Media offers users for early access to posts from President Donald Trump is likely unconstitutional.",
+     "link": "https://www.cnn.com/2026/12/29/politics/trump-truth-social-likely-unconstitutional",
+     "published": "2026-12-29T12:00:00.000Z"
     },
     {
-     "title": "Customers hate using SpeedX and UniUni. Small businesses say they have no choice",
-     "brief": "When Suzanne Shade first began selling manicure sets in 2020, she was able to ship across the country for $3.50 through the United States Postal Service.",
-     "link": "https://www.cnn.com/2026/12/29/business/speedx-uniuni-small-businesses-shipping",
-     "published": "2026-12-29T18:35:52.382Z"
+     "title": "Federal agent still sought 2 weeks after being charged in Alex Pretti’s killing",
+     "brief": "Two weeks have passed since Minnesota authorities issued a nationwide warrant for the arrest of a federal immigration agent in connection with the death of Alex Pretti, who was shot and killed while protesting an…",
+     "link": "https://www.cnn.com/2026/12/29/us/jesus-ochoa-warrant-pretti",
+     "published": "2026-12-29T12:00:00.000Z"
     },
     {
-     "title": "The future of data centers is tiny",
-     "brief": "The battle for AI supremacy has rewarded the biggest, fastest and the strongest.",
-     "link": "https://www.cnn.com/2026/12/29/business/data-center-efficiency",
-     "published": "2026-12-29T18:34:52.374Z"
+     "title": "Blockbuster NBA trade involves Anthony Davis and Draymond Green, according to reports",
+     "brief": "Stephen Curry has a new star teammate.",
+     "link": "https://www.cnn.com/2026/12/29/sport/nba-trade-anthony-davis-draymond-green",
+     "published": "2026-12-29T12:00:00.000Z"
     },
     {
-     "title": "Should you get dental insurance? A dentist explains why coverage may not save you from a hefty bill",
-     "brief": "Suppose you go to your dentist to replace a tooth you knocked out in a bike accident last year.",
-     "link": "https://www.cnn.com/2026/12/29/health/dental-insurance-missing-tooth-clause",
-     "published": "2026-12-29T18:33:52.371Z"
+     "title": "He was cleared of rape hours before a crash killed him. The actual suspect, officials say, died with him",
+     "brief": "The week of Christmas had arrived, but the visitors to the Brooklyn home of Jordy Lopez and his family on December 21 were not there to give.",
+     "link": "https://www.cnn.com/2026/12/29/us/new-york-wrongly-arrested-fatal-car-crash",
+     "published": "2026-12-29T12:00:00.000Z"
     },
     {
-     "title": "What we know about the US strikes on Cuba",
-     "brief": "A tense, watchful mood settled over Havana on Tuesday as questions swirled over the Trump administration’s next steps in Cuba after it struck the island early Monday morning.",
-     "link": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
+     "title": "Who runs Cuba? Inside the island’s power structure",
+     "brief": "President Donald Trump said the US launched a “precision strike” against Cuba in the early hours of Monday.",
+     "link": "https://www.cnn.com/2026/12/28/americas/who-runs-cuba-leadership-latam-intl",
      "published": "2026-12-28T12:00:00.000Z"
     }
    ]
@@ -60,52 +60,52 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "34 killed, 16 missing in terrorist attack in northern Mozambique",
+     "title": "RM10,000 limit applies per transaction, not daily limit - banking associations",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNlljZWh0QUtpOUVROGJJMVJoUnZudThfR3NmcnhwUFRsb1VLX25qSklpM0NlSjlZRVdacjBzR180Rm55cDdKTGdiWDMwU29XbnBPMkpEaVFWaFgzOTRtUVhhTkV3QzZOT0pKUU1mSWpYTUZNMExvWnVTcXRRYVFFNUtLMUhxSWEwVzF3c1AxRlNjRXQ3RDBOMW1JT1FkdEthYmJFY3VMbEhfVkdEel81RE9R?oc=5",
-     "published": "2026-12-29T17:17:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONmIyeUkxMXo4VHJHZzkwNHdqbGNCakZQbVZCWTRrVGxMSDVpampaeUlLcHdqOU9sbjRmZ3lTc1ZNdXU4cVRjNXhJUUw0LTluRFpWNmxZRXRhMnlrV0xHd1EtVlhiNXlTWE15N19nQmI1N2RiS29UTlR5a3VxdF9yUm1YeGI4NE9RZmNjamdyRXRpWHZqZDJmb2ZCNm1vRjhMRG5DdVVPb2dPN2R5SEM4TU9YLVZIeVBka0tUMEZYUl9OaWc1SXNLM1dONmRKeTFXRWVZ?oc=5",
+     "published": "2026-12-29T23:42:00.000Z"
+    },
+    {
+     "title": "Chip boom sends domestic exports soaring 78%",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLVpvMTRGeFQ1eGtvbnJEUjR2RlVoUktEdFRtR01yUXpyUzhNb3RiTEt5dmY4dDZiY29Rdnc1MW9JU0NLbXJ2Snl6djZZbmRlT2REbzlWT3F3RlhsNXhUM054amU0YkJNQ25YNG1fc25FM2xUOF9LRFNIWEJmbjhFejRmUEpTV2IwUkh6RmRsUk5xeTRPbjFiTGQzSFhnVGgxUUNvQ2QyMA?oc=5",
+     "published": "2026-12-29T23:07:22.000Z"
+    },
+    {
+     "title": "Other Sports: Dry runs planned for SEA Games venues",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOemZkMXA1R09VLWxWdnIzRk5SS19YZWZrRWt4LUNqRFpmcmZ6Ny1NaU9QVk5RckZVUFRsSkQ2OE5MbnZIQUEtb21tdW1nOFdtdHRkcTktWng3TnpuLWU3ZXM2Rngzbm9RLXIzZE9zMEZJN21nRmY2MGlxRV9LYkVLcDFZVmk1bE1YSEVTWmtreFhKdw?oc=5",
+     "published": "2026-12-29T23:04:39.000Z"
+    },
+    {
+     "title": "Latest",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN2FsNncyc2tMcTNQckkweFdmaEJJVUg5YS1NbmNiTEp6MEs3di0zLXRGWWpCM1FaUExDZ042a21DekFwQVhuMUdzMUtpX1FrRlB0ZGRBOVZfeENiVXJtVFVxbXVNRk56U1RkcXVaX0ttUVU1Nm5QLXlSakZxR1owVE5LTWdPOHpPX0E?oc=5",
+     "published": "2026-12-29T23:02:14.000Z"
+    },
+    {
+     "title": "U.S. stocks close lower",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WdWJvdExvMEl6XzJNTnZvM0JONzdlMmpvWHNlOXZCQjdyUEtzNmlCVmpxQ2NtTWRGN2V1Um8zUHRsTzBmZDhjUUwzYl92SjlxZW16QWR3eDZGdlBhdExVWThHNjIwSlA2TzN4dXBkMkhtRFFZR1dwUGxB?oc=5",
+     "published": "2026-12-29T21:09:00.000Z"
+    },
+    {
+     "title": "Crude futures settle lower",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVWI4TnJQczRpSlZBUHp1UTNHZldWR2dmb0cxTjk2V2MyWmp0OEhCRC14alRfMWRWT3ZSN2VGZldPRkFfenhLYTRwaGlPbGd2S3dsQWxPR2VleEVuUkw5b0RGRTdrcGZzRmhiNzJFUzZ6QzRfUW5scmJZMFUxSWJkag?oc=5",
+     "published": "2026-12-29T20:13:00.000Z"
+    },
+    {
+     "title": "U.S. dollar ticks up",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uSWg4VDlnWklRNTctTDV6TmdNd2RnUDI1THRkT3JKQm1HVlI1MnN1YkVJY1NHRkFPU3NMMHZGOElCdTFlMkVwNDFDczkwSDNTWFlBa1pXNkx3aEVfdE1rdGphc0hIQjU4cks0anJUMGx4Q0ZyaEE?oc=5",
+     "published": "2026-12-29T20:01:00.000Z"
     },
     {
      "title": "Action for AIDS Singapore warns of data breach; Test results, sexual history offered for sale online",
      "brief": "",
      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRzBrSjZnSVN5Z0FTTEt0Vm5jMWpZQ0tIN3dFVDBOOWpteHUwQ1B5emVCZVkyQTlOWi1YRGhwX2VtMkJRX1pmQ2RqQlVBSVNyV1gyLUFzLWJRY0FrRkdUR0ROUjVRVl9ZNmFlT0wzM2pUdGplcTRoZ3VWNFk2a1lTVkgyd21MMHE4Y0NGanl2bm1RTGJkQmVWYmRhQ2c3amQyYjV5a1pXRVFqRGVybEhORWJqU0J4WnRxVWFHLUNPUVY3NDYxcTBUWjh2TXYyV1Z1bl9iMzhPOHhFTnhaTWdSU1h2Z200ZGpJbTBtV3VaOVNCMEU?oc=5",
      "published": "2026-12-29T13:33:00.000Z"
-    },
-    {
-     "title": "Holy Chow! Pope Leo welcomes new puppy Max into his household",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS0xpcHg3czJPR1VQWVNoZy1RT1kyYjFxR1dfZER5eXZQTWxzdzRONDctRXRBSnFPWWFKUU1qYWpwZ1JrQURoOVAxVzdhQ0s2Y2RvOU8yUDJLc0IzRUdTOXN5NUJ4NUlIdXB4bFBwNUU0Ql9pM0NoX2pzbkpXVjhYVWs2UGgwYzFVY21VMDJKbFdUaXRrdDhXWHE1TGVRcFJmbFk0WXlhUm4yRkNRcHc?oc=5",
-     "published": "2026-12-29T12:19:00.000Z"
-    },
-    {
-     "title": "Sleek kitchen countertops pose a silent danger for workers",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV2FXRkZYaEEyQ2dsbEZMQ01MU0NrOTU4SWtJNndjUXQzRGdHUndiNE44X3BqbWlZYm1MZDZjVzlzWWRuX2hkcF9zd1VaNHFUX0E1RDNpVEhyeFlNMTRyUlkzYV9GV3AtaUhqVE5ZRjF2d2dES0F3aVpXd3djMnhpSERFSEx2MnY3QmNua2pkcW9zMUJNOVhXQXVRVVZVR2VTcnVvNzR3d2tQRVFvYmw3WEo5cw?oc=5",
-     "published": "2026-12-29T12:00:00.000Z"
-    },
-    {
-     "title": "Singapore Pools becomes latest victim of data breach; almost 500,000 customers’ data compromised",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOU2lQeUt0MmItNzFWNDFzakswU1E1eDdiNTMtM01CcW8zOWYyR2s2R3NIQUozeWtaaUpjU1FSZzV1QTc3eUhDTmdhQzlzUUlPY1RmaVh0Qy10TUdBZXRqT2FOQm5DRG1takY2aE1DZm5zUE5LRUI5YXUxMHNIb3NNZ3hodXJ4SEpNTXJocWl3RHBDUURKb2NHUDBsZG92bHFYQzdESDRqUTVMaTNzcG04MjBxRWQ3ck82MWI1blBsQnhtc3VJcHBhLTVaNXpHTDlPZWprUk05cVNNelA5N00ybGpycTR5Q3ljbGpNRA?oc=5",
-     "published": "2026-12-29T11:47:00.000Z"
-    },
-    {
-     "title": "Latest",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdHVkN05oLVNkOFRfeGZZaVFpM1JqSXl1MEpMU1VpRWV2dTFxS3hPTHJTdVZyX1QwSUt3XzJGbTc1cjl0bEhtM2hxMzAyMmZLdTF4dkRaMVBDRzM1R3BZR1hiZm5hTTVKNzhiSFNwQ0dkQWNOVTItb3AzTXU4OTdLbmtKOXlvdGc?oc=5",
-     "published": "2026-12-29T11:30:13.000Z"
-    },
-    {
-     "title": "US expands Tesla door handle probe to 3.7 million vehicles",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaG1oZGJiUzQ0ZXdFX1VtajQxMF9qQVJ1TWtpM3hvZFhjcHhoSEtfYWJDMVFBQUZVTURxWVp2Y2RBblVZelZnNjI5Q2Q5WWpEWDlKTDRFaWVudUlZa2o5MUpVM3lxSEVCWnBfXzM5MlYyRTNWbUViLXl5a1VaQW1KampKOXFMTDJGMEE2UFFkWEwyOHh5QjNwc1M4NXEzdFJSWkVVZGZRdU8tOV9Qandv?oc=5",
-     "published": "2026-12-29T09:54:00.000Z"
-    },
-    {
-     "title": "Gold investment scam: Five more individuals arrested",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbzNDLURBZVI2UVlqSl9KQTRyWXpncWlSa3huU2lhbV9vUlhUdXQ1Yjk4VFNJTzhQMVhVVXBWM1Z1blRjUnBMZWpCbWFtTEY5UDhmYUl5Wmk1cDh3aUU4VU1iOTg4c19SNFZCdGFfRUtYSUNnUzRZZmxuVXF0MG5RdF84ZEYyY3ZSRkZ6QURWbHRyU3lrVkg5dEcyWnU1TlRsb1Aw?oc=5",
-     "published": "2026-12-29T07:02:00.000Z"
     }
    ]
   }
