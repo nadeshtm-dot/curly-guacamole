@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-30T21:56:32.006Z",
+ "updated": "2026-12-31T02:21:54.819Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "New Mexico commission says Epstein used ‘powerful connections’ to get away with abuse at Zorro Ranch",
-     "brief": "A commission that investigated the mysterious New Mexico ranch that Jeffrey Epstein owned released a report Wednesday detailing the late sex offender’s horrific abuse of women there and criticized federal…",
-     "link": "https://www.cnn.com/2026/12/30/politics/epstein-new-mexico-truth-commission-report",
-     "published": "2026-12-30T21:56:32.178Z"
-    },
-    {
-     "title": "Russia and Ukraine trade deadly strikes ahead of New Year ceasefire",
-     "brief": "Russia and Ukraine have traded deadly strikes in the hours before a US-brokered two-day ceasefire went into effect to mark the new year.",
-     "link": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk",
-     "published": "2026-12-30T21:55:32.225Z"
-    },
-    {
      "title": "DOJ investigating former attorney at US firm for possible Chinese intelligence ties",
      "brief": "The Justice Department is investigating a former attorney of a prominent US law firm for allegedly helping to coordinate so-called honeypot operations focused on US government officials and prominent figures.",
      "link": "https://www.cnn.com/2026/12/30/politics/justice-department-wilmerhale-chinese-intelligence-ties",
-     "published": "2026-12-30T21:54:32.229Z"
+     "published": "2026-12-30T12:00:00.000Z"
+    },
+    {
+     "title": "Fresh off Cuba attack, Trump convenes Cabinet officials as he seriously mulls new Iran strikes",
+     "brief": "President Donald Trump convened a meeting with top Cabinet and national security officials on Wednesday to discuss the path forward in Iran, two administration officials told CNN, as he seriously considers new…",
+     "link": "https://www.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump",
+     "published": "2026-12-30T12:00:00.000Z"
+    },
+    {
+     "title": "New Mexico commission says Epstein used ‘powerful connections’ to get away with abuse at Zorro Ranch",
+     "brief": "A commission that investigated the mysterious New Mexico ranch that Jeffrey Epstein owned released a report Wednesday detailing the late sex offender’s horrific abuse of women there and criticized federal…",
+     "link": "https://www.cnn.com/2026/12/30/politics/epstein-new-mexico-truth-commission-report",
+     "published": "2026-12-30T12:00:00.000Z"
+    },
+    {
+     "title": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes",
+     "brief": "A recent CIA assessment found that Cuba’s homemade drones could not reach the continental US and that some within the Cuban government were wary of trying to develop long-range drone capability, three sources…",
+     "link": "https://www.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump",
+     "published": "2026-12-30T12:00:00.000Z"
+    },
+    {
+     "title": "AI advances could weaken internet encryption, US agencies warn",
+     "brief": "US government agencies warned on Wednesday that artificial intelligence could threaten encryption standards widely used to protect internet users, urging organizations to strengthen their cyber defenses.",
+     "link": "https://www.cnn.com/2026/12/30/tech/us-government-ai-encryption-cryptography",
+     "published": "2026-12-30T12:00:00.000Z"
+    },
+    {
+     "title": "US intel assesses Cuban regime remains deeply entrenched despite a year of Trump pressure",
+     "brief": "US intelligence agencies have assessed that the Cuban regime remains deeply entrenched and shows no signs that it is in danger of collapse, despite more than a year of increased pressure from the Trump…",
+     "link": "https://www.cnn.com/2026/12/30/politics/us-intel-cuban-govt-remains-deeply-entrenched",
+     "published": "2026-12-30T12:00:00.000Z"
+    },
+    {
+     "title": "New Year ceasefire takes effect hours after deadly Russia-Ukraine strikes",
+     "brief": "Russia and Ukraine have traded deadly strikes in the hours before a US-brokered two-day ceasefire went into effect to mark the new year.",
+     "link": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk",
+     "published": "2026-12-30T12:00:00.000Z"
     },
     {
      "title": "Israel’s new PM is living in a hotel because Netanyahu won’t leave the apartment serving as the premier’s residence: sources",
      "brief": "About three weeks after taking office, Israel’s new prime minister Gadi Eisenkot has yet to move into the Jerusalem apartment serving as the prime minister’s official residence.",
      "link": "https://www.cnn.com/2026/12/30/middleeast/netanyahu-israel-prime-minister-residence-intl",
-     "published": "2026-12-30T21:53:32.223Z"
-    },
-    {
-     "title": "New York City adds tightened security for Times Square ball drop amid evolving threats",
-     "brief": "As millions prepare to celebrate New Year’s Eve in the nation’s largest city, law enforcement is deploying multiple layers of protection and locking down a hardened perimeter amid a threat environment that has…",
-     "link": "https://www.cnn.com/2026/12/30/us/new-years-eve-ball-drop-times-square-security",
-     "published": "2026-12-30T21:52:32.211Z"
-    },
-    {
-     "title": "Questions Congress should ask about the Cuba strike",
-     "brief": "For the fourth time in Trump’s second term, Americans woke to news of a surprise US military strike overseas.",
-     "link": "https://www.cnn.com/2026/12/30/politics/questions-congress-should-ask-on-cuba",
-     "published": "2026-12-30T21:51:32.200Z"
-    },
-    {
-     "title": "Judge in Lindsay Clancy’s retrial says he won’t ban pink or sequester the jury",
-     "brief": "The judge overseeing Lindsay Clancy’s retrial for the killings of her three children said in a pre-trial hearing Wednesday he won’t sequester the jury or ban supporters from wearing pink in the courtroom.",
-     "link": "https://www.cnn.com/2026/12/30/us/lindsay-clancy-trial-pink-sequester",
-     "published": "2026-12-30T21:50:32.217Z"
-    },
-    {
-     "title": "‘It’s been a whirlwind’: Thousands of Americans feared stranded in Cuba after US strikes",
-     "brief": "Thousands of US citizens are thought to have been stranded in Cuba after flights to and from Havana were canceled in the wake of Washington’s strikes on the island.",
-     "link": "https://www.cnn.com/2026/12/30/americas/americans-stranded-in-cuba-latam-hk-intl",
-     "published": "2026-12-30T21:49:32.227Z"
+     "published": "2026-12-30T12:00:00.000Z"
     }
    ]
   },
@@ -60,52 +60,52 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "Slovenia's average annual inflation rises to 3.1 pct in 2026",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3BGS1dxc0RVWW1UVTZvU3ZpTnZYMFpQeUJGV0dOY1Rfdk9DaTdfZHFXLXFvZXVZUzhnTFdRbEp1LXh4RVVmMHBhWExoa19xZVMzc3YxaWwzMXFQVVJkM1AyWTBucHZZbWhBYTl6SkJ2NFhEZ0piS2gzWm9KYWV5WnZjV3VhNWZaZmxQZENvcmdiUWY4RnU0enNnd3VVb2JQaGJ1TkQ1aEtfa1g5Q1dR?oc=5",
-     "published": "2026-12-30T18:09:00.000Z"
-    },
-    {
-     "title": "Paraguay urges immediate evacuation of residents as river nears red-alert level",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTjFUOF9oSE8wVGdIdzZ6dzA5Y3VJYkJlQWJ4UGhDNmVJc0JBMVFXNVlIR0pVcTJWWmQ3N25WVmxMbklfS1VyOGRTRXkxc1NxZlM0VHJUVVo2R194SWVET2E0NUU3c2lGMjNfQjlMNUNVVXZBdFA5VGVJN3lOZGxrTW9sVGQzNWozRk1zSFdDSXByV2l1dFBMX3dRV1JUcDdtcW4zLWt3N0x5RnZDWjJ0dHhva01JWE44TnFuRFVTVXBzNXY3T1pr?oc=5",
-     "published": "2026-12-30T17:48:00.000Z"
-    },
-    {
-     "title": "Football: Soccer-Former Senegal player Omar Daf takes over as Congo coach",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVjdMR1JxZ3BHR29PYkRDN2UzdzNrWDQtLUg4eWhqWTc5REVJT0hvcFUtR3p6QnVPQWpZeU9MbWdkd0xyRUxzZFpxbVozM0pNN0RxVGxkQWpVMk1vYUROcm9xNU1rWGRQSy1jci1UOWMzUi1xQ0phNEo4QnlNS29VVGRLSGFCcktROU5RekxiUWNoaFh0cVd1ZXJpejF5SnhKYUhSOU52WXhhRDFlaGJ1d1JMWk9JXzA?oc=5",
-     "published": "2026-12-30T16:34:00.000Z"
-    },
-    {
-     "title": "Mozambique condemns terrorist attacks in northern provinces",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdUFYc19qd0dNek9FWXlOS3F6TkdBbXpPWnRVNGwzTmdpalQ4dXdGZ2hYR1FVTkhqZ3otY3BpaW94b2lWMGhwYUk5aWZKZkZweXRmaXpEMlpLdk5LTE1yc3Nub0Vzc0RRQWVUSWtpdF9vbzgzeEdKMEpvakVxSzB1NzBGZHdiRk03SWc4VVUzeWRfbUZvYjRkLXJEOXNyZjR5WnlsMExuNmZLMmpO?oc=5",
-     "published": "2026-12-30T16:22:00.000Z"
-    },
-    {
-     "title": "Zahid’s daughter says trust matters more than Cabinet post",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLXZkNE1PVmJjdHQtWV9KTUhYaENPVXpQU2w1WkpBbWVVejBUcWhzMDVKM0pBeWVHY01fUS00OFc5SW9wMi1CTHQwTE1IbHlmdlJSYjF0TmJxbnlwbW55MTBVTTVTc1NMUlNQTTFGUjZGTHlRZzB6ekNvdm5uTG5MQlp0T3pXdmVRd3JxNXczN2JNNVJ3Y2U3TWxXMnRzUUZhQ3dJNFdSUXBLemc?oc=5",
-     "published": "2026-12-30T15:41:00.000Z"
-    },
-    {
-     "title": "Trump says he speaks to Putin about prisoner swap as Russia pounds Ukraine",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTV9fSDNISkRKbTVvOGNXQXdabTI0WURtZGJDamhIMTlyb0pHZTg2SU5UbkNfNkF0bUh6Q08zMWR3WjFzdmxsYUFOZmIyTzBwUVdKcnp2QkZnQnV0bW4zSWwwSmRoZlRQREN3Y1FQR3NXcG5KblVwYUNCNU9PRW9mYU9faFNLenZvZ3hfeVhTbzZORGpoUFBfcW9uSEVvdklsMkZDYWV3V0dXR2N5NzJjcFlvZjZYaXZhZElXSGllTTU?oc=5",
-     "published": "2026-12-30T14:26:00.000Z"
-    },
-    {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdnU1XzJWMXliWWdSZDBGZE5vR24zekFwYXBaMkFnejBMc1FRaDVRbjFrd2FsdnA1M0dnUkROZzl6bkJaZVdSek5ZME14aG96Q0dDeVJtQXY0b0dZUUVlaTZuUWludU1mVTJUMEViRVlwTGNzX29mZGxOZGl5Q0VWOWpXaG90REk?oc=5",
-     "published": "2026-12-30T13:04:31.000Z"
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYlpIeUcxaHZXaE5HeVo0OXBrQlVmZEYxaTVkSEQ5emR3dFJrcW9oUHJqNjJZaWlKb1hBZGNWYXdFSnJKN0hfUk1MWTZieW9yRjZvWldCUFVsSGF3YlcyY0cwUjB2ZWxKZy1GLWhvNlBReTl6OUxVU3NkdVdiaDE0YmpQbw?oc=5",
+     "published": "2026-12-31T02:01:54.000Z"
     },
     {
-     "title": "Football: Soccer-Santos goalkeeper Diogenes found dead after speedboat accident",
+     "title": "Step onto the global stage",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeWRzZno3NXpHTU1RNXpWYUJqQkdlWXB3NEFPdVhIS21aUUlORXg1SU5FVnZPNkMwRUlaeWNHc0ZsUW53YmprYTFNMktzVGowaWloLU9Ba3h4NnJXWUxhNGp2Q3V0TU10N1pqZk03Ul9yYk9xZmhXdTBkWi1XSHNfaU5FREJHQk84eFc4VWdQMmpkUGtZRnRkeUFSR3BrQ09wWUpxNTNvNXEyZkhLVWpGRms5VDZaRlJfRV9TTGNONA?oc=5",
-     "published": "2026-12-30T12:58:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HX2ZGUUhDTGd3bGRERlF4WW1mb0tfbW45bWllNy02V2E4OTFOVGo3Vm9aSmh0RHpleHFyUGNMSEFqV2lVQVFJQm1BM1FMa2xiOWpaLUwyUWhuSzlPbzVES0FCcURaQS00dFpENGlMNmVIUjBTWHVTbi1peWVMT2s?oc=5",
+     "published": "2026-12-31T00:12:00.000Z"
+    },
+    {
+     "title": "Costly journey home for Sabahans, Sarawakians",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV1lPTTRoWVY4UUJzRmVsQndUNW1GYXhkQ0dDTGNpUHJQMVp2UWw4bm5iYlNlenoxUlFzMk90a05kMjBjM0JzaEtDVUFWa1R0ai1MZ2tlNnNxV2poQ1FRaGtkbmtEQ2VNOGQxdl9LMHpaTGEyWFJJMTlkNWpOMzBJTnNyQWhkSDVKeFJfYzVwc0psSHkybmNkQUp1WmxldThVYWtMalp4eEdscjhCaEtuZXVNaWt2cHBvN3VtbUlkUQ?oc=5",
+     "published": "2026-12-31T00:07:58.000Z"
+    },
+    {
+     "title": "Brazil's Lula unveils additional group of ministers for next term",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcmZJTlRWZDFyZVB4MTNqZTJDM19peU1BLURnNTllSUozejFTcllHaHIyR296NkFaU1JBS1dvSXJ2Mk9sd3BrYTBXazMxZ3dLTnc0N3h5UkpTRUdGQmtGbkhLaU9ON3NGeTNLZnhUazZaS2ZNQ3JnRElTTVJDZDlJZHYxTlNjbUJjS3lBcjVlMERsUWFCeTNaaDl6Q1hwekhPbUM0TTBEOFlqX200WUZUTXdFdl9KblE?oc=5",
+     "published": "2026-12-30T23:17:00.000Z"
+    },
+    {
+     "title": "29 migrants rescued off Libya: rescue organization",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMWFpZUNZR1BwSWo1TTVvUl9IU3NhQVVwbDEtVmg0WS03aWtnNzdvcFZieGVxRVdxLUJyWG5zZUNodVYxMlFTT2Jua0V3cmc3a1NSUlA5QjRWb3pLakkwRzAwVGpzWVBOd2xEcEp3NzItOHNVUExReEd6Rmt6eWZBUGpkaHdLVWRKLUhvQ1dHblpVQmpWX2l1TEZQV0pIdWs?oc=5",
+     "published": "2026-12-30T22:13:00.000Z"
+    },
+    {
+     "title": "U.S. stocks close lower",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3UUNTY3FUTEhLOTMyTDU4VTRvSTJVaFhtNGlmbDhwZnVhcjdPX2JxRGoxSkx3WmJBa2pWZFRWeklmOEtzWmZCVm51c3p3ZkJ3TUxnNmZ0YjR6N1hsWkhqX0FiLVVxRmw0VG5kZ05GeDNfekRhTFVnSVNB?oc=5",
+     "published": "2026-12-30T21:13:00.000Z"
+    },
+    {
+     "title": "Soccer-Spain's football federation says it suffered a cyberattack",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZkFaNEVHbU5CcnA1UVNjR3B4eXFEeHFnUDIyYzVneENyNy1kZkFqUjdnSHFNU1ZWTzB6QVhxMWRibU8wU3VMUUVqQ25wazYyOE1pX25McFlQSUdnOVRjaUdsNEN5YlRZRXdoQV9LOFdxOWVpcXhYdWNVbGhFV01XQlZHekVTN28wd2lpWTdyeThzQjQ3VXF2QXQ2bVR0Z25BbUtOWXo0WndMU3Y0OUs3Ni1GX2xOMFlRWERUNA?oc=5",
+     "published": "2026-12-30T20:15:00.000Z"
+    },
+    {
+     "title": "Crude futures settle lower",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObHlrMjFuVFNkWWJsOEFpSC1wY09CNTNGWElZSFBkYUZMRUxKOEZyM2RtT25BSUtXcWphb1RpUmkwc3d0aTJwR2Fmb0QwUEV3cDE3MEpEUkhaUzZzWC1taFlhcTNOSVFLbW9KMFdzMDZpZ0F5cWVDR0xNM0xRUWt6Tg?oc=5",
+     "published": "2026-12-30T20:12:00.000Z"
     }
    ]
   }
