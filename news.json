@@ -1,56 +1,56 @@
 {
- "updated": "2026-12-31T18:33:49.185Z",
+ "updated": "2027-01-01T00:12:09.621Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
-     "title": "Last-ditch New Year’s Eve meeting expected to OK Trump projects before Democrats take control of Congress",
-     "brief": "The chairman of a federal panel handpicked by the Trump administration to advance the president’s efforts to remake Washington acknowledged the board was seeking to push through several controversial projects before…",
+     "title": "EPA administrator picks up a second job: acting US ambassador to the UN",
+     "brief": "President Donald Trump named Environmental Protection Agency Administrator Lee Zeldin as the new acting ambassador to the United Nations, just a day before current ambassador Mike Waltz is slated to leave the role to…",
+     "link": "https://www.cnn.com/2026/12/31/politics/lee-zeldin-named-un-ambassador",
+     "published": "2026-12-31T12:00:00.000Z"
+    },
+    {
+     "title": "Commission approves Trump’s DC golf course renovation in last-ditch New Year’s Eve meeting",
+     "brief": "A federal commission handpicked by the Trump administration to advance the president’s efforts to remake Washington voted Thursday to give final approval to his plans to renovate a public DC golf course — following…",
      "link": "https://www.cnn.com/2026/12/31/politics/trump-washington-projects-capital-planning-commission",
-     "published": "2026-12-31T18:33:49.403Z"
+     "published": "2026-12-31T12:00:00.000Z"
     },
     {
-     "title": "America’s newest national park is in Georgia",
-     "brief": "One of America’s most important Indigenous landscapes just became Georgia’s first national park and the newest national park in the United States.",
-     "link": "https://www.cnn.com/2026/12/31/travel/ocmulgee-mounds-national-park-georgia",
-     "published": "2026-12-31T18:29:49.466Z"
+     "title": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price",
+     "brief": "President Donald Trump is slapping an additional 10% tariff on imports of cars and auto parts from Canada to a rate of 35%, threatening to push up costs for American drivers — whether they’re in the market for a new…",
+     "link": "https://www.cnn.com/2026/12/31/economy/trump-tariffs-catchup-lookahead",
+     "published": "2026-12-31T12:00:00.000Z"
     },
     {
-     "title": "Man shoots dead 9-year-old Roma girl in Hungary, shocking nation",
-     "brief": "A man suspected of posting racist threats on social media shot dead a 9-year-old Roma girl in a village in western Hungary, Prime Minister Peter Magyar said on Thursday, describing the attack as “incomprehensible”…",
-     "link": "https://www.cnn.com/2026/12/31/europe/hungary-man-shoots-roma-girl-intl",
-     "published": "2026-12-31T18:28:49.463Z"
+     "title": "On New Year’s Eve, Chief Justice John Roberts praises a president who held his tongue",
+     "brief": "Chief Justice John Roberts issued a pointed — if somewhat roundabout — reminder to President Donald Trump and Congress on Thursday: Even if you disagree with the Supreme Court’s decisions, we all have to work…",
+     "link": "https://www.cnn.com/2026/12/31/politics/chief-justice-john-roberts-year-end-report",
+     "published": "2026-12-31T12:00:00.000Z"
     },
     {
-     "title": "Trump signs law banning Chinese cars from US for 15 years",
-     "brief": "President Donald Trump has signed a bill that bans Chinese cars in the US for the next 15 years, formalizing longstanding efforts to shut Chinese competitors out of the American auto market.",
-     "link": "https://www.cnn.com/2026/12/31/business/trump-china-car-ban-hnk",
-     "published": "2026-12-31T18:27:49.451Z"
+     "title": "Wall Street just had its worst year since 2022. But there were plenty of market winners in 2026",
+     "brief": "The stock market just clinched its best four-year streak since the 1990s, capping off another year of gains despite a historic oil shock, turmoil in artificial intelligence and two interest rate hikes from the…",
+     "link": "https://www.cnn.com/2026/12/31/investing/us-stock-market-2026",
+     "published": "2026-12-31T12:00:00.000Z"
     },
     {
-     "title": "What I learned from the world’s healthiest people. (It’s not what you think)",
-     "brief": "Americans’ life expectancy increased from 79 to 79.3.",
-     "link": "https://www.cnn.com/2026/12/31/health/blue-zones-longevity-neighborhoods",
-     "published": "2026-12-31T18:26:49.456Z"
+     "title": "Nancy Mace overcharged Congress for housing costs, ethics panel finds",
+     "brief": "The House Ethics Committee has found that GOP Rep.",
+     "link": "https://www.cnn.com/2026/12/31/politics/nancy-mace-congress-ethics-report",
+     "published": "2026-12-31T12:00:00.000Z"
     },
     {
-     "title": "Iran threatens ‘painful’ Middle East war as Trump mulls new strikes",
-     "brief": "Iran will unleash a “painful” wider war across the Middle East if the United States launches a fresh attack on the country, a senior Iranian security source told CNN on Thursday, as President Donald Trump mulls…",
-     "link": "https://www.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump",
+     "title": "‘Feel the silence,’ Zelensky urges Ukrainians, as ceasefire with Russia largely holds",
+     "brief": "A US-brokered two-day ceasefire between Russia and Ukraine appeared to be largely holding on Thursday despite accusations of violations, as many Ukrainians faced the New Year without power following fierce Russian…",
+     "link": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk",
      "published": "2026-12-30T12:00:00.000Z"
     },
     {
      "title": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes",
      "brief": "A recent CIA assessment found that Cuba’s homemade drones could not reach the continental US and that some within the Cuban government were wary of trying to develop long-range drone capability, three sources…",
      "link": "https://www.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump",
-     "published": "2026-12-30T12:00:00.000Z"
-    },
-    {
-     "title": "Russia-Ukraine New Year ceasefire largely holding despite accusations of violations",
-     "brief": "A US-brokered two-day ceasefire between Russia and Ukraine appeared to be largely holding on Thursday despite accusations of violations, as many Ukrainians faced the New Year without power following fierce Russian…",
-     "link": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk",
      "published": "2026-12-30T12:00:00.000Z"
     }
    ]
@@ -60,22 +60,40 @@
    "feed": "https://news.google.com/rss/search?q=site:thestar.com.my+when:1d&hl=en-MY&gl=MY&ceid=MY:en",
    "items": [
     {
-     "title": "Football: Soccer-Real Madrid's Endrick to undergo foot surgery, club says",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbUgxMDBaWW53aDNkX1V0eUxwSEJqYzZESW02WUlxbEFRbm1sMUJoZ0xiUWFmc21NNmoybERaTlhUUTFmSmxQM3JPNG5OSU0wdlN6UUl1alFvMTBmSFptSHNKejNTMUEwT0djSHFrMVpoaS1vcm9PYVBMSGNLUXNlUmc1YWFjRkxjMVNZdmJhcFAzeUhqc3ZKSnRvOFdEYWQ1QVNsNWhSaDRkcHpXRmphQ1ZKbVcyZUVM?oc=5",
-     "published": "2026-12-31T18:18:00.000Z"
-    },
-    {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByN0dEVThOUE9pZkdsNlAyR29BeGRYQ244TUJCc3N1WW10S3RaOXlyd0NfYks3ZG5WTXdHRldhblpscVBTVlNYTzNHM0RiLUp3N2ZUd05tUWNrZVJOV3F5dEVJZ1h5QXM?oc=5",
-     "published": "2026-12-31T17:01:24.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLUtETU9kVjYyM2FTMmFBaXFLT1hqNm10N1Zrek42Ujl0cGVyTV9lVTVPMUJodVZWYjRqeVQ2ZmFFczJHbEd2WEQ1VUpnbVZ1Um9TLTlqVHdNZDZSX252TEYxSGl2TElZVWdDQ09yZWtaQVdaZTUtblI0WHl1dWhmbjZXNnFuQnJvNXc?oc=5",
+     "published": "2026-12-31T23:05:17.000Z"
     },
     {
-     "title": "Football: Soccer-Real Madrid goalkeeper Courtois suffers ankle injury",
+     "title": "Thailand ready to meet IP commitments under European FTA deal",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWHhsVzRaOS1WTWE2ZGlDekNxNmVVNU9hTk00bW1naUFyaFpUWDc0UDctWmVPZ09SVDJ4bzF4SXRhaDFWQUFTb3E2VUg2ZnZCRHBTSkZiZmZoZjlzdDZ2SDNJZkNkeWpTRFQzS3FUcnJwdU9YMjZOZ0JnRllUdFFMZmpGOWIweEJDQVB5eFpEMmw5ZTRpUEotWWRZRVBvUy1mektaRnBjUWZNMHFfRnoyN2dn?oc=5",
-     "published": "2026-12-31T17:00:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaVBsNDZwUk8zUUw5M2h3NUN5dGdqRW15c0lkRHlmX0t0N2hFUmhjeTBaYXBRMHM1eUdYamwwWDdDU0U4RGs4NWhFc3lwcmxHQ0Z5SHJNUHlvSlo2cGczN2t2REFqVHhveU50TDB1Nk9SOTZwSlFqVkpIOUdESVlPcjE3SG9IUzBMYnlNNzdKeENob3RtLXI4OENxRGgtWkE0YlRCMG9vN2UyZ3h6SU4xOXc4TzZjSUJRZGRWbnBncw?oc=5",
+     "published": "2026-12-31T23:03:45.000Z"
+    },
+    {
+     "title": "U.S. stocks close lower",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNcnA5QkdFd2V5SkQ0NzAyaXBqQ0JXbnZoUDlKWUxpYjJDVXM4NG1ZQVVqRHh5VWZQZXlHYktiWGk4V1ZtWFcycktYX1Y0QTBFcnQzMW1BS1NlRVU5eHkwb3ZPb013bjlQaUdoLXpIUjhGSDZtSGdZWDFn?oc=5",
+     "published": "2026-12-31T21:11:00.000Z"
+    },
+    {
+     "title": "Crude futures settle higher",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOU1RxMEtXM2tjeGgxMWRuc196MWV2NlpXX3QxaHpHVTJGVjRfLXpYSjkxWi1XdjkybTlxYS1KMHdwMUtMa3MweTE0YWl5SEJQM2xkbUhucFhfWWM1R0dVdm1aVXdTQWJ4XzU4Qnh1NlVBRklPd0ZFekRubFR3TTlWNGl3?oc=5",
+     "published": "2026-12-31T20:11:00.000Z"
+    },
+    {
+     "title": "U.S. dollar ticks up",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iNHgtcFVabHlmU2ZxZm42QXA0aWJQbjAxVEg5MUxRb2VVcWNkaUtiMWhZdGx0eDFzRDBnTEdfZmg4UEt5UFJPdHBKRTV2M0hlR0hxN09YRDAtQmtjcHBtMkRPd2JSTmxWWE5YMnZ1RjYzZlIySVE?oc=5",
+     "published": "2026-12-31T20:03:00.000Z"
+    },
+    {
+     "title": "World",
+     "brief": "",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWQ0FGamxvakxMTWdHa0M3QWVZdWM4ZjR2VlRmY3BJWE5SeHRxenRIdE5ZdFhQU2FYbWlHVU9KeGtsYW1lWjF0R3VoRHpPSUVTYURFdGw4N19zSW02YWFCOWQ4SHkyTGY3YjNLMEhRay1QU3pDNWc?oc=5",
+     "published": "2026-12-31T19:58:03.000Z"
     },
     {
      "title": "Pakistan says 45 militants, 23 soldiers killed in two separate clashes",
@@ -84,28 +102,10 @@
      "published": "2026-12-31T16:38:00.000Z"
     },
     {
-     "title": "Syria launches interest-free wheat loans, lifts farm machinery import duties",
+     "title": "Cricket-England's Tribe feared losing eyesight before surgery on Christmas Eve",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWHR1aG5FQW1teE1yNXFzRjMzRGRrNS1hODhtNkNzT0VDeGcxeFNzczhiSnAyR011OGszaGp6NEc3MTZVNFBrT0I1RlBwNVBPSmUtczdBdFVYNjhZejNMd3hxbnBRNzRmVE9wODVOT01ZM0UxV0FlUU5RM0F3TlRrcDJXLV9qWXA1SG5aZm9ickt1X1R5UGtYSktaNXl0aEdnVTdVRWVuSWwyYkpCZHNWNURKWHpBWldwTGxNV0o2cFVRUQ?oc=5",
-     "published": "2026-12-31T16:28:00.000Z"
-    },
-    {
-     "title": "Authors",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12S1dUM01aTzRfTE5ZWHFDa1kzSERHM0JfQXFCTXBlRjVSSVljYmZEZjc2Z2lFSzVic1JSUG04cjJFMW1iWUJPaUpBNXU4VDF2S1k1RjlURHA4cUxDTUgyZWZXbHFRQQ?oc=5",
-     "published": "2026-12-31T12:40:03.000Z"
-    },
-    {
-     "title": "Four Umno ministers confirmed to attend Cabinet's first meeting next week, says secretary",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeEhhdGdHNTRlSmZHeDI5MGJyWVJvRmFDb3hVY19rWDBNMk9MbTR3clRINmRkbUtnY3ljZDNzSm1rUkRxbFNGZnhEcUk4UW9tcktEMkhlYlVJR1B2dWxLZzhUaXFhcGd5eFFXVWJPTjYtekVPOHRoNmpQSVpZY2V0eU9YQTMxRHp5d0t4RDVRYTFTZ2VEM3ZEUHFJN2U1WUdLOTYyR0xwellYSjduMHQ2dVFoNVhmM1BSS1Z1MllUZEswNGJsdWRSTndZbmtqQnRidHpMbVh0NA?oc=5",
-     "published": "2026-12-31T11:39:00.000Z"
-    },
-    {
-     "title": "YTLPOWR-C2S: CW YTL POWER INTERNATIONAL BERHAD (MACQ)",
-     "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaGlXby1URnY1NVBHRXhiQ050NEgyV0VpdXU5TS1ydEY2MF9oeXFIU2ViTWV5dklveTh0d2djZDdvQTlPcy1EQkxFY1NwejAwUkdFQ2lrc0hNQTVDTFotNmJfMFh4Z19QcHBPN0VHTWQ3LW9BaHhWQU43dUhNUXZGRg?oc=5",
-     "published": "2026-12-31T11:15:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdEMxU0NPUktEZWpvb2swaEtlTUtwMVFMNklvR215M0Frd1V2c0J6T3dWYUJGMm1rUVhUZ0picmxiRzdwVmtDaUFWSGsydkdFQnhzbWtiTERLbzR6bWhZUkNiQlZGZ2pYanI5VXFuOGtmOGNUUjVQTjJjYjdPdGM4ZkJOdmozN19lRUVrV2pyWlQwRUtDRlZRMEVMME45ckdYRFE4RTJGTWtzdGdTeWpGdENFZHVPNURYX3lJTGtRSGhOQ0FoUy05dS1xM1k?oc=5",
+     "published": "2026-12-31T14:18:00.000Z"
     }
    ]
   }
