@@ -1,56 +1,56 @@
 {
- "updated": "2027-01-01T22:38:08.359Z",
+ "updated": "2027-01-02T03:14:34.737Z",
  "sources": {
   "cnn": {
    "name": "CNN",
    "feed": "https://lite.cnn.com/",
    "items": [
     {
+     "title": "Several passengers injured after JetBlue flight lands without front landing gear at Fort Lauderdale airport",
+     "brief": "Multiple passengers were transported to a hospital after a JetBlue flight landed at the airport in Fort Lauderdale without its front landing gear on Friday, forcing passengers to evacuate the aircraft via slides and…",
+     "link": "https://www.cnn.com/2027/01/01/us/jet-blue-fort-lauderdale",
+     "published": "2027-01-01T12:00:00.000Z"
+    },
+    {
+     "title": "Schumer, Jeffries vow Democrats will use every tool to rein in Trump’s Iran war in coming days",
+     "brief": "Top Democrats in Congress are vowing to do everything in their power to swiftly end President Donald Trump’s war in Iran as soon as they take control in Washington on Sunday, just days after renewed US and Israeli…",
+     "link": "https://www.cnn.com/2027/01/01/politics/democrats-congress-iran-war-trump",
+     "published": "2027-01-01T12:00:00.000Z"
+    },
+    {
+     "title": "Inside the Cuban military drone facility hit by US airstrikes",
+     "brief": "The bombs punched holes through concrete walls, in some places narrowly missing faded propaganda posters of Fidel and Raul Castro adorned with revolutionary slogans.",
+     "link": "https://www.cnn.com/2027/01/01/americas/inside-cuban-drone-facility-us-airstrikes-intl-latam",
+     "published": "2027-01-01T12:00:00.000Z"
+    },
+    {
      "title": "Multiple people killed, injured by gunfire during New Year’s celebrations",
      "brief": "New Year’s gunfire led to deaths and injuries across the nation early Friday, as multiple people, including an 8-year-old child in Texas and a woman in Nashville, were struck in random incidents or during gatherings…",
      "link": "https://www.cnn.com/2027/01/01/us/deadly-new-years-gunfire",
-     "published": "2027-01-01T22:38:08.510Z"
+     "published": "2027-01-01T12:00:00.000Z"
     },
     {
      "title": "29 dead or wounded as Colombia strikes ‘narco-terrorist’ targets, president says",
      "brief": "Colombia bombed what the president called “high-value strategic narco-terrorist targets” early Friday morning, in response to a series of deadly attacks by armed groups across the country.",
      "link": "https://www.cnn.com/2027/01/01/americas/colombia-strike-armed-group-latam-intl",
-     "published": "2027-01-01T22:37:08.552Z"
+     "published": "2027-01-01T12:00:00.000Z"
     },
     {
      "title": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
      "brief": "Wisconsin Gov. Tony Evers on Friday commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was documented in the 2015 Netflix series “Making a Murderer.”",
      "link": "https://www.cnn.com/2027/01/01/us/wisconsin-governor-commutes-making-a-murderer-subject-prison-sentence",
-     "published": "2027-01-01T22:35:08.561Z"
+     "published": "2027-01-01T12:00:00.000Z"
     },
     {
      "title": "Potential 2028 Democratic contenders sharply divided over Trump scholarship program",
      "brief": "A new federal scholarship program championed by President Donald Trump is proving to be an early dividing line among Democratic governors who may run to succeed him in 2028.",
      "link": "https://www.cnn.com/2027/01/01/politics/trump-education-scholarship-newsom-democrats",
-     "published": "2027-01-01T22:34:08.549Z"
-    },
-    {
-     "title": "US intelligence letter stops short of calling Cuba’s drone program a direct threat to the homeland",
-     "brief": "The US intelligence community said in a letter to Congress that Cuba has been accelerating its domestic drone program but stopped short of describing it as capable of threatening the US mainland, a far more measured…",
-     "link": "https://www.cnn.com/2027/01/01/politics/us-intel-letter-cuba-drone-program-not-a-direct-threat",
-     "published": "2027-01-01T22:33:08.534Z"
-    },
-    {
-     "title": "Israeli strikes kill at least 20 in Gaza in highest daily toll since Eisenkot took office, health officials say",
-     "brief": "Israeli strikes killed at least 20 people in Gaza , including seven members of the same family, as the world rung in the New Year, Palestinian hospital officials said, the highest daily toll in the enclave since…",
-     "link": "https://www.cnn.com/2027/01/01/middleeast/gaza-eisenkot-new-year-intl",
-     "published": "2027-01-01T22:32:08.547Z"
+     "published": "2027-01-01T12:00:00.000Z"
     },
     {
      "title": "Trump expected to meet with senior officials to discuss next steps as he says Iran is ‘misbehaving’",
      "brief": "President Donald Trump is expected to meet again Friday with senior members of his national security team as he weighs a resumption of the war in Iran, according to a US official.",
      "link": "https://www.cnn.com/2026/12/31/politics/trump-iran-attack-strike",
-     "published": "2026-12-31T12:00:00.000Z"
-    },
-    {
-     "title": "Trump declines to rule out sending troops into Cuba",
-     "brief": "President Donald Trump on Thursday declined to rule out sending ground troops into Cuba, as he seeks to ramp up pressure on the nation’s political leaders following strikes that targeted their drone and missile program.",
-     "link": "https://www.cnn.com/2026/12/31/politics/trump-troops-cuba-attack",
      "published": "2026-12-31T12:00:00.000Z"
     }
    ]
@@ -62,50 +62,50 @@
     {
      "title": "Latest",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oeUpsbEdXalZvWFJMWjhocXU2OEVSbUd2UXJZU2M4X0tacmItZFF3V0wwWVBNR0J3QlBXOVE2UzdFbElwcWpMaEV2M0tnZ2txTmZWN0N6R09aVnR2alFORXB4aDNSRXc?oc=5",
-     "published": "2027-01-01T20:21:28.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Da1Z5NmFvS1k3cVJsM0JITG5aSmtscG13bGhob3pxNGltVmp3b1BnSWxEQndzS1ZsMEk4dVVmYjAwYk1LUm5lanAtUFVHWUp5X2V3elVjRE8tWkNMaXhPNUo2bFRnZw?oc=5",
+     "published": "2027-01-02T03:00:26.000Z"
     },
     {
      "title": "Authors",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WNjJnV2hMYUdzTEFndXFPWHo3X0M1LU9MVVNZbm1BRGNkQkc0S01URHBoeXJkeVdEZXVlN3JMTjdETXZnak5EVlRNeDJxX1gzb3pKUGdrS05xUQ?oc=5",
-     "published": "2027-01-01T17:59:58.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hTGQ4NG5Pa0pJbmNPcllWeTVPd1BKbnVqcXBPdzJSaEtUNXBpT281bGRvVVdWTi1Pblh0Q1d1bjEtaFRyUzlQX2dodzEtaGdaQjQ0VWwyZTNMOHlGb1E?oc=5",
+     "published": "2027-01-02T01:39:41.000Z"
     },
     {
-     "title": "Belarus' leading oil company sets 43-year production record",
+     "title": "Is KL reaching its limit?",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNXJISHJ1TmZELXdvR0hBZ2ozcmVLUlVMNENkSkt4eldZaWhDM2l0Y0Ztb04tSllHMVRJM0FXSXRKQ3ZwOTdReWpZcDRzb2R2a3p3R2wtQ2d5WlZ1THJ1R2pYNi1MSkxVemtEOW13YU9jVGVxQlVfRi1TWFRGQ1FGcllsc3ExaHBFeGNid2o0cWpBejZLYmhONmZvSmlOVk9GdWVPTzV5WXN1LVJCS1VJ?oc=5",
-     "published": "2027-01-01T17:16:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMjU5T093MkN5YTFKYmxQYlNzRXhaLWpiOUJDRUI5b3FfTUZ5c0JKMTE3eV9rd1ItbXFobXFMaVh6ZE5NdWJyZXVXYnFOX1B2Yi1BbnZmallmY0VtMlR2cW5xT3ZVUjdaUVJwM184RHBLS2gtZlkzcVljMXd6bFNxU190cmNfR0xVaXNjYjBJYVl5MkNl?oc=5",
+     "published": "2027-01-02T00:15:16.000Z"
     },
     {
-     "title": "World",
+     "title": "Trump says US struck Iran in missile, aerial and drone attack",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWQ0FGamxvakxMTWdHa0M3QWVZdWM4ZjR2VlRmY3BJWE5SeHRxenRIdE5ZdFhQU2FYbWlHVU9KeGtsYW1lWjF0R3VoRHpPSUVTYURFdGw4N19zSW02YWFCOWQ4SHkyTGY3YjNLMEhRay1QU3pDNWc?oc=5",
-     "published": "2027-01-01T14:03:19.000Z"
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTHJQcVJVSzdGXy1YV3RITmJjZXF1U0NxUXlrOG9kZTZyUmlFanF2U2d0aXdnQ0RVd2QtUmR4QnkyWjJLb3d2am03am53ZDNnTzBzaUJCUXVJQmk1UU1NRTlSQXpUanBBaW5MVXBHY0lxLU1xUEZTOXBHLXd4bFhlQjl2elVFdk1KWnBiby1VeUVvd1NqdWJBSk5WRGdvblVPdlNJXzk5b01Ld052RlE?oc=5",
+     "published": "2027-01-01T23:39:00.000Z"
     },
     {
-     "title": "More couples say \"I do\" on New Year's Day as China's \"sweet economy\" gains momentum",
+     "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMGVDazlib2RaV2pQUWZleTd0cURpT1FzSTZhZm5GT3Fqb3J6UWFmLUk4a3FTRVZ0ZHIwa2VtRGwtY1YzS2pmQU5rQUxWSW5IRFdXWGpLNVc3SFdMZXdIa01Bb3djcU9YVDZhZVJfSk1CcFRHQWRDZU8wVlRvWGU2SzFKQVdzbS1vQkJ0TTJPaHFyZDZkb3dWMHkzcEFsdERBTU9CNFZpOE5fc0xpYll5ZXlGbjgza0ZaS2hoTUtLWno4cjRBemNZV3RVZjJuaVphbnIwRGdfY3ZhOEVlTF9V?oc=5",
-     "published": "2027-01-01T13:25:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSVgwcWdEUE8wd2l1eF9PbFk3bHFiYjY1cDRrdnNqS05peG90WFFjWUd5MGswUEFFLWlKZTRnQ2NPdmdibDkyQWlselZJam5EV0VzWGtyMDJ1eHB6ZU1xdFMwLUlwQzEyUDNUQmpQbEFjQjV0d2ZFdTRlTFFVREZDZDc4bW42Q0Q0VlFpNFJLVWJIMmJ4RmN0X2RqZkdtbmRjZUJKTi03N2hjYkVkakQxWWpuMA?oc=5",
+     "published": "2027-01-01T23:07:00.000Z"
     },
     {
-     "title": "Asean at 60: Singapore's chairmanship a test of unity amid rising geopolitical pressures",
+     "title": "2027 – Challenges and chances",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSlQtTVBXdlpwM3RlTVd4RDk5TDZsTEtZalBORXFKZ25MRk1PTXZoZkMwRTVnaHl2bWVJZnVIWXlwOFJCeWNJSDFmSXFaNThZUzg3d2IzYnI1OUI0ZXA4YXR5My1FQ2k0dE1rUEFtZTdCZUpfUm1fZ0R3TDJBOUVOeExVakttU2xQTnAyUDBwR2NvTjVDajBKemhJUFUxMmx3Rm90ZmhESGFZWUVrMC1udUNRSzlheGpMaElndkE1ZnBsblpPU0dieFhuOWxzMHF6Um11OWlIRmlJc2Izdk5pNGhIUTlDNWM?oc=5",
-     "published": "2027-01-01T13:15:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd1JCZ1ZwRk1nZ0FjTmpCVHRJQldsZzR5RmRBcEN1aUFBLV9pd01MME9NZTJxZHVaLWZYaWtmV3Vfd3hleTFuNTJ1b0Q0T2VQal96aU55X1AzN3hYdU5qazNmRkhqMmh6UXQyR2QyVFNCZkx1c2l6TkJ5YXVkVlRSTlpZYkY3WFZMeUNaYWlSUWRNX29k?oc=5",
+     "published": "2027-01-01T22:04:51.000Z"
     },
     {
-     "title": "Middle East conflict: Oil expected to surge in first week of January on reports of possible strikes on Iran",
+     "title": "Asean+ News",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNLXgwQXhWZWJVOGxQWVNCcTdNTFpydG9GdnA1MHBkcjdvcVhVOUVMb3pLQ3V4cjVDM18tTi1JNm96dUtCc21xdmpXUnk4dzcyakdtNF9rM1hiLXNleTVrYlZiNlpHUkwwdEFPMy1wRk5nNUkyZkVjdjdoZTE4dkEyZThUb1pOcGFEWkgyems3TDB3UzFBT3dzOWtsZXBBb3hMcEY5M2ZLLXYxMHNWRUZ5OWJXdUFqVERQNFpyMkdkNjhfWVpXOE9lTGJPdldSckZEeFkzMHRzRUpPWXZrdGNNVXJuNExhdWprVDdnYm02Y1o0aUpsODJoYy1haEsyUQ?oc=5",
-     "published": "2027-01-01T12:45:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xOXlfNFlPRXpFU2NqUjluUGF0cTU0ZHViOU90bjlSSmwxTDJ1anl0QWN6T2V2RlV1RXpvUHNZX3VwRi04RmRwX011SVMtTm1ZSER2Z1Q4Q3ViT0VCbGRtZ05SR2dHVHgxRldwYmZJb3ZLRzFITDBGWl9HVjlydw?oc=5",
+     "published": "2027-01-01T20:12:06.000Z"
     },
     {
-     "title": "German Embassy in Singapore thanks Filipino helper for handing in lost Miu Miu bag",
+     "title": "4 killed, 2 injured in New Year's Day car crash in Brazil's Sao Paulo",
      "brief": "",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObktwNXdmbnJHbk1JWlk5a0UxX21uZmg2d0p4ZDA1SnZzeURsc1B3MHhEb2o2VE1fbUZ2UjZNZE42WGdnMXQzbjYxS3dpWnMtc20wOVlBUzlrVGhPbjdmejVmVl8xQkd3MmZPRF9EVVluTV9aaFVrV2Fsd1A0elM0X1EyZXF1NTlSeWdvWWxPQnZTQ0xMS2hTQXZyUkVFV1N1Qkt6XzQ2SHMxVHFGVWJDYXBlNVhjV1dHTXBjVVFFTENfUFVTeGw4TFhuSjZvTnpFVzU2ck55a2dEd1RqUWc?oc=5",
-     "published": "2027-01-01T12:18:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc056SkFxYkNnWEZPekFMcm1kVS1aU1piM2lXU203NGh0dTQxY2JodExkaTZFaWtRSjlSLUE4N0pxTHAyamJlZm9TNWdHM1RmMXN0U29ydlR1bWlURHZ6clJYZUljRUdyT05GS242N2hJVXEyLXhlVjR5Xy1rR1pyTy1oY2s3RHJtMmdQeXhoWU14UTZkbnpyMkszRzJOdkVYNmJUOTZwXzh2TGdUQmdfcnBKZ1RNZXhEVkdsRUNR?oc=5",
+     "published": "2027-01-01T17:50:00.000Z"
     }
    ]
   }
